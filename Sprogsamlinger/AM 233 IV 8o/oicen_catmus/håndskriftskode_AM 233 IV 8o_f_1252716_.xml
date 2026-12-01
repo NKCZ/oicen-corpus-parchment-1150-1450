@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-15T13:33:21.047829+00:00</Created>
+        <LastChange>2026-11-15T13:33:21.047829+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="håndskriftskode_AM 233 IV 8o_f_1252716_.jpg" imageWidth="2992" imageHeight="4232">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,4232 2992,4232 2992,0"/>
+<TextLine id="_76ada5ef-1da2-4187-a5f0-c4ddfe237ef3" custom="type {type:default;}">
+                <Coords points="1394,1408 1392,1457 1575,1469 1578,1469 1580,1469 1583,1469 1583,1467 1608,1441 1684,1434 1757,1460 1759,1460 1761,1460 1764,1460 1766,1460 1799,1436 1902,1431 1957,1469 1959,1469 1961,1469 1964,1469 1966,1469 2048,1434 2086,1450 2088,1450 2091,1450 2093,1450 2121,1438 2124,1417 2124,1220 1394,1229 1394,1408"/>
+                <Baseline points="1394,1408 2124,1417"/>
+                <Word id="segment_0">
+                    <Coords points="1606,1226 1604,1446 1639,1438 1641,1226"/>
+                    <Glyph id="char_0">
+                        <Coords points="1606,1226 1604,1446 1639,1438 1641,1226"/>
+                        <TextEquiv conf="0.7524"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7524"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_1">
+                    <Coords points="1693,1225 1691,1436 1691,1436 1693,1225"/>
+                    <Glyph id="char_1">
+                        <Coords points="1693,1225 1691,1436 1691,1436 1693,1225"/>
+                        <TextEquiv conf="0.4961"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4961"><Unicode>þ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_2">
+                    <Coords points="1780,1224 1777,1452 1795,1439 1797,1224"/>
+                    <Glyph id="char_2">
+                        <Coords points="1780,1224 1777,1452 1795,1439 1797,1224"/>
+                        <TextEquiv conf="0.9676"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9676"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_3">
+                    <Coords points="1850,1223 1848,1434 1882,1432 1884,1223"/>
+                    <Glyph id="char_3">
+                        <Coords points="1850,1223 1848,1434 1848,1434 1850,1223"/>
+                        <TextEquiv conf="0.4838"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_4">
+                        <Coords points="1884,1223 1882,1432 1882,1432 1884,1223"/>
+                        <TextEquiv conf="0.4091"><Unicode>̅</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4465"><Unicode>e̅</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_4">
+                    <Coords points="1937,1222 1934,1453 1969,1468 1972,1222"/>
+                    <Glyph id="char_5">
+                        <Coords points="1937,1222 1934,1453 1969,1468 1972,1222"/>
+                        <TextEquiv conf="0.9571"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9571"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_5">
+                    <Coords points="2006,1221 2003,1453 2039,1438 2041,1221"/>
+                    <Glyph id="char_6">
+                        <Coords points="2006,1221 2003,1453 2003,1453 2006,1221"/>
+                        <TextEquiv conf="0.562"><Unicode>s</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_7">
+                        <Coords points="2041,1221 2039,1438 2039,1438 2041,1221"/>
+                        <TextEquiv conf="0.339"><Unicode>ᷓ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4505"><Unicode>sᷓ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.6209"><Unicode> þ e̅ sᷓ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_a314bb56-5060-4174-bf26-6fcd1cc1e797" custom="type {type:default;}">
+                <Coords points="1867,1706 1851,1939 2283,1951 2300,1732 2302,1629 2208,1622 2206,1622 2204,1622 2168,1636 2126,1619 2124,1619 2121,1619 2119,1619 2020,1659 1870,1657 1867,1706"/>
+                <Baseline points="1867,1706 2300,1732"/>
+                
+            </TextLine>
+<TextLine id="_313ecf4e-c87a-4231-b836-732bd29f8134" custom="type {type:default;}">
+                <Coords points="1851,2421 1851,2969 2323,2981 2326,2421 2323,2231 1851,2233 1851,2421"/>
+                <Baseline points="1851,2421 2326,2421"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_6f09156f-d6fb-4436-bb26-88e02d3bd80f" custom="type {type:text;}">
+<Coords points="1594,1410 1597,1417 1590,1417 1590,1410 1594,1410"/>        </TextRegion>
+        <TextRegion id="_c197e137-5cc6-4be7-aeee-d17721391ad0" custom="type {type:text;}">
+<Coords points="1660,1702 1691,1702 1691,1709 1655,1709 1660,1702"/>        </TextRegion>
+        <TextRegion id="_20caf553-7e51-4f32-814f-4530f6dbb6dd" custom="type {type:text;}">
+<Coords points="1745,1692 1917,1702 2039,1737 1702,1709 1745,1692"/>        </TextRegion>
+        <TextRegion id="_a3e9fa6f-84ce-4d3a-8a8f-ab029cb8a3a6" custom="type {type:text;}">
+<Coords points="1827,1699 1815,1699 1815,1692 1832,1692 1827,1699"/>        </TextRegion>
+        <TextRegion id="_a2a3079e-03f1-472a-8887-4da1b16dea5f" custom="type {type:text;}">
+<Coords points="1945,1702 1945,1709 1938,1709 1938,1702 1945,1702"/>        </TextRegion>
+        <TextRegion id="_312453af-93ff-4962-a97e-e00bbe7dd717" custom="type {type:text;}">
+<Coords points="2076,1730 2142,1730 2142,1737 2069,1737 2076,1730"/>        </TextRegion>
+    </Page>
+</PcGts>

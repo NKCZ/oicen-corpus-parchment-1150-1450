@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-15T14:34:34.751316+00:00</Created>
+        <LastChange>2026-11-15T14:34:34.751316+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="håndskriftskode_AM 240 fol_XII-XIII_204571_.jpg" imageWidth="4224" imageHeight="5664">
+        <TextRegion id="_d8f4152a-ecc4-4f29-954a-03acdc199469" custom="type {type:text;}">
+<Coords points="472,465 491,578 541,575 566,490 2036,516 2121,550 1923,575 2137,629 2826,616 2889,641 2889,714 2829,651 2826,777 2691,764 2716,730 2653,714 2625,789 2174,752 2121,802 1989,777 1746,827 1369,789 465,827 402,641 465,575 428,490 472,465"/>
+<TextLine id="_e73b251c-7696-4673-9980-677ab40bd181" custom="type {type:default;}">
+                <Coords points="497,748 497,991 513,997 519,748 516,698 497,698 497,748"/>
+                <Baseline points="497,748 519,748"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_40b65c35-59fa-490a-bf2c-19e5e13d11d3" custom="type {type:text;}">
+<Coords points="2171,516 2187,541 2222,550 2162,563 2171,516"/>        </TextRegion>
+        <TextRegion id="_3dd63bd7-e7c4-45a2-8bdc-4107a4e7ff1d" custom="type {type:text;}">
+<Coords points="2285,767 2285,777 2275,777 2275,767 2285,767"/>        </TextRegion>
+        <TextRegion id="_e803fe59-cf50-4eb3-a501-938b0bd235b3" custom="type {type:text;}">
+<Coords points="2911,667 2914,777 2842,764 2905,752 2911,667"/>        </TextRegion>
+        <TextRegion id="_706f1905-43c2-48ba-9fe8-5c5318fe4662" custom="type {type:text;}">
+<Coords points="2977,692 2977,701 2968,701 2968,692 2977,692"/>        </TextRegion>
+        <TextRegion id="_8f4ddf42-6eb1-4dac-9aba-2e8b7c2d0dbd" custom="type {type:text;}">
+<Coords points="2977,755 2977,777 2968,777 2968,755 2977,755"/>        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-15T13:33:18.749933+00:00</Created>
+        <LastChange>2026-11-15T13:33:18.749933+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="håndskriftskode_AM 233 IV 8o_f_1252713_.jpg" imageWidth="2992" imageHeight="4227">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,4227 2992,4227 2992,0"/>
+<TextLine id="_ecd6456e-db2a-4b99-86db-d922ecf66b98" custom="type {type:default;}">
+                <Coords points="528,2587 521,2963 662,2963 669,2590 669,2301 530,2301 528,2587"/>
+                <Baseline points="528,2587 669,2590"/>
+                
+            </TextLine>
+<TextLine id="_c2832793-c179-41ea-bee3-e2883eabdbe7" custom="type {type:default;}">
+                <Coords points="1557,2914 1554,2956 1601,2956 1604,2916 1606,2759 1561,2775 1557,2914"/>
+                <Baseline points="1557,2914 1604,2916"/>
+                
+            </TextLine>
+<TextLine id="_65e96222-04ae-4ebb-b2e3-003198d5c6c9" custom="type {type:default;}">
+                <Coords points="1625,2916 1625,2958 1643,2958 1643,2916 1641,2787 1625,2787 1625,2916"/>
+                <Baseline points="1625,2916 1643,2916"/>
+                <Word id="segment_0">
+                    <Coords points="1628,2787 1628,2958 1628,2958 1628,2787"/>
+                    <Glyph id="char_0">
+                        <Coords points="1628,2787 1628,2958 1628,2958 1628,2787"/>
+                        <TextEquiv conf="0.2467"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2467"><Unicode>ſ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.2467"><Unicode>ſ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_1fea4c3a-ae55-47f3-adb4-7d762dd1208e" custom="type {type:text;}">
+<Coords points="497,2338 533,2348 514,2439 497,2439 497,2338"/>        </TextRegion>
+    </Page>
+</PcGts>

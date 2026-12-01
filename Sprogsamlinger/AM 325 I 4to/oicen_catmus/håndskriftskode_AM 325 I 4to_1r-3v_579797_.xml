@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-16T16:29:28.171926+00:00</Created>
+        <LastChange>2026-11-16T16:29:28.171926+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="håndskriftskode_AM 325 I 4to_1r-3v_579797_.jpg" imageWidth="4224" imageHeight="5653">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,5653 4224,5653 4224,0"/>
+<TextLine id="_f83dd132-7545-4d5f-9d25-feeb40d9d38d" custom="type {type:default;}">
+                <Coords points="1738,1799 1703,1802 1675,1799 1643,1796 1612,1799 1612,1755 1546,1727 1543,1727 1540,1727 1536,1727 1486,1749 1486,1799 1483,1918 1562,1922 1565,1922 1568,1922 1571,1922 1637,1868 1687,1868 1782,1918 1785,1918 1788,1918 1791,1918 1794,1918 1866,1871 1951,1868 1954,1808 1954,1658 1835,1658 1832,1658 1829,1658 1826,1658 1826,1661 1738,1736 1738,1799"/>
+                <Baseline points="1486,1799 1954,1808"/>
+                <Word id="segment_0">
+                    <Coords points="1544,1727 1541,1921 1541,1921 1544,1727"/>
+                    <Glyph id="char_0">
+                        <Coords points="1544,1727 1541,1921 1541,1921 1544,1727"/>
+                        <TextEquiv conf="0.9587"><Unicode>y</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9587"><Unicode>y</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_1">
+                    <Coords points="1770,1709 1766,1910 1785,1918 1789,1692"/>
+                    <Glyph id="char_1">
+                        <Coords points="1770,1709 1766,1910 1785,1918 1789,1692"/>
+                        <TextEquiv conf="0.6181"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6181"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_2">
+                    <Coords points="1884,1658 1880,1871 1880,1871 1884,1658"/>
+                    <Glyph id="char_2">
+                        <Coords points="1884,1658 1880,1871 1880,1871 1884,1658"/>
+                        <TextEquiv conf="0.2273"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2273"><Unicode>u</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.6014"><Unicode>y u</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_43ebafe0-718a-4a74-98ff-dff195238c18" custom="type {type:text;}">
+<Coords points="1452,1783 1530,1783 1543,1830 1470,1830 1452,1783"/>        </TextRegion>
+        <TextRegion id="_c00cd160-db5a-4c85-8eed-094f8a29f1f9" custom="type {type:text;}">
+<Coords points="1640,1796 1756,1808 1756,1818 1584,1818 1640,1796"/>        </TextRegion>
+        <TextRegion id="_250bcc6f-7a55-45ca-9e01-d93ece6b0215" custom="type {type:text;}">
+<Coords points="1778,1808 1807,1808 1807,1818 1772,1818 1778,1808"/>        </TextRegion>
+        <TextRegion id="_ece44986-1422-49a8-90d1-f4de1e416e1f" custom="type {type:text;}">
+<Coords points="1895,1808 1895,1818 1885,1818 1885,1808 1895,1808"/>        </TextRegion>
+        <TextRegion id="_01b769f8-6370-4ccf-b523-81c437a413ff" custom="type {type:text;}">
+<Coords points="1932,1808 1945,1808 1945,1818 1923,1818 1932,1808"/>        </TextRegion>
+        <TextRegion id="_e9f28a86-5e41-4f00-96c5-56c98857cd95" custom="type {type:text;}">
+<Coords points="150,5640 1002,5640 1002,5649 150,5649 150,5640"/>        </TextRegion>
+    </Page>
+</PcGts>
