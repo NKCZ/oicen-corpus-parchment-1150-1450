@@ -1,0 +1,2410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T09:52:39.026680+00:00</Created>
+        <LastChange>2026-11-06T09:52:39.026680+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM04-0468-0094v.jpg" imageWidth="3097" imageHeight="4154">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,4154 3097,4154 3097,0"/>
+<TextLine id="_80cc5e43-3789-417a-9b6f-9f5ec6018f34" custom="type {type:default;}">
+                <Coords points="2224,43 2196,43 2182,251 2180,281 2210,279 2212,253 2224,43"/>
+                <Baseline points="2182,251 2212,253"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_cab12574-d53d-42fd-9cfe-97e60ce2fcd3" custom="type {type:text;}">
+<Coords points="713,313 2570,332 2745,387 2690,477 2801,544 2838,932 2838,1170 2801,1209 2838,1363 2810,1400 2875,1403 2829,1412 2856,1456 2810,1504 2856,1596 2829,1668 2921,1707 2847,1751 2921,1763 2893,1809 2921,1818 2912,1890 2986,1892 2923,1899 2930,1936 3004,1938 2884,2030 2884,2157 2986,2203 2903,2233 2921,2277 2866,2363 2893,2545 2847,2695 2856,3127 487,3191 387,3136 341,2905 304,2231 304,923 360,662 332,563 369,505 351,415 387,378 713,313"/>
+<TextLine id="_8b5c2951-45e0-4330-9e2b-34562b3218f3" custom="type {type:default;}">
+                <Coords points="480,491 480,516 584,516 584,514 586,514 628,498 877,498 909,516 912,516 914,516 916,519 1064,519 1064,516 1066,516 1101,503 1131,514 1133,514 1136,514 1138,514 1198,498 1258,510 1260,510 1351,498 1480,510 1482,510 1484,510 1515,498 1681,510 1683,510 2000,498 2108,521 2110,521 2191,505 2547,521 2551,510 2549,463 2397,445 2394,445 2392,445 2339,461 2309,443 2307,443 2304,443 2302,443 2300,443 2251,461 2110,461 2087,445 2085,445 2083,445 2080,445 2078,445 2046,459 1919,459 1893,445 1891,445 1889,445 1886,445 1884,445 1882,445 1861,461 1787,461 1743,431 1741,431 1739,431 1621,431 1618,431 1616,431 1533,459 1510,445 1508,445 1505,445 1503,445 1454,454 1418,429 1415,429 1413,429 1122,429 1120,429 1117,429 1050,456 1011,438 1009,438 1006,438 1004,438 930,456 829,443 826,443 648,454 568,429 565,429 480,426 480,491"/>
+                <Baseline points="480,491 1900,489 2551,510"/>
+                <Word id="segment_0">
+                    <Coords points="499,427 499,516 712,498 712,450"/>
+                    <Glyph id="char_0">
+                        <Coords points="499,427 499,516 499,516 499,427"/>
+                        <TextEquiv conf="0.2333"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_1">
+                        <Coords points="543,428 543,516 543,516 543,428"/>
+                        <TextEquiv conf="0.4207"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_2">
+                        <Coords points="587,435 587,514 587,514 587,435"/>
+                        <TextEquiv conf="0.1785"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_3">
+                        <Coords points="637,451 637,498 637,498 637,451"/>
+                        <TextEquiv conf="0.1836"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_4">
+                        <Coords points="712,450 712,498 712,498 712,450"/>
+                        <TextEquiv conf="0.1722"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2377"><Unicode>ꝼukeg</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_1">
+                    <Coords points="744,448 744,498 750,498 750,448"/>
+                    <Glyph id="char_5">
+                        <Coords points="744,448 744,498 750,498 750,448"/>
+                        <TextEquiv conf="0.5228"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5228"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_2">
+                    <Coords points="763,447 763,498 995,519 995,440"/>
+                    <Glyph id="char_6">
+                        <Coords points="763,447 763,498 763,498 763,447"/>
+                        <TextEquiv conf="0.7434"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_7">
+                        <Coords points="775,446 775,498 775,498 775,446"/>
+                        <TextEquiv conf="0.3759"><Unicode>͛</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_8">
+                        <Coords points="857,447 857,498 857,498 857,447"/>
+                        <TextEquiv conf="0.5737"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_9">
+                        <Coords points="901,452 901,512 901,512 901,452"/>
+                        <TextEquiv conf="0.2593"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_10">
+                        <Coords points="945,452 945,519 945,519 945,452"/>
+                        <TextEquiv conf="0.382"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_11">
+                        <Coords points="995,440 995,519 995,519 995,440"/>
+                        <TextEquiv conf="0.4242"><Unicode>æ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4597"><Unicode>e͛anræ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_3">
+                    <Coords points="1045,454 1045,519 1051,519 1051,456"/>
+                    <Glyph id="char_12">
+                        <Coords points="1045,454 1045,519 1051,519 1051,456"/>
+                        <TextEquiv conf="0.9407"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9407"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_4">
+                    <Coords points="1076,446 1076,512 1334,500 1334,429"/>
+                    <Glyph id="char_13">
+                        <Coords points="1076,446 1076,512 1076,512 1076,446"/>
+                        <TextEquiv conf="0.1225"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_14">
+                        <Coords points="1171,429 1171,505 1171,505 1171,429"/>
+                        <TextEquiv conf="0.6411"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_15">
+                        <Coords points="1233,429 1233,505 1233,505 1233,429"/>
+                        <TextEquiv conf="0.1993"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_16">
+                        <Coords points="1284,429 1284,507 1284,507 1284,429"/>
+                        <TextEquiv conf="0.5046"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_17">
+                        <Coords points="1334,429 1334,500 1334,500 1334,429"/>
+                        <TextEquiv conf="0.7048"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4345"><Unicode>þerer</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_5">
+                    <Coords points="1372,429 1372,500 1378,501 1378,429"/>
+                    <Glyph id="char_18">
+                        <Coords points="1372,429 1372,500 1378,501 1378,429"/>
+                        <TextEquiv conf="0.9418"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9418"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_6">
+                    <Coords points="1397,429 1397,502 1397,502 1397,429"/>
+                    <Glyph id="char_19">
+                        <Coords points="1397,429 1397,502 1397,502 1397,429"/>
+                        <TextEquiv conf="0.6985"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6985"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_7">
+                    <Coords points="1441,445 1441,506 1447,507 1447,449"/>
+                    <Glyph id="char_20">
+                        <Coords points="1441,445 1441,506 1447,507 1447,449"/>
+                        <TextEquiv conf="0.5631"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5631"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_8">
+                    <Coords points="1472,451 1472,509 1547,500 1547,454"/>
+                    <Glyph id="char_21">
+                        <Coords points="1472,451 1472,509 1472,509 1472,451"/>
+                        <TextEquiv conf="0.9326"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_22">
+                        <Coords points="1503,445 1503,503 1503,503 1503,445"/>
+                        <TextEquiv conf="0.7155"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_23">
+                        <Coords points="1547,454 1547,500 1547,500 1547,454"/>
+                        <TextEquiv conf="0.8915"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8465"><Unicode>alg</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_9">
+                    <Coords points="1610,433 1610,505 1629,506 1629,431"/>
+                    <Glyph id="char_24">
+                        <Coords points="1610,433 1610,505 1629,506 1629,431"/>
+                        <TextEquiv conf="0.9513"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9513"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_10">
+                    <Coords points="1648,431 1648,508 2099,519 2101,455"/>
+                    <Glyph id="char_25">
+                        <Coords points="1648,431 1648,508 1648,508 1648,431"/>
+                        <TextEquiv conf="0.4937"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_26">
+                        <Coords points="1711,431 1711,509 1711,509 1711,431"/>
+                        <TextEquiv conf="0.8415"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_27">
+                        <Coords points="1748,434 1748,508 1748,508 1748,434"/>
+                        <TextEquiv conf="0.3174"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_28">
+                        <Coords points="1842,461 1842,504 1842,504 1842,461"/>
+                        <TextEquiv conf="0.195"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_29">
+                        <Coords points="2007,459 2006,499 2006,499 2007,459"/>
+                        <TextEquiv conf="0.7539"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_30">
+                        <Coords points="2044,459 2042,507 2042,507 2044,459"/>
+                        <TextEquiv conf="0.246"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_31">
+                        <Coords points="2101,455 2099,519 2099,519 2101,455"/>
+                        <TextEquiv conf="0.4724"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4743"><Unicode>alſmala</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_11">
+                    <Coords points="2132,461 2130,517 2143,514 2145,461"/>
+                    <Glyph id="char_32">
+                        <Coords points="2132,461 2130,517 2143,514 2145,461"/>
+                        <TextEquiv conf="0.8746"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8746"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_12">
+                    <Coords points="2164,461 2162,511 2219,506 2220,461"/>
+                    <Glyph id="char_33">
+                        <Coords points="2164,461 2162,511 2162,511 2164,461"/>
+                        <TextEquiv conf="0.4996"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_34">
+                        <Coords points="2220,461 2219,506 2219,506 2220,461"/>
+                        <TextEquiv conf="0.258"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3788"><Unicode>aa</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5208"><Unicode>ꝼukeg e͛anræ þerer a alg alſmala aa</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_faff9d2d-b832-45ff-894d-c2c990e5cda5" custom="type {type:default;}">
+                <Coords points="443,648 441,676 545,685 547,685 623,671 625,657 628,576 584,576 484,528 482,528 480,528 448,530 443,648"/>
+                <Baseline points="443,648 625,657"/>
+                <Word id="segment_13">
+                    <Coords points="501,536 493,681 493,681 501,536"/>
+                    <Glyph id="char_35">
+                        <Coords points="501,536 493,681 493,681 501,536"/>
+                        <TextEquiv conf="0.6509"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6509"><Unicode>ꝼ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.6509"><Unicode>ꝼ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_e46889d7-6adf-4864-a4ec-7b14807aa226" custom="type {type:default;}">
+                <Coords points="450,743 450,766 568,766 568,743 568,715 450,706 450,743"/>
+                <Baseline points="450,743 568,743"/>
+                
+            </TextLine>
+<TextLine id="_b86a268b-2adc-4d3a-aa68-5329c3deebe8" custom="type {type:default;}">
+                <Coords points="944,687 944,738 1004,743 1006,743 1009,743 1050,726 1064,740 1064,743 1066,743 1069,743 1071,743 1154,729 1221,740 1224,740 1226,740 1228,740 1263,715 1344,713 1344,683 1337,646 1230,648 1207,636 1205,636 1203,636 1147,648 1108,630 1106,630 1103,630 942,641 944,687"/>
+                <Baseline points="944,687 1344,683"/>
+                <Word id="segment_14">
+                    <Coords points="990,638 991,742 991,742 990,638"/>
+                    <Glyph id="char_36">
+                        <Coords points="990,638 991,742 991,742 990,638"/>
+                        <TextEquiv conf="0.2324"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2324"><Unicode>þ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.2324"><Unicode>þ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_26821abc-20ff-4945-af51-931ea60928f4" custom="type {type:default;}">
+                <Coords points="1866,660 1863,706 2018,710 2020,710 2023,710 2103,671 2168,683 2170,683 2325,673 2327,669 2325,627 1866,623 1866,660"/>
+                <Baseline points="1866,660 2327,669"/>
+                <Word id="segment_15">
+                    <Coords points="1940,624 1938,708 2034,705 2036,624"/>
+                    <Glyph id="char_37">
+                        <Coords points="1940,624 1938,708 1938,708 1940,624"/>
+                        <TextEquiv conf="0.1361"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_38">
+                        <Coords points="2000,624 1998,709 1998,709 2000,624"/>
+                        <TextEquiv conf="0.2749"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_39">
+                        <Coords points="2036,624 2034,705 2034,705 2036,624"/>
+                        <TextEquiv conf="0.176"><Unicode>ﬅ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1957"><Unicode>naﬅ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_16">
+                    <Coords points="2139,625 2138,677 2150,680 2151,625"/>
+                    <Glyph id="char_40">
+                        <Coords points="2139,625 2138,677 2150,680 2151,625"/>
+                        <TextEquiv conf="0.7464"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7464"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_17">
+                    <Coords points="2211,626 2210,680 2210,680 2211,626"/>
+                    <Glyph id="char_41">
+                        <Coords points="2211,626 2210,680 2210,680 2211,626"/>
+                        <TextEquiv conf="0.4236"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4236"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3514"><Unicode>naﬅ a</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_535caca7-dae8-4c43-ae7a-5f51c024fa6a" custom="type {type:default;}">
+                <Coords points="1826,976 1824,994 1889,994 1891,980 1891,953 1826,946 1826,976"/>
+                <Baseline points="1826,976 1891,980"/>
+                
+            </TextLine>
+<TextLine id="_2987fcd3-815a-4172-ac36-c869a3f91b7c" custom="type {type:default;}">
+                <Coords points="1919,983 1916,1008 2092,1029 2729,1040 2734,1026 2734,983 2718,973 2715,973 2713,973 2711,973 2709,973 2681,985 2660,969 2658,969 2655,969 2653,969 2427,976 2325,950 2323,950 2321,950 2318,950 2263,964 2240,943 2240,941 2237,941 2235,941 2233,941 2230,941 2173,964 2101,936 2099,936 2096,936 1919,953 1919,983"/>
+                <Baseline points="1919,983 2039,987 2221,1020 2734,1026"/>
+                <Word id="segment_18">
+                    <Coords points="2118,943 2102,1029 2187,1031 2201,953"/>
+                    <Glyph id="char_42">
+                        <Coords points="2118,943 2102,1029 2102,1029 2118,943"/>
+                        <TextEquiv conf="0.4213"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_43">
+                        <Coords points="2201,953 2187,1031 2187,1031 2201,953"/>
+                        <TextEquiv conf="0.2099"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3156"><Unicode>ae</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_19">
+                    <Coords points="2251,953 2250,1032 2258,1032 2259,960"/>
+                    <Glyph id="char_44">
+                        <Coords points="2251,953 2250,1032 2258,1032 2259,960"/>
+                        <TextEquiv conf="0.809"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.809"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_20">
+                    <Coords points="2312,952 2311,1033 2311,1033 2312,952"/>
+                    <Glyph id="char_45">
+                        <Coords points="2312,952 2311,1033 2311,1033 2312,952"/>
+                        <TextEquiv conf="0.2593"><Unicode>o</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2593"><Unicode>o</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_21">
+                    <Coords points="2502,974 2501,1036 2690,1039 2690,981"/>
+                    <Glyph id="char_46">
+                        <Coords points="2502,974 2501,1036 2501,1036 2502,974"/>
+                        <TextEquiv conf="0.4645"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_47">
+                        <Coords points="2683,984 2683,1039 2690,1039 2690,981"/>
+                        <TextEquiv conf="0.6721"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5683"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_22">
+                    <Coords points="2698,978 2698,1039 2698,1039 2698,978"/>
+                    <Glyph id="char_48">
+                        <Coords points="2698,978 2698,1039 2698,1039 2698,978"/>
+                        <TextEquiv conf="0.3747"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3747"><Unicode>ſ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4587"><Unicode>ae o  ſ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_dcc060a3-6255-448b-ae69-0ebea585dbf5" custom="type {type:default;}">
+                <Coords points="2715,1179 2471,1179 2448,1163 2445,1163 2443,1163 2316,1153 2314,1153 2196,1158 2193,1158 2159,1176 2120,1156 2117,1156 2115,1156 2020,1160 2018,1160 1974,1181 1849,1181 1810,1156 1808,1156 1806,1156 1803,1156 1801,1156 1729,1179 1598,1160 1595,1160 1593,1160 1591,1160 1568,1174 1538,1163 1535,1163 1533,1163 1531,1163 1494,1172 1450,1156 1448,1156 1445,1156 1309,1158 1307,1158 1244,1179 1163,1160 1161,1160 1055,1176 969,1158 967,1158 965,1158 912,1172 877,1160 875,1160 872,1160 725,1181 616,1163 616,1236 618,1257 660,1248 741,1260 743,1260 745,1260 796,1246 854,1262 856,1262 859,1262 861,1262 928,1243 963,1257 965,1257 1133,1262 1136,1262 1344,1241 1418,1262 1420,1262 1422,1262 1424,1262 1498,1243 1558,1260 1561,1260 1563,1262 1868,1262 1868,1260 1870,1260 1916,1239 2136,1239 2214,1260 2217,1260 2219,1260 2221,1260 2281,1236 2450,1236 2494,1257 2496,1257 2498,1257 2501,1257 2554,1236 2713,1250 2718,1227 2715,1179"/>
+                <Baseline points="616,1236 916,1239 1709,1211 2718,1227"/>
+                <Word id="segment_23">
+                    <Coords points="676,1173 675,1250 879,1257 880,1161"/>
+                    <Glyph id="char_49">
+                        <Coords points="676,1173 675,1250 675,1250 676,1173"/>
+                        <TextEquiv conf="0.2568"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_50">
+                        <Coords points="812,1169 811,1250 811,1250 812,1169"/>
+                        <TextEquiv conf="0.2224"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_51">
+                        <Coords points="880,1161 879,1257 879,1257 880,1161"/>
+                        <TextEquiv conf="0.9327"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4706"><Unicode>ıla</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_24">
+                    <Coords points="944,1163 947,1251 965,1257 961,1159"/>
+                    <Glyph id="char_52">
+                        <Coords points="944,1163 947,1251 965,1257 961,1159"/>
+                        <TextEquiv conf="0.9125"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9125"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_25">
+                    <Coords points="1106,1168 1109,1261 1286,1247 1284,1166"/>
+                    <Glyph id="char_53">
+                        <Coords points="1106,1168 1109,1261 1109,1261 1106,1168"/>
+                        <TextEquiv conf="0.2408"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_54">
+                        <Coords points="1233,1176 1236,1252 1236,1252 1233,1176"/>
+                        <TextEquiv conf="0.3888"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_55">
+                        <Coords points="1284,1166 1286,1247 1286,1247 1284,1166"/>
+                        <TextEquiv conf="0.9242"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5179"><Unicode>kar</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_26">
+                    <Coords points="1342,1158 1345,1241 1345,1241 1342,1158"/>
+                    <Glyph id="char_56">
+                        <Coords points="1342,1158 1345,1241 1345,1241 1342,1158"/>
+                        <TextEquiv conf="0.7424"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7424"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_27">
+                    <Coords points="1368,1157 1372,1249 1575,1262 1572,1172"/>
+                    <Glyph id="char_57">
+                        <Coords points="1368,1157 1372,1249 1372,1249 1368,1157"/>
+                        <TextEquiv conf="0.5379"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_58">
+                        <Coords points="1453,1157 1457,1254 1457,1254 1453,1157"/>
+                        <TextEquiv conf="0.5211"><Unicode>æ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_59">
+                        <Coords points="1462,1160 1465,1252 1465,1252 1462,1160"/>
+                        <TextEquiv conf="0.5726"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_60">
+                        <Coords points="1521,1165 1524,1250 1524,1250 1521,1165"/>
+                        <TextEquiv conf="0.5927"><Unicode>ꝛ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_61">
+                        <Coords points="1572,1172 1575,1262 1575,1262 1572,1172"/>
+                        <TextEquiv conf="0.7303"><Unicode>p</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5909"><Unicode>hæeꝛp</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_28">
+                    <Coords points="1735,1177 1734,1262 1760,1262 1761,1169"/>
+                    <Glyph id="char_62">
+                        <Coords points="1735,1177 1734,1262 1760,1262 1761,1169"/>
+                        <TextEquiv conf="0.9529"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9529"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_29">
+                    <Coords points="1786,1161 1785,1262 1946,1239 1947,1181"/>
+                    <Glyph id="char_63">
+                        <Coords points="1786,1161 1785,1262 1785,1262 1786,1161"/>
+                        <TextEquiv conf="0.1495"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_64">
+                        <Coords points="1871,1181 1870,1260 1870,1260 1871,1181"/>
+                        <TextEquiv conf="0.6956"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_65">
+                        <Coords points="1947,1181 1946,1239 1946,1239 1947,1181"/>
+                        <TextEquiv conf="0.7671"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5374"><Unicode>kar</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_30">
+                    <Coords points="2007,1165 2006,1239 2014,1239 2015,1161"/>
+                    <Glyph id="char_66">
+                        <Coords points="2007,1165 2006,1239 2014,1239 2015,1161"/>
+                        <TextEquiv conf="0.9673"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9673"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_31">
+                    <Coords points="2185,1162 2184,1252 2481,1251 2482,1179"/>
+                    <Glyph id="char_67">
+                        <Coords points="2185,1162 2184,1252 2184,1252 2185,1162"/>
+                        <TextEquiv conf="0.4592"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_68">
+                        <Coords points="2270,1155 2269,1241 2269,1241 2270,1155"/>
+                        <TextEquiv conf="0.3508"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_69">
+                        <Coords points="2439,1163 2438,1236 2438,1236 2439,1163"/>
+                        <TextEquiv conf="0.3204"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_70">
+                        <Coords points="2482,1179 2481,1251 2481,1251 2482,1179"/>
+                        <TextEquiv conf="0.3289"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3648"><Unicode>naae</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_32">
+                    <Coords points="2532,1179 2531,1245 2540,1242 2541,1179"/>
+                    <Glyph id="char_71">
+                        <Coords points="2532,1179 2531,1245 2540,1242 2541,1179"/>
+                        <TextEquiv conf="0.7962"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7962"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_33">
+                    <Coords points="2575,1179 2574,1238 2574,1238 2575,1179"/>
+                    <Glyph id="char_72">
+                        <Coords points="2575,1179 2574,1238 2574,1238 2575,1179"/>
+                        <TextEquiv conf="0.182"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.182"><Unicode>þ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5644"><Unicode>ıla kar hæeꝛp kar naae þ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_22e4186d-d522-44a2-879f-a7832dc95d73" custom="type {type:default;}">
+                <Coords points="362,1380 360,1449 445,1440 484,1453 487,1453 489,1453 491,1453 515,1442 531,1456 531,1458 533,1458 535,1458 538,1458 540,1458 570,1446 609,1458 612,1458 614,1458 692,1446 711,1460 711,1463 713,1463 715,1463 729,1463 752,1463 775,1463 794,1463 796,1391 796,1310 697,1308 695,1308 692,1308 612,1345 362,1320 362,1380"/>
+                <Baseline points="362,1380 796,1391"/>
+                <Word id="segment_34">
+                    <Coords points="385,1322 382,1447 382,1447 385,1322"/>
+                    <Glyph id="char_73">
+                        <Coords points="385,1322 382,1447 382,1447 385,1322"/>
+                        <TextEquiv conf="0.7438"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7438"><Unicode>ꞇ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_35">
+                    <Coords points="427,1327 424,1442 446,1440 449,1329"/>
+                    <Glyph id="char_74">
+                        <Coords points="427,1327 424,1442 446,1440 449,1329"/>
+                        <TextEquiv conf="0.6617"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6617"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_36">
+                    <Coords points="470,1331 467,1447 467,1447 470,1331"/>
+                    <Glyph id="char_75">
+                        <Coords points="470,1331 467,1447 467,1447 470,1331"/>
+                        <TextEquiv conf="0.4213"><Unicode>ꝥ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4213"><Unicode>ꝥ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_37">
+                    <Coords points="523,1336 520,1447 723,1463 727,1309"/>
+                    <Glyph id="char_76">
+                        <Coords points="523,1336 520,1447 542,1457 545,1338"/>
+                        <TextEquiv conf="0.6231"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_77">
+                        <Coords points="716,1308 712,1463 723,1463 727,1309"/>
+                        <TextEquiv conf="0.6167"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6199"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_38">
+                    <Coords points="748,1309 744,1463 744,1463 748,1309"/>
+                    <Glyph id="char_78">
+                        <Coords points="748,1309 744,1463 744,1463 748,1309"/>
+                        <TextEquiv conf="0.4702"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4702"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5895"><Unicode>ꞇ ꝥ  a</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_1a1db223-ea39-4cee-9322-148b051b049d" custom="type {type:default;}">
+                <Coords points="351,1470 351,1490 468,1490 471,1490 496,1476 503,1483 503,1486 505,1486 508,1486 510,1486 512,1486 515,1486 528,1474 725,1486 727,1486 729,1486 785,1472 803,1488 806,1488 808,1488 810,1488 939,1470 1023,1481 1025,1481 1027,1481 1069,1470 1090,1483 1092,1483 1094,1483 1096,1483 1205,1470 1221,1481 1224,1481 1226,1481 1228,1481 1230,1481 1265,1470 1429,1483 1431,1483 1489,1472 1491,1460 1484,1428 348,1433 351,1470"/>
+                <Baseline points="351,1470 1491,1460"/>
+                <Word id="segment_39">
+                    <Coords points="412,1433 412,1490 416,1490 416,1433"/>
+                    <Glyph id="char_79">
+                        <Coords points="412,1433 412,1490 416,1490 416,1433"/>
+                        <TextEquiv conf="0.513"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.513"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_40">
+                    <Coords points="457,1433 457,1490 489,1480 489,1432"/>
+                    <Glyph id="char_80">
+                        <Coords points="457,1433 457,1490 457,1490 457,1433"/>
+                        <TextEquiv conf="0.1966"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_81">
+                        <Coords points="489,1432 489,1480 489,1480 489,1432"/>
+                        <TextEquiv conf="0.2859"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2413"><Unicode>ꞇꞇ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_41">
+                    <Coords points="506,1432 506,1486 506,1486 506,1432"/>
+                    <Glyph id="char_82">
+                        <Coords points="506,1432 506,1486 506,1486 506,1432"/>
+                        <TextEquiv conf="0.8955"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8955"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_42">
+                    <Coords points="518,1432 518,1483 595,1478 595,1432"/>
+                    <Glyph id="char_83">
+                        <Coords points="518,1432 518,1483 518,1483 518,1432"/>
+                        <TextEquiv conf="0.2255"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_84">
+                        <Coords points="542,1432 542,1475 542,1475 542,1432"/>
+                        <TextEquiv conf="0.2098"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_85">
+                        <Coords points="579,1432 579,1477 579,1477 579,1432"/>
+                        <TextEquiv conf="0.2211"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_86">
+                        <Coords points="595,1432 595,1478 595,1478 595,1432"/>
+                        <TextEquiv conf="0.6902"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3366"><Unicode>elſa</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_43">
+                    <Coords points="624,1432 624,1480 624,1480 624,1432"/>
+                    <Glyph id="char_87">
+                        <Coords points="624,1432 624,1480 624,1480 624,1432"/>
+                        <TextEquiv conf="0.888"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.888"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_44">
+                    <Coords points="636,1432 636,1481 636,1481 636,1432"/>
+                    <Glyph id="char_88">
+                        <Coords points="636,1432 636,1481 636,1481 636,1432"/>
+                        <TextEquiv conf="0.32"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.32"><Unicode>þ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_45">
+                    <Coords points="713,1431 713,1485 819,1487 819,1431"/>
+                    <Glyph id="char_89">
+                        <Coords points="713,1431 713,1485 717,1486 717,1431"/>
+                        <TextEquiv conf="0.9234"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_90">
+                        <Coords points="815,1431 815,1487 819,1487 819,1431"/>
+                        <TextEquiv conf="0.6168"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7701"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_46">
+                    <Coords points="827,1431 827,1486 990,1477 990,1430"/>
+                    <Glyph id="char_91">
+                        <Coords points="827,1431 827,1486 827,1486 827,1431"/>
+                        <TextEquiv conf="0.2519"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_92">
+                        <Coords points="990,1430 990,1477 990,1477 990,1430"/>
+                        <TextEquiv conf="0.3049"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2784"><Unicode>le</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_47">
+                    <Coords points="1002,1430 1002,1478 1006,1479 1006,1430"/>
+                    <Glyph id="char_93">
+                        <Coords points="1002,1430 1002,1478 1006,1479 1006,1430"/>
+                        <TextEquiv conf="0.8274"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8274"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_48">
+                    <Coords points="1011,1430 1011,1479 1031,1480 1031,1430"/>
+                    <Glyph id="char_94">
+                        <Coords points="1011,1430 1011,1479 1011,1479 1011,1430"/>
+                        <TextEquiv conf="0.3744"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_95">
+                        <Coords points="1031,1430 1031,1480 1031,1480 1031,1430"/>
+                        <TextEquiv conf="0.3458"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3601"><Unicode>þa</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_49">
+                    <Coords points="1043,1430 1043,1477 1043,1477 1043,1430"/>
+                    <Glyph id="char_96">
+                        <Coords points="1043,1430 1043,1477 1043,1477 1043,1430"/>
+                        <TextEquiv conf="0.7252"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7252"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_50">
+                    <Coords points="1096,1430 1096,1483 1145,1477 1145,1429"/>
+                    <Glyph id="char_97">
+                        <Coords points="1096,1430 1096,1483 1096,1483 1096,1430"/>
+                        <TextEquiv conf="0.2652"><Unicode>æ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_98">
+                        <Coords points="1145,1429 1145,1477 1145,1477 1145,1429"/>
+                        <TextEquiv conf="0.1705"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2178"><Unicode>æv</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_51">
+                    <Coords points="1194,1429 1194,1471 1316,1474 1316,1429"/>
+                    <Glyph id="char_99">
+                        <Coords points="1194,1429 1194,1471 1198,1471 1198,1429"/>
+                        <TextEquiv conf="0.8321"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_100">
+                        <Coords points="1312,1429 1312,1474 1316,1474 1316,1429"/>
+                        <TextEquiv conf="0.8749"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8535"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_52">
+                    <Coords points="1328,1429 1328,1475 1328,1475 1328,1429"/>
+                    <Glyph id="char_101">
+                        <Coords points="1328,1429 1328,1475 1328,1475 1328,1429"/>
+                        <TextEquiv conf="0.2186"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2186"><Unicode>v</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_53">
+                    <Coords points="1385,1428 1385,1480 1450,1479 1450,1428"/>
+                    <Glyph id="char_102">
+                        <Coords points="1385,1428 1385,1480 1385,1480 1385,1428"/>
+                        <TextEquiv conf="0.7198"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_103">
+                        <Coords points="1450,1428 1450,1479 1450,1479 1450,1428"/>
+                        <TextEquiv conf="0.652"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6859"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5019"><Unicode> ꞇꞇ elſa þ  le þa æv  v  </Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_40b6cfaf-5e2f-479e-8186-b788ea9186e5" custom="type {type:default;}">
+                <Coords points="392,2550 344,2836 364,2854 420,2554 429,2450 406,2453 392,2550"/>
+                <Baseline points="392,2550 420,2554"/>
+                
+            </TextLine>
+<TextLine id="_003d1acf-94c6-4438-8a4a-65b7f50b2fe6" custom="type {type:default;}">
+                <Coords points="2547,570 2549,636 2598,627 2595,567 2588,510 2542,516 2547,570"/>
+                <Baseline points="2547,570 2595,567"/>
+                
+            </TextLine>
+<TextLine id="_abb1e158-3bed-4bee-9841-deb52748eae1" custom="type {type:default;}">
+                <Coords points="2452,669 2452,687 2722,687 2722,669 2722,625 2579,613 2577,613 2575,613 2526,634 2452,634 2452,669"/>
+                <Baseline points="2452,669 2722,669"/>
+                
+            </TextLine>
+<TextLine id="_12ab1d8a-924f-4cf6-85de-acfa3a92d1a8" custom="type {type:default;}">
+                <Coords points="401,904 401,920 942,893 1168,909 1170,909 1173,909 1175,909 1210,888 1316,900 1318,900 1321,900 1351,886 1565,886 1605,909 1607,909 1609,909 1612,911 1711,911 1711,909 1826,883 1912,906 1914,906 1916,906 1919,906 1986,881 2110,886 2138,904 2140,904 2143,904 2145,904 2288,886 2334,897 2337,897 2339,897 2341,897 2387,886 2420,900 2422,900 2424,900 2501,886 2501,881 2496,823 2341,823 2256,800 2254,800 2131,793 2129,793 2127,793 2083,805 1979,791 1976,791 1974,791 1896,814 1854,793 1852,793 1849,793 1678,796 1676,796 1621,814 1602,807 1600,807 1598,807 1595,807 1593,807 1556,833 1512,833 1468,805 1466,805 1464,805 1330,800 1327,800 1106,835 974,807 972,807 969,807 872,840 771,816 769,816 766,816 711,835 558,816 556,816 554,816 491,846 399,846 401,904"/>
+                <Baseline points="401,904 1484,870 2501,881"/>
+                <Word id="segment_54">
+                    <Coords points="407,846 409,920 409,920 407,846"/>
+                    <Glyph id="char_104">
+                        <Coords points="407,846 409,920 409,920 407,846"/>
+                        <TextEquiv conf="0.2227"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2227"><Unicode>n</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_55">
+                    <Coords points="465,846 467,917 475,916 473,846"/>
+                    <Glyph id="char_105">
+                        <Coords points="465,846 467,917 475,916 473,846"/>
+                        <TextEquiv conf="0.6858"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6858"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_56">
+                    <Coords points="498,843 500,915 992,897 989,810"/>
+                    <Glyph id="char_106">
+                        <Coords points="498,843 500,915 500,915 498,843"/>
+                        <TextEquiv conf="0.4415"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_107">
+                        <Coords points="604,822 606,910 606,910 604,822"/>
+                        <TextEquiv conf="0.3842"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_108">
+                        <Coords points="662,829 664,907 664,907 662,829"/>
+                        <TextEquiv conf="0.4433"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_109">
+                        <Coords points="711,835 713,904 713,904 711,835"/>
+                        <TextEquiv conf="0.43"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_110">
+                        <Coords points="793,821 795,900 795,900 793,821"/>
+                        <TextEquiv conf="0.2785"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_111">
+                        <Coords points="842,833 844,898 844,898 842,833"/>
+                        <TextEquiv conf="0.4087"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_112">
+                        <Coords points="883,836 885,896 885,896 883,836"/>
+                        <TextEquiv conf="0.598"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_113">
+                        <Coords points="941,817 943,893 943,893 941,817"/>
+                        <TextEquiv conf="0.7719"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_114">
+                        <Coords points="989,810 992,897 992,897 989,810"/>
+                        <TextEquiv conf="0.4176"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4637"><Unicode>arꞇırıkſe</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_57">
+                    <Coords points="1015,816 1017,898 1017,898 1015,816"/>
+                    <Glyph id="char_115">
+                        <Coords points="1015,816 1017,898 1017,898 1015,816"/>
+                        <TextEquiv conf="0.8611"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8611"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_58">
+                    <Coords points="1039,821 1041,900 1140,907 1138,830"/>
+                    <Glyph id="char_116">
+                        <Coords points="1039,821 1041,900 1041,900 1039,821"/>
+                        <TextEquiv conf="0.7286"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_117">
+                        <Coords points="1089,831 1091,904 1091,904 1089,831"/>
+                        <TextEquiv conf="0.1871"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_118">
+                        <Coords points="1138,830 1140,907 1140,907 1138,830"/>
+                        <TextEquiv conf="0.7353"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5503"><Unicode>laꞇ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_59">
+                    <Coords points="1195,821 1197,896 1214,888 1212,818"/>
+                    <Glyph id="char_119">
+                        <Coords points="1195,821 1197,896 1214,888 1212,818"/>
+                        <TextEquiv conf="0.9843"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9843"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_60">
+                    <Coords points="1245,813 1247,892 1477,886 1475,809"/>
+                    <Glyph id="char_120">
+                        <Coords points="1245,813 1247,892 1247,892 1245,813"/>
+                        <TextEquiv conf="0.3491"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_121">
+                        <Coords points="1293,805 1296,898 1296,898 1293,805"/>
+                        <TextEquiv conf="0.5168"><Unicode>i</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_122">
+                        <Coords points="1350,801 1353,886 1353,886 1350,801"/>
+                        <TextEquiv conf="0.6125"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_123">
+                        <Coords points="1424,804 1427,886 1427,886 1424,804"/>
+                        <TextEquiv conf="0.3525"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_124">
+                        <Coords points="1475,809 1477,886 1477,886 1475,809"/>
+                        <TextEquiv conf="0.9551"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5572"><Unicode>ſinır</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_61">
+                    <Coords points="1542,833 1541,886 1558,886 1559,831"/>
+                    <Glyph id="char_125">
+                        <Coords points="1542,833 1541,886 1558,886 1559,831"/>
+                        <TextEquiv conf="0.9916"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9916"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_62">
+                    <Coords points="1583,814 1582,896 1763,897 1764,794"/>
+                    <Glyph id="char_126">
+                        <Coords points="1583,814 1582,896 1582,896 1583,814"/>
+                        <TextEquiv conf="0.8282"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_127">
+                        <Coords points="1715,795 1714,908 1714,908 1715,795"/>
+                        <TextEquiv conf="0.6962"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_128">
+                        <Coords points="1764,794 1763,897 1763,897 1764,794"/>
+                        <TextEquiv conf="0.8236"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7827"><Unicode>mar</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_63">
+                    <Coords points="1821,793 1820,884 1820,884 1821,793"/>
+                    <Glyph id="char_129">
+                        <Coords points="1821,793 1820,884 1820,884 1821,793"/>
+                        <TextEquiv conf="0.5315"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5315"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_64">
+                    <Coords points="1846,793 1845,888 1903,904 1904,812"/>
+                    <Glyph id="char_130">
+                        <Coords points="1846,793 1845,888 1845,888 1846,793"/>
+                        <TextEquiv conf="0.6006"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_131">
+                        <Coords points="1904,812 1903,904 1903,904 1904,812"/>
+                        <TextEquiv conf="0.3933"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.497"><Unicode>er</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_65">
+                    <Coords points="1953,797 1952,894 1960,891 1961,795"/>
+                    <Glyph id="char_132">
+                        <Coords points="1953,797 1952,894 1960,891 1961,795"/>
+                        <TextEquiv conf="0.9011"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9011"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_66">
+                    <Coords points="1986,792 1985,881 2165,901 2166,795"/>
+                    <Glyph id="char_133">
+                        <Coords points="1986,792 1985,881 1985,881 1986,792"/>
+                        <TextEquiv conf="0.3525"><Unicode>f</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_134">
+                        <Coords points="2043,800 2042,883 2042,883 2043,800"/>
+                        <TextEquiv conf="0.6733"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_135">
+                        <Coords points="2117,796 2116,890 2116,890 2117,796"/>
+                        <TextEquiv conf="0.571"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_136">
+                        <Coords points="2166,795 2165,901 2165,901 2166,795"/>
+                        <TextEquiv conf="0.6001"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5492"><Unicode>fale</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_67">
+                    <Coords points="2216,798 2215,895 2215,895 2216,798"/>
+                    <Glyph id="char_137">
+                        <Coords points="2216,798 2215,895 2215,895 2216,798"/>
+                        <TextEquiv conf="0.5717"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5717"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_68">
+                    <Coords points="2240,799 2239,892 2387,886 2388,823"/>
+                    <Glyph id="char_138">
+                        <Coords points="2240,799 2239,892 2239,892 2240,799"/>
+                        <TextEquiv conf="0.2329"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_139">
+                        <Coords points="2388,823 2387,886 2387,886 2388,823"/>
+                        <TextEquiv conf="0.4234"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3282"><Unicode>þa</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.571"><Unicode>n arꞇırıkſe laꞇ ſinır mar er fale þa</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_6e761fe9-e1aa-4642-935e-d64bb247b122" custom="type {type:default;}">
+                <Coords points="424,1006 427,1050 489,1026 595,1036 600,1001 595,932 512,920 510,920 420,932 424,1006"/>
+                <Baseline points="424,1006 600,1001"/>
+                <Word id="segment_69">
+                    <Coords points="467,926 470,1033 470,1033 467,926"/>
+                    <Glyph id="char_140">
+                        <Coords points="467,926 470,1033 470,1033 467,926"/>
+                        <TextEquiv conf="0.8522"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8522"><Unicode>þ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_70">
+                    <Coords points="503,921 506,1028 523,1029 520,921"/>
+                    <Glyph id="char_141">
+                        <Coords points="503,921 506,1028 523,1029 520,921"/>
+                        <TextEquiv conf="0.9342"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9342"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_71">
+                    <Coords points="529,922 532,1030 532,1030 529,922"/>
+                    <Glyph id="char_142">
+                        <Coords points="529,922 532,1030 532,1030 529,922"/>
+                        <TextEquiv conf="0.1941"><Unicode>.</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1941"><Unicode>.</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.6602"><Unicode>þ .</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_5b418c9c-2f1d-4f55-99fd-1229c20635dc" custom="type {type:default;}">
+                <Coords points="1302,1437 1323,1442 1325,1363 1325,1236 1304,1230 1302,1363 1302,1437"/>
+                <Baseline points="1302,1363 1325,1363"/>
+                
+            </TextLine>
+<TextLine id="_be771eee-f946-41a7-92bb-67fae4eb9c09" custom="type {type:default;}">
+                <Coords points="1494,1361 1494,1375 1572,1382 1575,1359 1570,1301 1491,1296 1494,1361"/>
+                <Baseline points="1494,1361 1575,1359"/>
+                <Word id="segment_72">
+                    <Coords points="1504,1297 1506,1376 1506,1376 1504,1297"/>
+                    <Glyph id="char_143">
+                        <Coords points="1504,1297 1506,1376 1506,1376 1504,1297"/>
+                        <TextEquiv conf="0.5459"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5459"><Unicode>e</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5459"><Unicode>e</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_a5ddd79d-70d9-405a-911a-5f0a87e838e3" custom="type {type:default;}">
+                <Coords points="1635,1456 1635,1472 1727,1474 1732,1453 1727,1426 1632,1423 1635,1456"/>
+                <Baseline points="1635,1456 1732,1453"/>
+                
+            </TextLine>
+<TextLine id="_49ed9e45-ba14-456c-9e1e-9c44515a2833" custom="type {type:default;}">
+                <Coords points="1799,1446 1799,1465 1928,1465 1930,1465 1983,1449 2036,1460 2039,1460 2041,1460 2083,1446 2247,1451 2249,1435 2244,1403 2087,1396 2085,1396 2083,1396 2048,1410 2020,1398 2018,1398 2016,1398 2013,1398 2011,1398 1997,1410 1976,1398 1974,1398 1972,1398 1969,1398 1937,1412 1909,1400 1907,1400 1905,1400 1903,1400 1900,1400 1875,1416 1796,1416 1799,1446"/>
+                <Baseline points="1799,1446 2249,1435"/>
+                
+            </TextLine>
+<TextLine id="_9f0f9bca-e154-41ad-bdd5-ea35eb6f7abd" custom="type {type:default;}">
+                <Coords points="2475,1525 2473,1560 2595,1550 2718,1566 2722,1530 2722,1476 2651,1470 2648,1470 2646,1470 2644,1470 2600,1500 2475,1497 2475,1525"/>
+                <Baseline points="2475,1525 2722,1530"/>
+                <Word id="segment_73">
+                    <Coords points="2496,1497 2494,1558 2618,1553 2620,1486"/>
+                    <Glyph id="char_144">
+                        <Coords points="2496,1497 2494,1558 2494,1558 2496,1497"/>
+                        <TextEquiv conf="0.3227"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_145">
+                        <Coords points="2561,1499 2559,1553 2559,1553 2561,1499"/>
+                        <TextEquiv conf="0.2302"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_146">
+                        <Coords points="2620,1486 2618,1553 2618,1553 2620,1486"/>
+                        <TextEquiv conf="0.1813"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2447"><Unicode>þıſ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_74">
+                    <Coords points="2646,1470 2644,1556 2644,1556 2646,1470"/>
+                    <Glyph id="char_147">
+                        <Coords points="2646,1470 2644,1556 2644,1556 2646,1470"/>
+                        <TextEquiv conf="0.5533"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5533"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_75">
+                    <Coords points="2666,1471 2664,1559 2664,1559 2666,1471"/>
+                    <Glyph id="char_148">
+                        <Coords points="2666,1471 2664,1559 2664,1559 2666,1471"/>
+                        <TextEquiv conf="0.3028"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3028"><Unicode>ꝼ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3181"><Unicode>þıſ ꝼ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_3fc7668d-3fda-467e-b8f2-9852ad8d51bd" custom="type {type:default;}">
+                <Coords points="2581,1527 2558,1527 2535,1527 2512,1527 2489,1527 2487,1511 2316,1511 2314,1511 2311,1511 2309,1511 2290,1523 2228,1511 2226,1511 2224,1511 2154,1546 2004,1536 2002,1536 2000,1536 1972,1550 1639,1550 1533,1523 1531,1523 1344,1518 1341,1518 1339,1518 1304,1534 1168,1527 1166,1527 1163,1527 1055,1557 822,1557 780,1541 778,1541 775,1541 773,1541 720,1557 635,1523 632,1523 630,1523 538,1541 459,1534 459,1599 459,1624 720,1624 720,1622 722,1622 757,1608 836,1620 838,1620 840,1620 882,1606 951,1620 953,1620 1281,1617 1284,1617 1314,1603 1367,1617 1369,1617 1371,1617 1374,1617 1415,1606 1441,1617 1443,1617 1445,1617 1577,1615 1579,1615 1581,1615 1609,1596 1838,1596 1951,1596 1974,1610 1976,1610 1979,1610 1981,1610 2101,1596 2122,1610 2124,1610 2127,1610 2129,1610 2235,1594 2260,1610 2263,1610 2265,1610 2267,1613 2422,1613 2422,1610 2424,1610 2459,1592 2547,1592 2581,1608 2584,1608 2586,1608 2655,1606 2658,1576 2653,1534 2621,1539 2593,1527 2581,1527"/>
+                <Baseline points="459,1599 997,1601 1277,1587 1842,1590 2247,1573 2658,1576"/>
+                <Word id="segment_76">
+                    <Coords points="496,1537 496,1624 496,1624 496,1537"/>
+                    <Glyph id="char_149">
+                        <Coords points="496,1537 496,1624 496,1624 496,1537"/>
+                        <TextEquiv conf="0.9731"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9731"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_77">
+                    <Coords points="601,1529 601,1624 601,1624 601,1529"/>
+                    <Glyph id="char_150">
+                        <Coords points="601,1529 601,1624 601,1624 601,1529"/>
+                        <TextEquiv conf="0.8833"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8833"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_78">
+                    <Coords points="624,1524 624,1624 803,1615 803,1550"/>
+                    <Glyph id="char_151">
+                        <Coords points="624,1524 624,1624 624,1624 624,1524"/>
+                        <TextEquiv conf="0.4406"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_152">
+                        <Coords points="676,1539 676,1624 676,1624 676,1539"/>
+                        <TextEquiv conf="0.1207"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_153">
+                        <Coords points="736,1552 736,1616 736,1616 736,1552"/>
+                        <TextEquiv conf="0.3971"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_154">
+                        <Coords points="773,1541 773,1610 773,1610 773,1541"/>
+                        <TextEquiv conf="0.4129"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_155">
+                        <Coords points="803,1550 803,1615 803,1615 803,1550"/>
+                        <TextEquiv conf="0.5508"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3844"><Unicode>lualk</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_79">
+                    <Coords points="893,1557 893,1608 908,1611 908,1557"/>
+                    <Glyph id="char_156">
+                        <Coords points="893,1557 893,1608 908,1611 908,1557"/>
+                        <TextEquiv conf="0.9576"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9576"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_80">
+                    <Coords points="938,1557 938,1617 1029,1619 1026,1557"/>
+                    <Glyph id="char_157">
+                        <Coords points="938,1557 938,1617 938,1617 938,1557"/>
+                        <TextEquiv conf="0.2457"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_158">
+                        <Coords points="983,1557 983,1620 991,1620 991,1557"/>
+                        <TextEquiv conf="0.6161"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_159">
+                        <Coords points="1026,1557 1029,1619 1029,1619 1026,1557"/>
+                        <TextEquiv conf="0.3081"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.39"><Unicode>kag</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_81">
+                    <Coords points="1071,1553 1074,1619 1081,1619 1078,1551"/>
+                    <Glyph id="char_160">
+                        <Coords points="1071,1553 1074,1619 1081,1619 1078,1551"/>
+                        <TextEquiv conf="0.9039"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9039"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_82">
+                    <Coords points="1100,1544 1104,1619 1327,1606 1327,1523"/>
+                    <Glyph id="char_161">
+                        <Coords points="1100,1544 1104,1619 1104,1619 1100,1544"/>
+                        <TextEquiv conf="0.1778"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_162">
+                        <Coords points="1190,1528 1194,1618 1194,1618 1190,1528"/>
+                        <TextEquiv conf="0.2928"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_163">
+                        <Coords points="1242,1531 1246,1617 1246,1617 1242,1531"/>
+                        <TextEquiv conf="0.2417"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_164">
+                        <Coords points="1327,1523 1327,1606 1327,1606 1327,1523"/>
+                        <TextEquiv conf="0.5008"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3033"><Unicode>ſaar</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_83">
+                    <Coords points="1380,1519 1379,1616 1395,1611 1395,1519"/>
+                    <Glyph id="char_165">
+                        <Coords points="1380,1519 1379,1616 1395,1611 1395,1519"/>
+                        <TextEquiv conf="0.936"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.936"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_84">
+                    <Coords points="1417,1520 1417,1607 1634,1596 1634,1549"/>
+                    <Glyph id="char_166">
+                        <Coords points="1417,1520 1417,1607 1417,1607 1417,1520"/>
+                        <TextEquiv conf="0.4873"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_167">
+                        <Coords points="1492,1522 1491,1616 1491,1616 1492,1522"/>
+                        <TextEquiv conf="0.9274"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_168">
+                        <Coords points="1545,1526 1544,1615 1544,1615 1545,1526"/>
+                        <TextEquiv conf="0.3267"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_169">
+                        <Coords points="1589,1537 1589,1610 1589,1610 1589,1537"/>
+                        <TextEquiv conf="0.3352"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_170">
+                        <Coords points="1634,1549 1634,1596 1634,1596 1634,1549"/>
+                        <TextEquiv conf="0.4905"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5134"><Unicode>aauna</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_85">
+                    <Coords points="1724,1550 1724,1596 1739,1596 1739,1550"/>
+                    <Glyph id="char_171">
+                        <Coords points="1724,1550 1724,1596 1739,1596 1739,1550"/>
+                        <TextEquiv conf="0.9652"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9652"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_86">
+                    <Coords points="1762,1550 1762,1596 1956,1599 1954,1550"/>
+                    <Glyph id="char_172">
+                        <Coords points="1762,1550 1762,1596 1762,1596 1762,1550"/>
+                        <TextEquiv conf="0.1176"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_173">
+                        <Coords points="1857,1550 1859,1596 1859,1596 1857,1550"/>
+                        <TextEquiv conf="0.1914"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_174">
+                        <Coords points="1902,1550 1904,1596 1904,1596 1902,1550"/>
+                        <TextEquiv conf="0.2551"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_175">
+                        <Coords points="1954,1550 1956,1599 1956,1599 1954,1550"/>
+                        <TextEquiv conf="0.1375"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1754"><Unicode>vnee</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_87">
+                    <Coords points="2037,1538 2039,1603 2061,1601 2059,1540"/>
+                    <Glyph id="char_176">
+                        <Coords points="2037,1538 2039,1603 2061,1601 2059,1540"/>
+                        <TextEquiv conf="0.6948"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6948"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_88">
+                    <Coords points="2089,1542 2091,1597 2562,1599 2563,1527"/>
+                    <Glyph id="char_177">
+                        <Coords points="2089,1542 2091,1597 2091,1597 2089,1542"/>
+                        <TextEquiv conf="0.2253"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_178">
+                        <Coords points="2141,1545 2144,1608 2144,1608 2141,1545"/>
+                        <TextEquiv conf="0.567"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_179">
+                        <Coords points="2185,1530 2188,1601 2188,1601 2185,1530"/>
+                        <TextEquiv conf="0.3922"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_180">
+                        <Coords points="2278,1521 2277,1613 2277,1613 2278,1521"/>
+                        <TextEquiv conf="0.6606"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_181">
+                        <Coords points="2331,1511 2330,1613 2330,1613 2331,1511"/>
+                        <TextEquiv conf="0.4778"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_182">
+                        <Coords points="2375,1511 2374,1613 2374,1613 2375,1511"/>
+                        <TextEquiv conf="0.5204"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_183">
+                        <Coords points="2428,1511 2427,1608 2427,1608 2428,1511"/>
+                        <TextEquiv conf="0.5296"><Unicode>z</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_184">
+                        <Coords points="2563,1527 2562,1599 2562,1599 2563,1527"/>
+                        <TextEquiv conf="0.3058"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4598"><Unicode>heꝼıſıza</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.488"><Unicode>a lualk kag ſaar aauna vnee heꝼıſıza</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_247a7544-1605-40a2-ab36-41e64151adbc" custom="type {type:default;}">
+                <Coords points="475,1770 475,1825 565,1825 565,1823 568,1823 570,1823 591,1809 621,1823 623,1823 625,1823 628,1823 674,1809 706,1820 709,1820 711,1820 713,1820 715,1820 759,1788 923,1788 972,1823 974,1823 976,1823 979,1823 1083,1820 1083,1767 1078,1740 942,1726 939,1726 808,1737 785,1723 782,1723 780,1723 778,1723 775,1723 762,1730 729,1703 727,1703 725,1703 722,1703 720,1703 692,1714 681,1703 678,1703 676,1703 674,1703 521,1707 519,1707 517,1707 473,1730 475,1770"/>
+                <Baseline points="475,1770 1083,1767"/>
+                <Word id="segment_89">
+                    <Coords points="541,1706 541,1825 566,1823 566,1706"/>
+                    <Glyph id="char_185">
+                        <Coords points="541,1706 541,1825 541,1825 541,1706"/>
+                        <TextEquiv conf="0.3531"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_186">
+                        <Coords points="566,1706 566,1823 566,1823 566,1706"/>
+                        <TextEquiv conf="0.6919"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5225"><Unicode>al</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_90">
+                    <Coords points="640,1704 640,1819 648,1817 648,1704"/>
+                    <Glyph id="char_187">
+                        <Coords points="640,1704 640,1819 648,1817 648,1704"/>
+                        <TextEquiv conf="0.6654"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6654"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_91">
+                    <Coords points="673,1703 673,1809 706,1820 706,1709"/>
+                    <Glyph id="char_188">
+                        <Coords points="673,1703 673,1809 673,1809 673,1703"/>
+                        <TextEquiv conf="0.5943"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_189">
+                        <Coords points="706,1709 706,1820 706,1820 706,1709"/>
+                        <TextEquiv conf="0.2521"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4232"><Unicode>eſ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_92">
+                    <Coords points="739,1711 739,1802 929,1792 929,1727"/>
+                    <Glyph id="char_190">
+                        <Coords points="739,1711 739,1802 739,1802 739,1711"/>
+                        <TextEquiv conf="0.5477"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_191">
+                        <Coords points="921,1728 921,1788 929,1792 929,1727"/>
+                        <TextEquiv conf="0.8161"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6819"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_93">
+                    <Coords points="946,1726 946,1805 987,1823 987,1731"/>
+                    <Glyph id="char_192">
+                        <Coords points="946,1726 946,1805 946,1805 946,1726"/>
+                        <TextEquiv conf="0.6397"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_193">
+                        <Coords points="987,1731 987,1823 987,1823 987,1731"/>
+                        <TextEquiv conf="0.6412"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6405"><Unicode>el</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.578"><Unicode>al eſ  el</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_71cdb905-1f7a-47cb-b130-1feacf29295c" custom="type {type:default;}">
+                <Coords points="1207,1818 1254,1827 1256,1811 1251,1758 1205,1740 1207,1813 1207,1818"/>
+                <Baseline points="1207,1813 1256,1811"/>
+                
+            </TextLine>
+<TextLine id="_a2cc88fc-1b44-45a0-b1fa-650c4a935150" custom="type {type:default;}">
+                <Coords points="1332,1800 1332,1843 1519,1839 1521,1839 1524,1839 1581,1800 1614,1800 1665,1811 1667,1811 1669,1811 1672,1811 1702,1800 1732,1820 1734,1820 1736,1820 1739,1820 1741,1820 1794,1804 1810,1818 1810,1820 1812,1820 1815,1820 1817,1820 1819,1820 1822,1820 1845,1804 1882,1818 1884,1818 1886,1818 1889,1818 1891,1818 1919,1795 1942,1806 1944,1806 1946,1806 1949,1806 1951,1806 1974,1788 2039,1786 2120,1816 2124,1763 2115,1712 2090,1723 1935,1714 1933,1714 1930,1714 1928,1714 1907,1730 1782,1733 1718,1714 1715,1714 1713,1714 1711,1714 1709,1714 1709,1716 1688,1737 1658,1737 1595,1719 1593,1719 1547,1719 1545,1719 1542,1719 1540,1719 1540,1721 1524,1735 1397,1723 1394,1723 1392,1723 1327,1744 1332,1800"/>
+                <Baseline points="1332,1800 1528,1776 2124,1763"/>
+                <Word id="segment_94">
+                    <Coords points="1770,1729 1771,1811 1871,1814 1870,1731"/>
+                    <Glyph id="char_194">
+                        <Coords points="1770,1729 1771,1811 1771,1811 1770,1729"/>
+                        <TextEquiv conf="0.4732"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_195">
+                        <Coords points="1870,1731 1871,1814 1871,1814 1870,1731"/>
+                        <TextEquiv conf="0.2003"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3367"><Unicode>la</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_95">
+                    <Coords points="1935,1714 1937,1804 1937,1804 1935,1714"/>
+                    <Glyph id="char_196">
+                        <Coords points="1935,1714 1937,1804 1937,1804 1935,1714"/>
+                        <TextEquiv conf="0.5571"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5571"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4102"><Unicode>la </Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_0720e459-208a-4dde-a695-fb3444408fdd" custom="type {type:default;}">
+                <Coords points="515,1991 826,1991 826,1989 829,1989 831,1989 831,1986 847,1973 1034,1984 1036,1984 1039,1984 1090,1966 1129,1982 1131,1982 1133,1982 1221,1980 1224,1980 1226,1980 1254,1961 1304,1970 1307,1970 1374,1959 1394,1975 1397,1975 1399,1975 1401,1977 1454,1977 1454,1975 1563,1954 1644,1966 1646,1966 1648,1966 1651,1966 1667,1952 1993,1954 1995,1931 1988,1885 1944,1892 1889,1866 1886,1866 1884,1866 1882,1866 1879,1866 1833,1896 1796,1896 1775,1878 1775,1876 1773,1876 1771,1876 1704,1871 1702,1871 1699,1871 1697,1871 1658,1901 1531,1901 1464,1876 1461,1876 1459,1876 1376,1892 1300,1887 1297,1887 1295,1887 1242,1910 1191,1910 1163,1887 1161,1887 1159,1887 1157,1887 1154,1887 1124,1901 1002,1899 1000,1899 997,1899 995,1899 972,1913 824,1903 822,1903 819,1903 817,1903 803,1917 725,1894 722,1894 720,1894 563,1908 515,1896 515,1959 515,1991"/>
+                <Baseline points="515,1959 1115,1961 1995,1931"/>
+                <Word id="segment_96">
+                    <Coords points="640,1901 640,1991 856,1974 856,1905"/>
+                    <Glyph id="char_197">
+                        <Coords points="640,1901 640,1991 640,1991 640,1901"/>
+                        <TextEquiv conf="0.8798"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_198">
+                        <Coords points="758,1904 758,1991 758,1991 758,1904"/>
+                        <TextEquiv conf="0.3287"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_199">
+                        <Coords points="856,1905 856,1974 856,1974 856,1905"/>
+                        <TextEquiv conf="0.333"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5138"><Unicode>aaa</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_97">
+                    <Coords points="890,1907 890,1976 897,1976 897,1908"/>
+                    <Glyph id="char_200">
+                        <Coords points="890,1907 890,1976 897,1976 897,1908"/>
+                        <TextEquiv conf="0.5924"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5924"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_98">
+                    <Coords points="918,1909 918,1977 1085,1968 1085,1900"/>
+                    <Glyph id="char_201">
+                        <Coords points="918,1909 918,1977 918,1977 918,1909"/>
+                        <TextEquiv conf="0.8203"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_202">
+                        <Coords points="960,1912 960,1980 960,1980 960,1912"/>
+                        <TextEquiv conf="0.2244"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_203">
+                        <Coords points="1009,1899 1009,1983 1009,1983 1009,1899"/>
+                        <TextEquiv conf="0.1887"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_204">
+                        <Coords points="1085,1900 1085,1968 1085,1968 1085,1900"/>
+                        <TextEquiv conf="0.3592"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3982"><Unicode>erlı</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_99">
+                    <Coords points="1118,1901 1121,1979 1128,1981 1125,1901"/>
+                    <Glyph id="char_205">
+                        <Coords points="1118,1901 1121,1979 1128,1981 1125,1901"/>
+                        <TextEquiv conf="0.9256"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9256"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_100">
+                    <Coords points="1153,1888 1156,1981 1621,1963 1619,1901"/>
+                    <Glyph id="char_206">
+                        <Coords points="1153,1888 1156,1981 1156,1981 1153,1888"/>
+                        <TextEquiv conf="0.3832"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_207">
+                        <Coords points="1236,1910 1238,1972 1238,1972 1236,1910"/>
+                        <TextEquiv conf="0.4132"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_208">
+                        <Coords points="1285,1891 1287,1967 1287,1967 1285,1891"/>
+                        <TextEquiv conf="0.6371"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_209">
+                        <Coords points="1333,1889 1335,1965 1335,1965 1333,1889"/>
+                        <TextEquiv conf="0.1834"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_210">
+                        <Coords points="1430,1881 1434,1977 1434,1977 1430,1881"/>
+                        <TextEquiv conf="0.7153"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_211">
+                        <Coords points="1478,1881 1482,1970 1482,1970 1478,1881"/>
+                        <TextEquiv conf="0.2523"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_212">
+                        <Coords points="1528,1900 1530,1960 1530,1960 1528,1900"/>
+                        <TextEquiv conf="0.2282"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_213">
+                        <Coords points="1570,1901 1572,1955 1572,1955 1570,1901"/>
+                        <TextEquiv conf="0.26"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_214">
+                        <Coords points="1619,1901 1621,1963 1621,1963 1619,1901"/>
+                        <TextEquiv conf="0.4549"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.392"><Unicode>aerkſkkgr</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_101">
+                    <Coords points="1667,1894 1669,1952 1676,1952 1674,1889"/>
+                    <Glyph id="char_215">
+                        <Coords points="1667,1894 1669,1952 1676,1952 1674,1889"/>
+                        <TextEquiv conf="0.9211"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9211"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_102">
+                    <Coords points="1701,1871 1704,1952 1961,1954 1959,1890"/>
+                    <Glyph id="char_216">
+                        <Coords points="1701,1871 1704,1952 1704,1952 1701,1871"/>
+                        <TextEquiv conf="0.3006"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_217">
+                        <Coords points="1868,1873 1871,1953 1871,1953 1868,1873"/>
+                        <TextEquiv conf="0.2669"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_218">
+                        <Coords points="1917,1879 1919,1954 1919,1954 1917,1879"/>
+                        <TextEquiv conf="0.6352"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_219">
+                        <Coords points="1959,1890 1961,1954 1961,1954 1959,1890"/>
+                        <TextEquiv conf="0.7409"><Unicode>s</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4859"><Unicode>veks</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4802"><Unicode>aaa erlı aerkſkkgr veks</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_eb732b11-a528-44f2-a0a5-a5e2cba6af0c" custom="type {type:default;}">
+                <Coords points="2177,1862 2175,1883 2297,1873 2316,1890 2316,1892 2318,1892 2321,1892 2323,1892 2325,1892 2360,1878 2443,1878 2489,1899 2491,1899 2494,1899 2616,1890 2618,1878 2616,1825 2394,1823 2357,1793 2355,1793 2353,1793 2180,1783 2177,1862"/>
+                <Baseline points="2177,1862 2618,1878"/>
+                
+            </TextLine>
+<TextLine id="_b2bad02a-e573-4083-ba84-9e415cf82ee5" custom="type {type:default;}">
+                <Coords points="2180,1931 2180,1959 2205,1963 2207,1931 2207,1892 2180,1890 2180,1931"/>
+                <Baseline points="2180,1931 2207,1931"/>
+                
+            </TextLine>
+<TextLine id="_a2a00cb6-aef4-4148-a411-e087a35655d5" custom="type {type:default;}">
+                <Coords points="616,2109 616,2127 683,2141 685,2141 1011,2127 1062,2150 1064,2150 1066,2153 1200,2153 1200,2150 1203,2150 1284,2125 1431,2125 1489,2148 1491,2148 1494,2148 1725,2123 1766,2141 1769,2141 1849,2146 1852,2146 2351,2127 2378,2139 2381,2139 2383,2139 2385,2139 2473,2116 2515,2130 2517,2130 2519,2130 2618,2116 2667,2134 2669,2134 2812,2137 2815,2097 2812,2005 2764,2005 2678,1966 2676,1966 2565,1952 2563,1952 2103,1956 2101,1956 2048,1980 1974,1977 1972,1977 1969,1977 1923,1996 1896,1984 1893,1984 1891,1984 1819,1996 1752,1959 1750,1959 1748,1959 1646,1966 1644,1966 1565,1998 1461,2012 1427,1998 1424,1998 1422,1998 1420,1998 1348,2030 1265,2007 1263,2007 1260,2007 1163,2021 1066,2012 1064,2012 1062,2012 1018,2035 614,2037 616,2109"/>
+                <Baseline points="616,2109 1422,2086 2727,2086 2815,2097"/>
+                <Word id="segment_103">
+                    <Coords points="653,2037 656,2135 1055,2147 1052,2017"/>
+                    <Glyph id="char_220">
+                        <Coords points="653,2037 656,2135 656,2135 653,2037"/>
+                        <TextEquiv conf="0.4333"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_221">
+                        <Coords points="704,2037 707,2140 707,2140 704,2037"/>
+                        <TextEquiv conf="0.1383"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_222">
+                        <Coords points="820,2036 823,2135 823,2135 820,2036"/>
+                        <TextEquiv conf="0.1544"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_223">
+                        <Coords points="897,2036 900,2132 900,2132 897,2036"/>
+                        <TextEquiv conf="0.3482"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_224">
+                        <Coords points="962,2035 965,2129 965,2129 962,2035"/>
+                        <TextEquiv conf="0.2706"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_225">
+                        <Coords points="1052,2017 1055,2147 1055,2147 1052,2017"/>
+                        <TextEquiv conf="0.316"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2768"><Unicode>ſharka</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_104">
+                    <Coords points="1104,2015 1107,2153 1107,2153 1104,2015"/>
+                    <Glyph id="char_226">
+                        <Coords points="1104,2015 1107,2153 1107,2153 1104,2015"/>
+                        <TextEquiv conf="0.5878"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5878"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_105">
+                    <Coords points="1231,2011 1235,2140 1556,2141 1556,1999"/>
+                    <Glyph id="char_227">
+                        <Coords points="1231,2011 1235,2140 1235,2140 1231,2011"/>
+                        <TextEquiv conf="0.3999"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_228">
+                        <Coords points="1297,2016 1300,2125 1300,2125 1297,2016"/>
+                        <TextEquiv conf="0.3184"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_229">
+                        <Coords points="1412,2001 1416,2125 1416,2125 1412,2001"/>
+                        <TextEquiv conf="0.9023"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_230">
+                        <Coords points="1479,2010 1479,2144 1479,2144 1479,2010"/>
+                        <TextEquiv conf="0.3947"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_231">
+                        <Coords points="1556,1999 1556,2141 1556,2141 1556,1999"/>
+                        <TextEquiv conf="0.9904"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6011"><Unicode>anara</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_106">
+                    <Coords points="1608,1981 1608,2136 1647,2131 1647,1966"/>
+                    <Glyph id="char_232">
+                        <Coords points="1608,1981 1608,2136 1647,2131 1647,1966"/>
+                        <TextEquiv conf="0.9148"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9148"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_107">
+                    <Coords points="1672,1964 1672,2129 1672,2129 1672,1964"/>
+                    <Glyph id="char_233">
+                        <Coords points="1672,1964 1672,2129 1672,2129 1672,1964"/>
+                        <TextEquiv conf="0.186"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.186"><Unicode>n</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_108">
+                    <Coords points="1840,1993 1840,2145 1866,2145 1866,1988"/>
+                    <Glyph id="char_234">
+                        <Coords points="1840,1993 1840,2145 1866,2145 1866,1988"/>
+                        <TextEquiv conf="0.652"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.652"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_109">
+                    <Coords points="1904,1987 1904,2144 2510,2128 2510,1952"/>
+                    <Glyph id="char_235">
+                        <Coords points="1904,1987 1904,2144 1904,2144 1904,1987"/>
+                        <TextEquiv conf="0.2114"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_236">
+                        <Coords points="2381,1954 2381,2139 2381,2139 2381,1954"/>
+                        <TextEquiv conf="0.6679"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_237">
+                        <Coords points="2420,1953 2420,2130 2420,2130 2420,1953"/>
+                        <TextEquiv conf="0.7699"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_238">
+                        <Coords points="2471,1953 2471,2117 2471,2117 2471,1953"/>
+                        <TextEquiv conf="0.5944"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_239">
+                        <Coords points="2510,1952 2510,2128 2510,2128 2510,1952"/>
+                        <TextEquiv conf="0.6859"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5859"><Unicode>mlllm</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4968"><Unicode>ſharka anara n mlllm</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_fc8d0f3f-4568-4585-8bdf-16f81de895a7" custom="type {type:default;}">
+                <Coords points="1997,2263 1988,2215 1852,2201 1849,2201 1847,2201 1799,2220 1725,2206 1722,2206 1720,2206 1718,2206 1718,2208 1702,2224 1614,2224 1584,2201 1581,2201 1579,2201 1577,2201 1575,2201 1515,2224 1434,2201 1431,2201 1429,2201 1300,2206 1297,2206 1247,2231 1203,2210 1200,2210 1133,2208 1131,2208 1129,2208 1030,2240 960,2240 942,2224 942,2222 939,2222 937,2222 935,2222 891,2231 872,2217 872,2215 870,2215 868,2215 866,2215 863,2215 817,2240 780,2220 778,2220 713,2220 711,2220 709,2220 655,2243 642,2231 639,2231 637,2231 635,2231 632,2231 598,2243 558,2224 556,2224 554,2224 551,2224 542,2229 545,2282 545,2296 690,2287 734,2314 736,2314 739,2314 741,2314 845,2310 847,2310 903,2280 990,2280 1030,2298 1032,2298 1034,2298 1036,2298 1076,2282 1099,2298 1101,2298 1103,2298 1106,2298 1108,2298 1110,2298 1129,2282 1143,2293 1145,2293 1147,2293 1150,2293 1152,2293 1154,2293 1154,2291 1170,2275 1235,2273 1325,2300 1327,2300 1330,2300 1436,2298 1609,2266 1637,2266 1665,2289 1665,2291 1667,2291 1669,2291 1672,2293 1734,2293 1734,2291 1771,2289 1773,2289 1775,2289 1775,2287 1799,2266 1824,2275 1826,2275 1829,2275 1831,2275 1863,2261 2016,2280 2018,2273 2016,2270 1997,2263"/>
+                <Baseline points="545,2282 1648,2252 1963,2257 2018,2273"/>
+                <Word id="segment_110">
+                    <Coords points="564,2227 565,2295 679,2288 678,2233"/>
+                    <Glyph id="char_240">
+                        <Coords points="564,2227 565,2295 565,2295 564,2227"/>
+                        <TextEquiv conf="0.1159"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_241">
+                        <Coords points="591,2240 592,2293 592,2293 591,2240"/>
+                        <TextEquiv conf="0.4234"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_242">
+                        <Coords points="678,2233 679,2288 679,2288 678,2233"/>
+                        <TextEquiv conf="0.1057"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.215"><Unicode>gaa</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_111">
+                    <Coords points="724,2220 727,2310 727,2310 724,2220"/>
+                    <Glyph id="char_243">
+                        <Coords points="724,2220 727,2310 727,2310 724,2220"/>
+                        <TextEquiv conf="0.7167"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7167"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_112">
+                    <Coords points="744,2220 747,2314 747,2314 744,2220"/>
+                    <Glyph id="char_244">
+                        <Coords points="744,2220 747,2314 747,2314 744,2220"/>
+                        <TextEquiv conf="0.2048"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2048"><Unicode>ı</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_113">
+                    <Coords points="851,2221 854,2306 854,2306 851,2221"/>
+                    <Glyph id="char_245">
+                        <Coords points="851,2221 854,2306 854,2306 851,2221"/>
+                        <TextEquiv conf="0.7558"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7558"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_114">
+                    <Coords points="871,2215 873,2296 873,2296 871,2215"/>
+                    <Glyph id="char_246">
+                        <Coords points="871,2215 873,2296 873,2296 871,2215"/>
+                        <TextEquiv conf="0.5504"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5504"><Unicode>ı</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_115">
+                    <Coords points="892,2231 893,2285 899,2282 898,2230"/>
+                    <Glyph id="char_247">
+                        <Coords points="892,2231 893,2285 899,2282 898,2230"/>
+                        <TextEquiv conf="0.7282"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7282"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_116">
+                    <Coords points="919,2225 920,2280 1047,2293 1046,2235"/>
+                    <Glyph id="char_248">
+                        <Coords points="919,2225 920,2280 920,2280 919,2225"/>
+                        <TextEquiv conf="0.2421"><Unicode>b</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_249">
+                        <Coords points="985,2240 986,2280 986,2280 985,2240"/>
+                        <TextEquiv conf="0.3574"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_250">
+                        <Coords points="1046,2235 1047,2293 1047,2293 1046,2235"/>
+                        <TextEquiv conf="0.1136"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2377"><Unicode>bel</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_117">
+                    <Coords points="1079,2224 1080,2285 1080,2285 1079,2224"/>
+                    <Glyph id="char_251">
+                        <Coords points="1079,2224 1080,2285 1080,2285 1079,2224"/>
+                        <TextEquiv conf="0.5528"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5528"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_118">
+                    <Coords points="1198,2210 1200,2274 1895,2265 1896,2206"/>
+                    <Glyph id="char_252">
+                        <Coords points="1198,2210 1200,2274 1200,2274 1198,2210"/>
+                        <TextEquiv conf="0.2044"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_253">
+                        <Coords points="1520,2222 1521,2282 1521,2282 1520,2222"/>
+                        <TextEquiv conf="0.1375"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_254">
+                        <Coords points="1896,2206 1895,2265 1895,2265 1896,2206"/>
+                        <TextEquiv conf="0.3112"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2177"><Unicode>ıſſ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.368"><Unicode>gaa ı ı bel ıſſ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_3e145563-cea8-4bb2-8862-cfd91837ad89" custom="type {type:default;}">
+                <Coords points="575,2353 575,2374 660,2374 713,2404 715,2404 718,2404 720,2404 946,2400 949,2400 993,2377 1018,2393 1027,2349 1023,2321 951,2305 949,2305 946,2305 914,2321 801,2321 752,2303 750,2303 748,2303 745,2303 681,2321 572,2305 575,2353"/>
+                <Baseline points="575,2353 1027,2349"/>
+                <Word id="segment_119">
+                    <Coords points="589,2307 589,2374 616,2374 616,2311"/>
+                    <Glyph id="char_255">
+                        <Coords points="589,2307 589,2374 589,2374 589,2307"/>
+                        <TextEquiv conf="0.2115"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_256">
+                        <Coords points="616,2311 616,2374 616,2374 616,2311"/>
+                        <TextEquiv conf="0.7824"><Unicode>.</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4969"><Unicode>g.</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_120">
+                    <Coords points="623,2312 623,2374 629,2374 629,2313"/>
+                    <Glyph id="char_257">
+                        <Coords points="623,2312 623,2374 629,2374 629,2313"/>
+                        <TextEquiv conf="0.7531"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7531"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_121">
+                    <Coords points="636,2314 636,2374 779,2403 779,2313"/>
+                    <Glyph id="char_258">
+                        <Coords points="636,2314 636,2374 636,2374 636,2314"/>
+                        <TextEquiv conf="0.1335"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_259">
+                        <Coords points="738,2305 738,2404 738,2404 738,2305"/>
+                        <TextEquiv conf="0.2147"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_260">
+                        <Coords points="779,2313 779,2403 779,2403 779,2313"/>
+                        <TextEquiv conf="0.475"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2744"><Unicode>ſar</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_122">
+                    <Coords points="806,2321 806,2402 813,2402 813,2321"/>
+                    <Glyph id="char_261">
+                        <Coords points="806,2321 806,2402 813,2402 813,2321"/>
+                        <TextEquiv conf="0.8595"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8595"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_123">
+                    <Coords points="833,2321 833,2402 833,2402 833,2321"/>
+                    <Glyph id="char_262">
+                        <Coords points="833,2321 833,2402 833,2402 833,2321"/>
+                        <TextEquiv conf="0.1969"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1969"><Unicode>v</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_124">
+                    <Coords points="860,2321 860,2402 860,2402 860,2321"/>
+                    <Glyph id="char_263">
+                        <Coords points="860,2321 860,2402 860,2402 860,2321"/>
+                        <TextEquiv conf="0.5156"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5156"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_125">
+                    <Coords points="881,2321 881,2401 881,2401 881,2321"/>
+                    <Glyph id="char_264">
+                        <Coords points="881,2321 881,2401 881,2401 881,2321"/>
+                        <TextEquiv conf="0.2003"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2003"><Unicode>k</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4343"><Unicode>g. ſar v k</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_39a9d747-47da-4c9d-9c70-736bb700c609" custom="type {type:default;}">
+                <Coords points="558,2683 556,2697 667,2723 669,2723 775,2709 778,2688 778,2642 667,2621 665,2621 662,2621 660,2621 639,2637 558,2637 558,2683"/>
+                <Baseline points="558,2683 778,2688"/>
+                <Word id="segment_126">
+                    <Coords points="643,2634 641,2717 641,2717 643,2634"/>
+                    <Glyph id="char_265">
+                        <Coords points="643,2634 641,2717 641,2717 643,2634"/>
+                        <TextEquiv conf="0.5019"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5019"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5019"><Unicode> </Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_88952fb9-21d5-4b3c-8174-4463939a96b0" custom="type {type:default;}">
+                <Coords points="2475,2217 2475,2238 2581,2217 2637,2229 2639,2229 2642,2229 2720,2208 2750,2217 2755,2199 2745,2127 2692,2130 2644,2111 2642,2111 2639,2111 2593,2116 2591,2116 2588,2116 2561,2141 2468,2141 2475,2217"/>
+                <Baseline points="2475,2217 2755,2199"/>
+                <Word id="segment_127">
+                    <Coords points="2495,2141 2501,2233 2572,2219 2567,2135"/>
+                    <Glyph id="char_266">
+                        <Coords points="2495,2141 2501,2233 2501,2233 2495,2141"/>
+                        <TextEquiv conf="0.5842"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_267">
+                        <Coords points="2527,2141 2533,2227 2533,2227 2527,2141"/>
+                        <TextEquiv conf="0.2658"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_268">
+                        <Coords points="2567,2135 2572,2219 2572,2219 2567,2135"/>
+                        <TextEquiv conf="0.2051"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3517"><Unicode>lam</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3517"><Unicode>lam</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_4a8e9449-b003-4cb7-8ffb-a2594b5a821a" custom="type {type:default;}">
+                <Coords points="2605,2275 2602,2305 2715,2319 2718,2319 2720,2319 2775,2305 2826,2319 2833,2277 2833,2203 2757,2197 2755,2197 2752,2197 2750,2197 2695,2236 2605,2233 2605,2275"/>
+                <Baseline points="2605,2275 2833,2277"/>
+                
+            </TextLine>
+<TextLine id="_6e597102-6cc1-44b6-8e2e-34136c99ba14" custom="type {type:default;}">
+                <Coords points="778,2455 778,2497 840,2497 842,2497 907,2462 969,2485 972,2485 1073,2490 1076,2490 1078,2490 1133,2462 1258,2441 1316,2455 1318,2455 1321,2455 1545,2430 1718,2427 1750,2441 1752,2441 1755,2441 1757,2441 1759,2441 1782,2423 1893,2423 1972,2462 1974,2462 1976,2462 1979,2462 2064,2441 2230,2455 2233,2455 2235,2455 2323,2423 2381,2450 2383,2450 2385,2450 2549,2434 2782,2437 2787,2377 2778,2289 2584,2296 2581,2296 2538,2312 2501,2298 2498,2298 2496,2298 2318,2314 2006,2312 2004,2312 2002,2312 1889,2351 1577,2340 1575,2340 1572,2340 1521,2365 1360,2367 1309,2356 1307,2356 1304,2356 1302,2356 1272,2372 1011,2377 976,2365 974,2365 972,2365 773,2386 778,2455"/>
+                <Baseline points="778,2455 990,2432 1468,2411 2787,2377"/>
+                <Word id="segment_128">
+                    <Coords points="829,2380 842,2497 842,2497 829,2380"/>
+                    <Glyph id="char_269">
+                        <Coords points="829,2380 842,2497 842,2497 829,2380"/>
+                        <TextEquiv conf="0.4961"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4961"><Unicode>ı</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_129">
+                    <Coords points="859,2377 870,2482 870,2482 859,2377"/>
+                    <Glyph id="char_270">
+                        <Coords points="859,2377 870,2482 870,2482 859,2377"/>
+                        <TextEquiv conf="0.5334"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5334"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_130">
+                    <Coords points="1090,2375 1095,2481 1695,2427 1693,2344"/>
+                    <Glyph id="char_271">
+                        <Coords points="1090,2375 1095,2481 1095,2481 1090,2375"/>
+                        <TextEquiv conf="0.1925"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_272">
+                        <Coords points="1179,2374 1183,2454 1183,2454 1179,2374"/>
+                        <TextEquiv conf="0.2655"><Unicode>o</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_273">
+                        <Coords points="1297,2359 1301,2451 1301,2451 1297,2359"/>
+                        <TextEquiv conf="0.2272"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_274">
+                        <Coords points="1396,2367 1400,2446 1400,2446 1396,2367"/>
+                        <TextEquiv conf="0.6967"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_275">
+                        <Coords points="1506,2365 1508,2434 1508,2434 1506,2365"/>
+                        <TextEquiv conf="0.1843"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_276">
+                        <Coords points="1614,2341 1616,2429 1616,2429 1614,2341"/>
+                        <TextEquiv conf="0.6878"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_277">
+                        <Coords points="1693,2344 1695,2427 1695,2427 1693,2344"/>
+                        <TextEquiv conf="0.6157"><Unicode>⁊</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4099"><Unicode>rokıaa⁊</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_131">
+                    <Coords points="1733,2345 1735,2434 1735,2434 1733,2345"/>
+                    <Glyph id="char_278">
+                        <Coords points="1733,2345 1735,2434 1735,2434 1733,2345"/>
+                        <TextEquiv conf="0.5283"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5283"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_132">
+                    <Coords points="1762,2347 1764,2437 2692,2436 2689,2292"/>
+                    <Glyph id="char_279">
+                        <Coords points="1762,2347 1764,2437 1764,2437 1762,2347"/>
+                        <TextEquiv conf="0.5835"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_280">
+                        <Coords points="1861,2350 1863,2423 1863,2423 1861,2350"/>
+                        <TextEquiv conf="0.1626"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_281">
+                        <Coords points="1978,2320 1982,2461 1982,2461 1978,2320"/>
+                        <TextEquiv conf="0.8224"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_282">
+                        <Coords points="2067,2312 2070,2442 2070,2442 2067,2312"/>
+                        <TextEquiv conf="0.7457"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_283">
+                        <Coords points="2363,2310 2366,2443 2366,2443 2363,2310"/>
+                        <TextEquiv conf="0.3115"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_284">
+                        <Coords points="2591,2296 2594,2435 2594,2435 2591,2296"/>
+                        <TextEquiv conf="0.4406"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_285">
+                        <Coords points="2689,2292 2692,2436 2692,2436 2689,2292"/>
+                        <TextEquiv conf="0.1651"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4616"><Unicode>mſgıhan</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4505"><Unicode>ı rokıaa⁊ mſgıhan</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_1fa3a334-307a-4223-8886-4ad49f3df821" custom="type {type:default;}">
+                <Coords points="1000,2573 997,2640 1043,2653 1046,2653 1048,2653 1050,2653 1083,2640 1115,2653 1117,2653 1120,2653 1274,2642 1325,2653 1327,2653 1330,2653 1332,2653 1334,2653 1334,2651 1364,2623 1424,2635 1427,2635 1487,2623 1549,2649 1551,2649 1554,2649 1556,2649 1558,2649 1595,2623 1655,2623 1658,2566 1651,2473 1586,2478 1584,2478 1581,2478 1561,2497 1482,2473 1480,2473 1344,2473 1341,2473 1339,2473 1274,2497 1000,2487 1000,2573"/>
+                <Baseline points="1000,2573 1484,2580 1658,2566"/>
+                <Word id="segment_133">
+                    <Coords points="1101,2491 1099,2646 1541,2646 1529,2487"/>
+                    <Glyph id="char_286">
+                        <Coords points="1101,2491 1099,2646 1099,2646 1101,2491"/>
+                        <TextEquiv conf="0.4151"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_287">
+                        <Coords points="1438,2473 1436,2633 1436,2633 1438,2473"/>
+                        <TextEquiv conf="0.2048"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_288">
+                        <Coords points="1529,2487 1541,2646 1541,2646 1529,2487"/>
+                        <TextEquiv conf="0.2791"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2996"><Unicode>ſka</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.2996"><Unicode>ſka</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_0cd9fd61-08d8-4601-906a-ad2210c37728" custom="type {type:default;}">
+                <Coords points="1697,2566 1697,2587 1815,2587 1840,2605 1842,2605 1845,2605 1916,2607 1919,2607 1921,2607 1923,2607 1953,2580 2018,2580 2157,2605 2159,2605 2381,2598 2383,2598 2385,2598 2424,2573 2450,2582 2452,2582 2454,2582 2579,2566 2612,2589 2618,2536 2614,2492 2577,2483 2575,2483 2309,2510 2279,2492 2277,2492 2274,2492 2272,2492 2076,2497 2073,2497 2071,2497 2036,2520 1695,2520 1697,2566"/>
+                <Baseline points="1697,2566 2064,2547 2618,2536"/>
+                <Word id="segment_134">
+                    <Coords points="1969,2520 1972,2580 2604,2584 2602,2489"/>
+                    <Glyph id="char_289">
+                        <Coords points="1969,2520 1972,2580 1972,2580 1969,2520"/>
+                        <TextEquiv conf="0.2303"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_290">
+                        <Coords points="2046,2514 2049,2586 2049,2586 2046,2514"/>
+                        <TextEquiv conf="0.5509"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_291">
+                        <Coords points="2092,2497 2093,2594 2093,2594 2092,2497"/>
+                        <TextEquiv conf="0.3034"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_292">
+                        <Coords points="2145,2495 2148,2603 2148,2603 2145,2495"/>
+                        <TextEquiv conf="0.2378"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_293">
+                        <Coords points="2228,2493 2231,2603 2231,2603 2228,2493"/>
+                        <TextEquiv conf="0.274"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_294">
+                        <Coords points="2274,2492 2277,2601 2277,2601 2274,2492"/>
+                        <TextEquiv conf="0.6223"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_295">
+                        <Coords points="2328,2508 2330,2600 2330,2600 2328,2508"/>
+                        <TextEquiv conf="0.2848"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_296">
+                        <Coords points="2405,2500 2406,2584 2406,2584 2405,2500"/>
+                        <TextEquiv conf="0.4008"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_297">
+                        <Coords points="2487,2492 2489,2577 2489,2577 2487,2492"/>
+                        <TextEquiv conf="0.3582"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_298">
+                        <Coords points="2533,2487 2535,2572 2535,2572 2533,2487"/>
+                        <TextEquiv conf="0.5753"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_299">
+                        <Coords points="2564,2484 2566,2568 2566,2568 2564,2484"/>
+                        <TextEquiv conf="0.3432"><Unicode>ꝺ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_300">
+                        <Coords points="2602,2489 2604,2584 2604,2584 2602,2489"/>
+                        <TextEquiv conf="0.4358"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3847"><Unicode>alenıımıelꝺa</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3847"><Unicode>alenıımıelꝺa</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_f0b2bbb4-2481-4321-a258-87f859204be8" custom="type {type:default;}">
+                <Coords points="551,2764 551,2780 697,2776 745,2803 748,2803 750,2803 886,2808 889,2808 944,2806 946,2806 949,2806 949,2803 969,2787 1027,2803 1030,2803 1032,2803 1267,2799 1270,2799 1272,2799 1309,2769 1441,2790 1443,2790 1445,2790 1448,2790 1468,2771 1521,2787 1524,2787 1526,2787 1528,2787 1568,2767 1602,2785 1605,2785 1607,2785 1609,2785 1651,2769 1718,2783 1720,2783 1907,2748 2090,2748 2138,2778 2140,2778 2143,2778 2145,2778 2205,2773 2207,2725 2203,2674 1979,2683 1907,2640 1905,2640 1903,2640 1900,2640 1898,2640 1861,2656 1824,2628 1822,2628 1819,2628 1766,2623 1764,2623 1480,2642 1383,2630 1381,2630 1378,2630 1376,2630 1357,2644 1254,2633 1251,2633 1249,2633 1203,2653 1177,2642 1175,2642 1173,2642 1071,2663 1046,2656 1043,2656 1041,2656 1039,2656 1036,2656 974,2704 739,2697 736,2697 734,2697 732,2697 713,2711 549,2711 551,2764"/>
+                <Baseline points="551,2764 976,2760 1496,2723 2207,2725"/>
+                <Word id="segment_135">
+                    <Coords points="607,2711 607,2778 842,2806 841,2700"/>
+                    <Glyph id="char_301">
+                        <Coords points="607,2711 607,2778 607,2778 607,2711"/>
+                        <TextEquiv conf="0.6086"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_302">
+                        <Coords points="697,2711 697,2776 697,2776 697,2711"/>
+                        <TextEquiv conf="0.9263"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_303">
+                        <Coords points="785,2698 786,2804 786,2804 785,2698"/>
+                        <TextEquiv conf="0.9187"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_304">
+                        <Coords points="841,2700 842,2806 842,2806 841,2700"/>
+                        <TextEquiv conf="0.5231"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7442"><Unicode>huſv</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_136">
+                    <Coords points="898,2702 899,2808 910,2807 909,2702"/>
+                    <Glyph id="char_305">
+                        <Coords points="898,2702 899,2808 910,2807 909,2702"/>
+                        <TextEquiv conf="0.9289"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9289"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_137">
+                    <Coords points="920,2702 921,2807 921,2807 920,2702"/>
+                    <Glyph id="char_306">
+                        <Coords points="920,2702 921,2807 921,2807 920,2702"/>
+                        <TextEquiv conf="0.921"><Unicode>.</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.921"><Unicode>.</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_138">
+                    <Coords points="931,2703 932,2806 932,2806 931,2703"/>
+                    <Glyph id="char_307">
+                        <Coords points="931,2703 932,2806 932,2806 931,2703"/>
+                        <TextEquiv conf="0.6042"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6042"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_139">
+                    <Coords points="965,2704 966,2789 966,2789 965,2704"/>
+                    <Glyph id="char_308">
+                        <Coords points="965,2704 966,2789 966,2789 965,2704"/>
+                        <TextEquiv conf="0.3336"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3336"><Unicode>g</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_140">
+                    <Coords points="1016,2672 1025,2802 1025,2802 1016,2672"/>
+                    <Glyph id="char_309">
+                        <Coords points="1016,2672 1025,2802 1025,2802 1016,2672"/>
+                        <TextEquiv conf="0.6423"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6423"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_141">
+                    <Coords points="1026,2664 1036,2803 1036,2803 1026,2664"/>
+                    <Glyph id="char_310">
+                        <Coords points="1026,2664 1036,2803 1036,2803 1026,2664"/>
+                        <TextEquiv conf="0.536"><Unicode>.</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.536"><Unicode>.</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_142">
+                    <Coords points="1037,2656 1047,2803 1047,2803 1037,2656"/>
+                    <Glyph id="char_311">
+                        <Coords points="1037,2656 1047,2803 1047,2803 1037,2656"/>
+                        <TextEquiv conf="0.9031"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9031"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_143">
+                    <Coords points="1060,2660 1070,2802 1148,2801 1138,2649"/>
+                    <Glyph id="char_312">
+                        <Coords points="1060,2660 1070,2802 1070,2802 1060,2660"/>
+                        <TextEquiv conf="0.2025"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_313">
+                        <Coords points="1138,2649 1148,2801 1148,2801 1138,2649"/>
+                        <TextEquiv conf="0.2015"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.202"><Unicode>þn</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_144">
+                    <Coords points="1272,2635 1283,2790 1304,2773 1294,2637"/>
+                    <Glyph id="char_314">
+                        <Coords points="1272,2635 1283,2790 1304,2773 1294,2637"/>
+                        <TextEquiv conf="0.8836"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8836"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_145">
+                    <Coords points="1340,2642 1349,2775 1496,2779 1486,2642"/>
+                    <Glyph id="char_315">
+                        <Coords points="1340,2642 1349,2775 1349,2775 1340,2642"/>
+                        <TextEquiv conf="0.3037"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_316">
+                        <Coords points="1417,2634 1428,2788 1428,2788 1417,2634"/>
+                        <TextEquiv conf="0.2416"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_317">
+                        <Coords points="1486,2642 1496,2779 1496,2779 1486,2642"/>
+                        <TextEquiv conf="0.2727"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2727"><Unicode>gın</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_146">
+                    <Coords points="1570,2636 1570,2768 1581,2774 1581,2635"/>
+                    <Glyph id="char_318">
+                        <Coords points="1570,2636 1570,2768 1581,2774 1581,2635"/>
+                        <TextEquiv conf="0.8227"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8227"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_147">
+                    <Coords points="1592,2635 1592,2779 2131,2773 2131,2677"/>
+                    <Glyph id="char_319">
+                        <Coords points="1592,2635 1592,2779 1592,2779 1592,2635"/>
+                        <TextEquiv conf="0.4665"><Unicode>.</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_320">
+                        <Coords points="1637,2632 1637,2775 1637,2775 1637,2632"/>
+                        <TextEquiv conf="0.2966"><Unicode>⁊</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_321">
+                        <Coords points="1727,2625 1727,2782 1727,2782 1727,2625"/>
+                        <TextEquiv conf="0.3734"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_322">
+                        <Coords points="1794,2626 1794,2769 1794,2769 1794,2626"/>
+                        <TextEquiv conf="0.8583"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_323">
+                        <Coords points="1861,2656 1861,2757 1861,2757 1861,2656"/>
+                        <TextEquiv conf="0.3853"><Unicode>ð</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_324">
+                        <Coords points="1940,2660 1940,2748 1940,2748 1940,2660"/>
+                        <TextEquiv conf="0.9095"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_325">
+                        <Coords points="1985,2683 1985,2748 1985,2748 1985,2683"/>
+                        <TextEquiv conf="0.3963"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_326">
+                        <Coords points="2074,2679 2074,2748 2074,2748 2074,2679"/>
+                        <TextEquiv conf="0.3994"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_327">
+                        <Coords points="2131,2677 2131,2773 2131,2773 2131,2677"/>
+                        <TextEquiv conf="0.2175"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4781"><Unicode>.⁊þaðıkıa</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5584"><Unicode>huſv . g . þn gın .⁊þaðıkıa</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_941ac9fc-bfa6-44cf-8a93-5386edc033cc" custom="type {type:default;}">
+                <Coords points="533,2831 531,2838 662,2852 667,2836 665,2783 533,2790 533,2831"/>
+                <Baseline points="533,2831 667,2836"/>
+                <Word id="segment_148">
+                    <Coords points="549,2789 547,2840 547,2840 549,2789"/>
+                    <Glyph id="char_328">
+                        <Coords points="549,2789 547,2840 547,2840 549,2789"/>
+                        <TextEquiv conf="0.2061"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2061"><Unicode>ꞇ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_149">
+                    <Coords points="568,2788 566,2842 571,2842 573,2788"/>
+                    <Glyph id="char_329">
+                        <Coords points="568,2788 566,2842 571,2842 573,2788"/>
+                        <TextEquiv conf="0.5493"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5493"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3777"><Unicode>ꞇ </Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_ebf413fb-bef5-45ee-b6a0-616c2012b0c6" custom="type {type:default;}">
+                <Coords points="2288,2720 2288,2785 2429,2778 2431,2778 2434,2778 2484,2746 2605,2746 2639,2771 2642,2771 2644,2771 2646,2771 2688,2764 2720,2776 2722,2776 2725,2776 2727,2776 2729,2776 2729,2773 2752,2750 2752,2709 2748,2630 2658,2630 2655,2630 2653,2630 2588,2663 2510,2644 2508,2644 2286,2672 2288,2720"/>
+                <Baseline points="2288,2720 2752,2709"/>
+                <Word id="segment_150">
+                    <Coords points="2435,2653 2438,2775 2736,2766 2733,2630"/>
+                    <Glyph id="char_330">
+                        <Coords points="2435,2653 2438,2775 2438,2775 2435,2653"/>
+                        <TextEquiv conf="0.4178"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_331">
+                        <Coords points="2475,2648 2478,2750 2478,2750 2475,2648"/>
+                        <TextEquiv conf="0.3382"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_332">
+                        <Coords points="2683,2630 2686,2764 2686,2764 2683,2630"/>
+                        <TextEquiv conf="0.3696"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_333">
+                        <Coords points="2733,2630 2736,2766 2736,2766 2733,2630"/>
+                        <TextEquiv conf="0.171"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3242"><Unicode>ſııꝼ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3242"><Unicode>ſııꝼ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_e9a2896c-fcfb-442a-894b-2827999e975a" custom="type {type:default;}">
+                <Coords points="491,2928 491,2990 863,2986 1124,2960 1127,2960 1129,2960 1157,2942 1212,2965 1214,2965 1217,2965 1401,2930 1526,2944 1528,2944 1715,2921 1769,2947 1771,2947 1773,2947 1775,2947 1778,2947 1817,2923 1849,2933 1852,2933 1854,2933 1856,2933 1928,2914 2110,2930 2113,2930 2115,2930 2191,2900 2311,2896 2392,2896 2478,2928 2480,2928 2482,2928 2672,2921 2674,2891 2669,2792 2595,2783 2593,2783 2445,2799 2362,2767 2360,2767 2357,2767 2251,2776 2120,2755 2117,2755 2000,2778 1949,2755 1946,2755 1944,2755 1889,2767 1635,2762 1632,2762 1630,2762 1588,2783 1524,2767 1521,2767 1519,2767 1293,2773 1147,2799 1085,2787 1083,2787 1080,2787 944,2852 893,2843 891,2843 889,2843 831,2859 489,2868 491,2928"/>
+                <Baseline points="491,2928 1882,2863 2452,2868 2674,2891"/>
+                <Word id="segment_151">
+                    <Coords points="567,2866 573,2989 717,2988 711,2862"/>
+                    <Glyph id="char_334">
+                        <Coords points="567,2866 573,2989 573,2989 567,2866"/>
+                        <TextEquiv conf="0.5625"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_335">
+                        <Coords points="711,2862 717,2988 717,2988 711,2862"/>
+                        <TextEquiv conf="0.6325"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5975"><Unicode>ık</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_152">
+                    <Coords points="803,2860 809,2987 848,2986 842,2856"/>
+                    <Glyph id="char_336">
+                        <Coords points="803,2860 809,2987 848,2986 842,2856"/>
+                        <TextEquiv conf="0.9194"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9194"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_153">
+                    <Coords points="868,2849 874,2985 1227,2963 1219,2786"/>
+                    <Glyph id="char_337">
+                        <Coords points="868,2849 874,2985 874,2985 868,2849"/>
+                        <TextEquiv conf="0.2766"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_338">
+                        <Coords points="1075,2789 1083,2964 1083,2964 1075,2789"/>
+                        <TextEquiv conf="0.2401"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_339">
+                        <Coords points="1219,2786 1227,2963 1227,2963 1219,2786"/>
+                        <TextEquiv conf="0.2432"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2533"><Unicode>mþl</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_154">
+                    <Coords points="1324,2772 1332,2943 1345,2941 1337,2772"/>
+                    <Glyph id="char_340">
+                        <Coords points="1324,2772 1332,2943 1345,2941 1337,2772"/>
+                        <TextEquiv conf="0.8951"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8951"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_155">
+                    <Coords points="1376,2771 1383,2933 1476,2938 1468,2768"/>
+                    <Glyph id="char_341">
+                        <Coords points="1376,2771 1383,2933 1383,2933 1376,2771"/>
+                        <TextEquiv conf="0.5297"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_342">
+                        <Coords points="1468,2768 1476,2938 1476,2938 1468,2768"/>
+                        <TextEquiv conf="0.6231"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5764"><Unicode>gm</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_156">
+                    <Coords points="1756,2764 1764,2945 1764,2945 1756,2764"/>
+                    <Glyph id="char_343">
+                        <Coords points="1756,2764 1764,2945 1764,2945 1756,2764"/>
+                        <TextEquiv conf="0.6183"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6183"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_157">
+                    <Coords points="1874,2767 1881,2926 2635,2922 2649,2790"/>
+                    <Glyph id="char_344">
+                        <Coords points="1874,2767 1881,2926 1881,2926 1874,2767"/>
+                        <TextEquiv conf="0.1843"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_345">
+                        <Coords points="1971,2765 1970,2918 1970,2918 1971,2765"/>
+                        <TextEquiv conf="0.2435"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_346">
+                        <Coords points="2102,2758 2101,2929 2101,2929 2102,2758"/>
+                        <TextEquiv conf="0.7683"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_347">
+                        <Coords points="2155,2761 2154,2915 2154,2915 2155,2761"/>
+                        <TextEquiv conf="0.4639"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_348">
+                        <Coords points="2233,2773 2232,2899 2232,2899 2233,2773"/>
+                        <TextEquiv conf="0.347"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_349">
+                        <Coords points="2312,2771 2311,2896 2311,2896 2312,2771"/>
+                        <TextEquiv conf="0.5692"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_350">
+                        <Coords points="2417,2788 2416,2905 2416,2905 2417,2788"/>
+                        <TextEquiv conf="0.2935"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_351">
+                        <Coords points="2517,2791 2503,2927 2503,2927 2517,2791"/>
+                        <TextEquiv conf="0.2475"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_352">
+                        <Coords points="2609,2785 2594,2924 2594,2924 2609,2785"/>
+                        <TextEquiv conf="0.631"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_353">
+                        <Coords points="2649,2790 2635,2922 2635,2922 2649,2790"/>
+                        <TextEquiv conf="0.616"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4364"><Unicode>haıgınmklı</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4952"><Unicode>ık mþl gm haıgınmklı</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_66ba10cb-d65e-4a39-bce6-0e032cb73ef8" custom="type {type:default;}">
+                <Coords points="535,3067 535,3140 771,3138 773,3138 803,3124 872,3136 875,3136 877,3136 879,3136 939,3099 1066,3124 1069,3124 1189,3103 1284,3115 1286,3115 1288,3115 1353,3090 1563,3115 1565,3115 1568,3115 1662,3083 1806,3092 1808,3092 1810,3092 1847,3076 2087,3073 2193,3106 2196,3106 2198,3106 2392,3101 2394,3101 2457,3067 2545,3078 2547,3078 2743,3057 2743,3000 2736,2919 2563,2923 2561,2923 2427,2970 2378,2960 2376,2960 2175,2981 2145,2965 2143,2965 2140,2965 2138,2965 2087,2986 1609,2995 1533,2970 1531,2970 1528,2970 1489,2977 1429,2949 1427,2949 1424,2949 1062,2972 1027,2963 1025,2963 1023,2963 1020,2963 976,2986 849,2963 847,2963 845,2963 806,2981 759,2970 757,2970 755,2970 752,2970 704,2993 646,2988 644,2988 642,2988 639,2988 591,3020 533,3020 535,3067"/>
+                <Baseline points="535,3067 1988,3034 2189,3011 2743,3000"/>
+                <Word id="segment_158">
+                    <Coords points="560,3020 563,3140 855,3133 851,2963"/>
+                    <Glyph id="char_354">
+                        <Coords points="560,3020 563,3140 563,3140 560,3020"/>
+                        <TextEquiv conf="0.2234"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_355">
+                        <Coords points="647,2988 651,3139 651,3139 647,2988"/>
+                        <TextEquiv conf="0.6055"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_356">
+                        <Coords points="724,2983 728,3138 728,3138 724,2983"/>
+                        <TextEquiv conf="0.1664"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_357">
+                        <Coords points="813,2978 816,3126 816,3126 813,2978"/>
+                        <TextEquiv conf="0.4755"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_358">
+                        <Coords points="851,2963 855,3133 855,3133 851,2963"/>
+                        <TextEquiv conf="0.2171"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3376"><Unicode>ſgeıꝼ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_159">
+                    <Coords points="902,2973 905,3120 943,3100 940,2980"/>
+                    <Glyph id="char_359">
+                        <Coords points="902,2973 905,3120 943,3100 940,2980"/>
+                        <TextEquiv conf="0.8852"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8852"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_160">
+                    <Coords points="978,2985 981,3107 1782,3090 1780,2992"/>
+                    <Glyph id="char_360">
+                        <Coords points="978,2985 981,3107 981,3107 978,2985"/>
+                        <TextEquiv conf="0.3926"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_361">
+                        <Coords points="1054,2970 1057,3122 1057,3122 1054,2970"/>
+                        <TextEquiv conf="0.3931"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_362">
+                        <Coords points="1131,2968 1134,3113 1134,3113 1131,2968"/>
+                        <TextEquiv conf="0.9252"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_363">
+                        <Coords points="1232,2961 1235,3109 1235,3109 1232,2961"/>
+                        <TextEquiv conf="0.8178"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_364">
+                        <Coords points="1321,2956 1324,3101 1324,3101 1321,2956"/>
+                        <TextEquiv conf="0.523"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_365">
+                        <Coords points="1372,2952 1375,3093 1375,3093 1372,2952"/>
+                        <TextEquiv conf="0.7015"><Unicode>y</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_366">
+                        <Coords points="1474,2970 1477,3105 1477,3105 1474,2970"/>
+                        <TextEquiv conf="0.3486"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_367">
+                        <Coords points="1563,2980 1566,3115 1566,3115 1563,2980"/>
+                        <TextEquiv conf="0.5945"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_368">
+                        <Coords points="1653,2994 1655,3085 1655,3085 1653,2994"/>
+                        <TextEquiv conf="0.4682"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_369">
+                        <Coords points="1704,2993 1706,3086 1706,3086 1704,2993"/>
+                        <TextEquiv conf="0.4016"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_370">
+                        <Coords points="1780,2992 1782,3090 1782,3090 1780,2992"/>
+                        <TextEquiv conf="0.3427"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5372"><Unicode>ꝼunvlyarſnı</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_161">
+                    <Coords points="1831,2991 1833,3082 1871,3076 1869,2990"/>
+                    <Glyph id="char_371">
+                        <Coords points="1831,2991 1833,3082 1871,3076 1869,2990"/>
+                        <TextEquiv conf="0.9424"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9424"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_162">
+                    <Coords points="1907,2989 1909,3075 2289,3104 2287,2969"/>
+                    <Glyph id="char_372">
+                        <Coords points="1907,2989 1909,3075 1909,3075 1907,2989"/>
+                        <TextEquiv conf="0.4795"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_373">
+                        <Coords points="2081,2986 2091,3074 2091,3074 2081,2986"/>
+                        <TextEquiv conf="0.6836"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_374">
+                        <Coords points="2130,2968 2144,3091 2144,3091 2130,2968"/>
+                        <TextEquiv conf="0.8508"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_375">
+                        <Coords points="2198,2979 2200,3106 2200,3106 2198,2979"/>
+                        <TextEquiv conf="0.3759"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_376">
+                        <Coords points="2287,2969 2289,3104 2289,3104 2287,2969"/>
+                        <TextEquiv conf="0.6005"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.598"><Unicode>mlllr</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_163">
+                    <Coords points="2337,2964 2340,3102 2353,3102 2350,2963"/>
+                    <Glyph id="char_377">
+                        <Coords points="2337,2964 2340,3102 2353,3102 2350,2963"/>
+                        <TextEquiv conf="0.9803"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9803"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_164">
+                    <Coords points="2388,2962 2391,3101 2658,3066 2655,2921"/>
+                    <Glyph id="char_378">
+                        <Coords points="2388,2962 2391,3101 2391,3101 2388,2962"/>
+                        <TextEquiv conf="0.8007"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_379">
+                        <Coords points="2464,2957 2467,3068 2467,3068 2464,2957"/>
+                        <TextEquiv conf="0.3004"><Unicode>o</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_380">
+                        <Coords points="2655,2921 2658,3066 2658,3066 2655,2921"/>
+                        <TextEquiv conf="0.5249"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.542"><Unicode>þoı</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5563"><Unicode>ſgeıꝼ ꝼunvlyarſnı mlllr þoı</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_0873231d-ed8f-4103-88fa-f1789982312d" custom="type {type:text;}">
+<Coords points="2242,240 2284,249 2284,256 2221,256 2242,240"/>        </TextRegion>
+    </Page>
+</PcGts>

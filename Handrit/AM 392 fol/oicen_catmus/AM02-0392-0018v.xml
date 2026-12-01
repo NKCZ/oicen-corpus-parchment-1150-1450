@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T08:03:15.522848+00:00</Created>
+        <LastChange>2026-11-06T08:03:15.522848+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM02-0392-0018v.jpg" imageWidth="1382" imageHeight="1998">
+        <TextRegion id="_03a85783-c9d3-44d0-baed-35a15902c7c5" custom="type {type:text;}">
+<Coords points="505,408 527,435 610,421 703,439 717,421 730,439 509,452 743,461 845,444 900,475 912,452 930,506 946,479 956,515 1040,506 1072,537 1097,532 1097,593 1071,594 1093,603 1084,620 1032,611 986,624 1071,626 1066,651 1084,648 1084,669 1120,701 1111,731 1080,737 1106,780 1044,798 664,802 646,815 589,806 411,830 576,874 619,870 628,852 669,879 841,879 859,888 845,900 789,891 628,922 580,904 575,917 390,926 284,914 576,896 239,895 248,856 261,879 318,879 337,839 362,861 372,825 315,802 310,750 293,758 283,727 278,749 235,753 257,713 230,687 235,661 253,648 309,657 310,626 248,620 213,593 251,562 177,559 225,559 208,522 230,513 222,492 288,452 459,457 451,438 426,435 486,430 505,408"/>
+<TextLine id="_0a691b85-8baf-4274-bb9e-1e430fcdb43f" custom="type {type:default;}">
+                <Coords points="334,560 334,578 367,589 368,589 369,589 370,589 371,589 371,588 377,582 385,587 386,587 387,587 388,587 412,579 506,582 507,582 508,582 535,576 556,593 557,593 558,593 559,593 612,592 613,592 633,583 648,592 649,592 650,592 651,593 679,593 679,592 680,592 681,592 707,573 722,573 740,588 740,589 741,589 742,589 743,589 771,586 772,555 769,527 688,530 653,513 652,513 651,513 650,513 649,513 630,526 565,510 563,510 562,510 539,516 530,509 529,509 528,509 527,509 526,509 481,535 448,535 412,505 411,505 410,505 409,505 331,505 334,560"/>
+                <Baseline points="334,560 772,555"/>
+                <Word id="segment_0">
+                    <Coords points="389,505 390,586 663,593 663,518"/>
+                    <Glyph id="char_0">
+                        <Coords points="389,505 390,586 390,586 389,505"/>
+                        <TextEquiv conf="0.3167"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_1">
+                        <Coords points="427,517 427,579 427,579 427,517"/>
+                        <TextEquiv conf="0.339"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_2">
+                        <Coords points="446,533 446,580 446,580 446,533"/>
+                        <TextEquiv conf="0.3659"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_3">
+                        <Coords points="477,535 477,581 477,581 477,535"/>
+                        <TextEquiv conf="0.4955"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_4">
+                        <Coords points="550,513 551,589 551,589 550,513"/>
+                        <TextEquiv conf="0.3828"><Unicode>ꝺ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_5">
+                        <Coords points="575,513 576,593 576,593 575,513"/>
+                        <TextEquiv conf="0.2525"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_6">
+                        <Coords points="663,518 663,593 663,593 663,518"/>
+                        <TextEquiv conf="0.3469"><Unicode>o</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.357"><Unicode>ıꞇꞇıꝺuo</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_1">
+                    <Coords points="682,527 682,591 694,582 694,530"/>
+                    <Glyph id="char_7">
+                        <Coords points="682,527 682,591 694,582 694,530"/>
+                        <TextEquiv conf="0.8425"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8425"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_2">
+                    <Coords points="707,529 707,573 738,587 738,528"/>
+                    <Glyph id="char_8">
+                        <Coords points="707,529 707,573 707,573 707,529"/>
+                        <TextEquiv conf="0.9301"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_9">
+                        <Coords points="738,528 738,587 738,587 738,528"/>
+                        <TextEquiv conf="0.5296"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7299"><Unicode>an</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4802"><Unicode>ıꞇꞇıꝺuo an</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_7384027e-0971-42aa-a876-4cec5dbc48ec" custom="type {type:default;}">
+                <Coords points="1066,624 1055,624 1044,624 1033,624 1022,624 1011,624 1000,624 989,624 987,614 965,614 959,608 959,607 957,607 956,607 955,607 954,607 953,607 945,614 888,614 878,608 876,608 875,608 874,608 873,608 858,613 825,604 824,604 823,604 785,608 763,593 762,593 761,593 760,593 698,603 687,594 687,593 686,593 684,593 620,593 619,593 618,593 593,603 571,593 570,593 569,593 568,593 528,613 491,606 490,606 466,611 447,594 447,593 446,593 445,593 444,593 397,600 389,593 388,593 387,593 345,593 345,632 347,658 350,654 359,661 360,661 361,661 362,661 364,661 379,654 394,661 395,661 396,661 397,661 418,654 442,671 444,671 445,671 446,672 505,672 505,671 506,671 507,671 507,670 525,654 592,654 613,668 614,668 616,668 617,668 650,661 698,671 699,672 854,672 854,671 855,671 908,654 939,664 940,664 941,664 942,664 943,664 960,654 991,654 997,660 997,661 999,661 1000,661 1001,661 1032,654 1057,661 1058,661 1060,661 1061,661 1077,653 1077,632 1077,619 1066,624"/>
+                <Baseline points="345,632 1077,632"/>
+                <Word id="segment_3">
+                    <Coords points="366,593 366,660 409,657 409,598"/>
+                    <Glyph id="char_10">
+                        <Coords points="366,593 366,660 366,660 366,593"/>
+                        <TextEquiv conf="0.3596"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_11">
+                        <Coords points="393,596 393,661 393,661 393,596"/>
+                        <TextEquiv conf="0.3284"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_12">
+                        <Coords points="409,598 409,657 409,657 409,598"/>
+                        <TextEquiv conf="0.4015"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3632"><Unicode>kıa</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_4">
+                    <Coords points="425,596 425,659 431,663 431,595"/>
+                    <Glyph id="char_13">
+                        <Coords points="425,596 425,659 431,663 431,595"/>
+                        <TextEquiv conf="0.8977"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8977"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_5">
+                    <Coords points="441,593 441,670 522,657 522,612"/>
+                    <Glyph id="char_14">
+                        <Coords points="441,593 441,670 441,670 441,593"/>
+                        <TextEquiv conf="0.8566"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_15">
+                        <Coords points="452,598 452,672 452,672 452,598"/>
+                        <TextEquiv conf="0.6293"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_16">
+                        <Coords points="473,610 473,672 473,672 473,610"/>
+                        <TextEquiv conf="0.5197"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_17">
+                        <Coords points="495,607 495,672 495,672 495,607"/>
+                        <TextEquiv conf="0.8022"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_18">
+                        <Coords points="522,612 522,657 522,657 522,612"/>
+                        <TextEquiv conf="0.3542"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6324"><Unicode>laꝼꝼu</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_6">
+                    <Coords points="570,593 570,654 575,654 575,595"/>
+                    <Glyph id="char_19">
+                        <Coords points="570,593 570,654 575,654 575,595"/>
+                        <TextEquiv conf="0.904"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.904"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_7">
+                    <Coords points="591,602 591,654 591,654 591,602"/>
+                    <Glyph id="char_20">
+                        <Coords points="591,602 591,654 591,654 591,602"/>
+                        <TextEquiv conf="0.1614"><Unicode>o</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1614"><Unicode>o</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_8">
+                    <Coords points="618,593 618,668 623,667 623,593"/>
+                    <Glyph id="char_21">
+                        <Coords points="618,593 618,668 623,667 623,593"/>
+                        <TextEquiv conf="0.8808"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8808"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_9">
+                    <Coords points="634,593 634,664 655,662 655,593"/>
+                    <Glyph id="char_22">
+                        <Coords points="634,593 634,664 634,664 634,593"/>
+                        <TextEquiv conf="0.5566"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_23">
+                        <Coords points="655,593 655,662 655,662 655,593"/>
+                        <TextEquiv conf="0.8675"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7121"><Unicode>ſe</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_10">
+                    <Coords points="666,593 666,664 671,665 671,593"/>
+                    <Glyph id="char_24">
+                        <Coords points="666,593 666,664 671,665 671,593"/>
+                        <TextEquiv conf="0.6444"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6444"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_11">
+                    <Coords points="698,603 698,671 752,672 752,594"/>
+                    <Glyph id="char_25">
+                        <Coords points="698,603 698,671 698,671 698,603"/>
+                        <TextEquiv conf="0.3311"><Unicode>ꜹ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_26">
+                        <Coords points="725,599 725,672 725,672 725,599"/>
+                        <TextEquiv conf="0.5173"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_27">
+                        <Coords points="752,594 752,672 752,672 752,594"/>
+                        <TextEquiv conf="0.3638"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4041"><Unicode>ꜹra</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_12">
+                    <Coords points="821,604 821,672 944,663 944,614"/>
+                    <Glyph id="char_28">
+                        <Coords points="821,604 821,672 832,672 832,606"/>
+                        <TextEquiv conf="0.8557"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_29">
+                        <Coords points="939,614 939,664 944,663 944,614"/>
+                        <TextEquiv conf="0.5351"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6954"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_13">
+                    <Coords points="998,624 998,661 1008,659 1008,624"/>
+                    <Glyph id="char_30">
+                        <Coords points="998,624 998,661 998,661 998,624"/>
+                        <TextEquiv conf="0.6211"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_31">
+                        <Coords points="1008,624 1008,659 1008,659 1008,624"/>
+                        <TextEquiv conf="0.256"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4386"><Unicode>ll</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5747"><Unicode>kıa laꝼꝼu o ſe ꜹra  ll</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_2e397d56-b758-486a-98b4-7cbb68c044b3" custom="type {type:default;}">
+                <Coords points="349,720 349,734 427,744 428,744 448,743 449,743 450,743 450,742 461,733 499,733 519,742 520,742 521,742 522,742 557,731 587,741 588,741 589,741 590,741 591,741 604,731 664,733 679,741 680,741 681,742 743,742 743,741 744,741 784,729 838,729 844,734 845,734 846,734 848,734 890,728 911,739 912,739 913,739 1007,738 1009,738 1026,730 1044,738 1045,738 1046,738 1085,733 1085,714 1083,687 1036,687 1011,679 1010,679 1009,679 1007,679 1006,679 995,687 979,679 977,679 976,679 921,688 895,671 894,671 893,671 892,671 864,672 863,672 862,672 838,689 815,678 814,678 813,678 812,678 783,689 705,673 704,673 623,682 600,677 599,677 598,677 597,677 596,677 580,690 557,692 492,687 491,687 460,692 439,677 438,677 437,677 436,677 348,678 349,720"/>
+                <Baseline points="349,720 795,711 1085,714"/>
+                <Word id="segment_14">
+                    <Coords points="372,678 373,737 407,741 406,677"/>
+                    <Glyph id="char_32">
+                        <Coords points="372,678 373,737 373,737 372,678"/>
+                        <TextEquiv conf="0.1658"><Unicode></Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_33">
+                        <Coords points="406,677 407,741 407,741 406,677"/>
+                        <TextEquiv conf="0.2122"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.189"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_15">
+                    <Coords points="420,677 421,743 484,733 483,688"/>
+                    <Glyph id="char_34">
+                        <Coords points="420,677 421,743 426,744 425,677"/>
+                        <TextEquiv conf="0.787"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_35">
+                        <Coords points="478,689 479,733 484,733 483,688"/>
+                        <TextEquiv conf="0.9255"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8563"><Unicode>  </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_16">
+                    <Coords points="497,687 498,733 532,739 531,690"/>
+                    <Glyph id="char_36">
+                        <Coords points="497,687 498,733 498,733 497,687"/>
+                        <TextEquiv conf="0.8321"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_37">
+                        <Coords points="512,689 513,739 513,739 512,689"/>
+                        <TextEquiv conf="0.7287"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_38">
+                        <Coords points="531,690 532,739 532,739 531,690"/>
+                        <TextEquiv conf="0.3361"><Unicode>ð</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6323"><Unicode>ſeð</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_17">
+                    <Coords points="555,692 556,731 566,734 565,691"/>
+                    <Glyph id="char_39">
+                        <Coords points="555,692 556,731 566,734 565,691"/>
+                        <TextEquiv conf="0.933"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.933"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_18">
+                    <Coords points="579,690 580,739 773,732 772,687"/>
+                    <Glyph id="char_40">
+                        <Coords points="579,690 580,739 580,739 579,690"/>
+                        <TextEquiv conf="0.801"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_41">
+                        <Coords points="608,679 609,731 609,731 608,679"/>
+                        <TextEquiv conf="0.6586"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_42">
+                        <Coords points="632,681 633,732 633,732 632,681"/>
+                        <TextEquiv conf="0.5987"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_43">
+                        <Coords points="651,679 652,733 652,733 651,679"/>
+                        <TextEquiv conf="0.3481"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_44">
+                        <Coords points="671,677 672,737 672,737 671,677"/>
+                        <TextEquiv conf="0.3866"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_45">
+                        <Coords points="729,678 731,742 731,742 729,678"/>
+                        <TextEquiv conf="0.3838"><Unicode>ı</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_46">
+                        <Coords points="743,681 745,741 745,741 743,681"/>
+                        <TextEquiv conf="0.6756"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_47">
+                        <Coords points="772,687 773,732 773,732 772,687"/>
+                        <TextEquiv conf="0.4291"><Unicode>o</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5352"><Unicode>arlelıno</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_19">
+                    <Coords points="786,688 787,729 792,729 791,686"/>
+                    <Glyph id="char_48">
+                        <Coords points="786,688 787,729 792,729 791,686"/>
+                        <TextEquiv conf="0.8505"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8505"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_20">
+                    <Coords points="807,680 807,729 807,729 807,680"/>
+                    <Glyph id="char_49">
+                        <Coords points="807,680 807,729 807,729 807,680"/>
+                        <TextEquiv conf="0.3608"><Unicode>v</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3608"><Unicode>v</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_21">
+                    <Coords points="845,684 845,734 850,734 850,680"/>
+                    <Glyph id="char_50">
+                        <Coords points="845,684 845,734 850,734 850,680"/>
+                        <TextEquiv conf="0.7418"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7418"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_22">
+                    <Coords points="908,680 908,737 932,739 932,686"/>
+                    <Glyph id="char_51">
+                        <Coords points="908,680 908,737 908,737 908,680"/>
+                        <TextEquiv conf="0.9028"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_52">
+                        <Coords points="932,686 932,739 932,739 932,686"/>
+                        <TextEquiv conf="0.3768"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6398"><Unicode>un</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_23">
+                    <Coords points="1014,680 1014,736 1019,733 1019,682"/>
+                    <Glyph id="char_53">
+                        <Coords points="1014,680 1014,736 1019,733 1019,682"/>
+                        <TextEquiv conf="0.6518"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6518"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_24">
+                    <Coords points="1043,687 1043,737 1043,737 1043,687"/>
+                    <Glyph id="char_54">
+                        <Coords points="1043,687 1043,737 1043,737 1043,687"/>
+                        <TextEquiv conf="0.2591"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2591"><Unicode>e</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5803"><Unicode>a  ſeð arlelıno v un e</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_0d41380b-d002-4159-b24e-c0e7d8928859" custom="type {type:default;}">
+                <Coords points="348,799 397,796 415,813 415,814 416,814 417,814 430,815 431,815 493,813 495,813 496,813 496,812 517,793 537,799 538,799 539,799 540,799 541,799 541,798 547,792 614,791 647,801 648,801 649,801 699,798 721,808 722,808 723,808 724,808 725,808 742,796 751,804 751,805 752,805 753,805 754,805 755,805 770,798 823,804 824,804 825,804 853,789 878,788 878,762 875,727 793,725 792,725 791,725 760,742 739,742 728,732 728,731 727,731 725,731 724,731 723,731 722,731 704,742 679,732 678,732 677,732 676,732 674,732 662,741 648,729 648,728 647,728 646,728 644,728 590,734 578,730 577,730 576,730 575,730 523,748 468,750 428,750 418,742 417,742 416,742 415,742 414,742 395,748 379,737 378,737 377,737 376,737 375,737 357,744 348,741 348,770 348,799"/>
+                <Baseline points="348,770 480,772 769,760 878,762"/>
+                <Word id="segment_25">
+                    <Coords points="381,739 381,797 512,797 510,748"/>
+                    <Glyph id="char_55">
+                        <Coords points="381,739 381,797 381,797 381,739"/>
+                        <TextEquiv conf="0.6275"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_56">
+                        <Coords points="402,746 402,800 402,800 402,746"/>
+                        <TextEquiv conf="0.3274"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_57">
+                        <Coords points="418,742 417,814 417,814 418,742"/>
+                        <TextEquiv conf="0.9541"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_58">
+                        <Coords points="429,750 428,815 428,815 429,750"/>
+                        <TextEquiv conf="0.4015"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_59">
+                        <Coords points="446,750 445,815 445,815 446,750"/>
+                        <TextEquiv conf="0.7922"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_60">
+                        <Coords points="462,750 461,814 466,814 467,750"/>
+                        <TextEquiv conf="0.7941"><Unicode>n</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_61">
+                        <Coords points="482,749 485,813 485,813 482,749"/>
+                        <TextEquiv conf="0.7066"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_62">
+                        <Coords points="510,748 512,797 512,797 510,748"/>
+                        <TextEquiv conf="0.6021"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6507"><Unicode>keleꝼnuꞇ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_26">
+                    <Coords points="531,745 533,798 544,795 542,742"/>
+                    <Glyph id="char_63">
+                        <Coords points="531,745 533,798 544,795 542,742"/>
+                        <TextEquiv conf="0.8683"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8683"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_27">
+                    <Coords points="553,738 555,792 620,793 617,731"/>
+                    <Glyph id="char_64">
+                        <Coords points="553,738 555,792 555,792 553,738"/>
+                        <TextEquiv conf="0.1707"><Unicode>ꝺ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_65">
+                        <Coords points="617,731 620,793 620,793 617,731"/>
+                        <TextEquiv conf="0.9657"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5682"><Unicode>ꝺe</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_28">
+                    <Coords points="628,730 631,796 636,798 633,729"/>
+                    <Glyph id="char_66">
+                        <Coords points="628,730 631,796 636,798 633,729"/>
+                        <TextEquiv conf="0.9575"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.9575"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_29">
+                    <Coords points="644,728 647,801 707,802 705,741"/>
+                    <Glyph id="char_67">
+                        <Coords points="644,728 647,801 647,801 644,728"/>
+                        <TextEquiv conf="0.4662"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_68">
+                        <Coords points="661,740 663,800 663,800 661,740"/>
+                        <TextEquiv conf="0.7587"><Unicode>æ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_69">
+                        <Coords points="688,735 690,799 690,799 688,735"/>
+                        <TextEquiv conf="0.5535"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_70">
+                        <Coords points="705,741 707,802 707,802 705,741"/>
+                        <TextEquiv conf="0.656"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6086"><Unicode>kæꞇu</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_30">
+                    <Coords points="753,742 756,805 761,802 759,742"/>
+                    <Glyph id="char_71">
+                        <Coords points="753,742 756,805 761,802 759,742"/>
+                        <TextEquiv conf="0.7241"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7241"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_31">
+                    <Coords points="792,725 791,800 813,803 814,726"/>
+                    <Glyph id="char_72">
+                        <Coords points="792,725 791,800 797,801 798,725"/>
+                        <TextEquiv conf="0.6433"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_73">
+                        <Coords points="814,726 813,803 813,803 814,726"/>
+                        <TextEquiv conf="0.3528"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4981"><Unicode>lſ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.6486"><Unicode>keleꝼnuꞇ ꝺe kæꞇu lſ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_048209c6-b495-435d-bd19-10824ae767d7" custom="type {type:default;}">
+                <Coords points="646,864 644,889 641,919 651,923 657,890 653,869 646,864"/>
+                <Baseline points="644,889 657,890"/>
+                
+            </TextLine>
+<TextLine id="_ea6171d4-753d-47c2-b05b-3f6ce3e8e81e" custom="type {type:default;}">
+                <Coords points="821,879 810,879 799,879 788,879 777,879 765,879 754,879 743,879 732,879 721,879 710,879 710,889 710,919 741,919 741,917 742,917 767,904 822,911 823,889 823,879 821,879"/>
+                <Baseline points="710,889 823,889"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_778335a1-99a6-4374-a523-c2c0aede449d" custom="type {type:text;}">
+<Coords points="395,981 530,994 522,1012 659,1007 641,1015 677,1024 404,1033 244,1020 248,1007 380,1007 377,985 395,981"/>
+<TextLine id="_2d178e14-5391-486b-b935-7b2a3bfaecc2" custom="type {type:default;}">
+                <Coords points="651,1010 640,1012 629,1007 618,1008 607,1008 596,1008 584,1010 573,1010 562,1010 551,1011 540,1011 529,1011 521,999 500,991 496,991 485,990 481,989 396,987 397,1017 397,1036 503,1032 515,1038 516,1038 517,1038 518,1038 519,1038 520,1038 530,1032 540,1041 541,1041 542,1041 543,1041 545,1041 546,1041 546,1040 556,1031 586,1031 596,1040 596,1041 597,1041 598,1041 599,1041 600,1041 620,1035 626,1040 626,1041 627,1041 628,1041 629,1041 669,1040 669,1014 666,999 651,999 651,1010"/>
+                <Baseline points="397,1017 669,1014"/>
+                <Word id="segment_32">
+                    <Coords points="522,1000 522,1037 522,1037 522,1000"/>
+                    <Glyph id="char_74">
+                        <Coords points="522,1000 522,1037 522,1037 522,1000"/>
+                        <TextEquiv conf="0.4861"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4861"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4861"><Unicode> </Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_f07d18b8-c98f-4f88-b472-a19ac5063653" custom="type {type:text;}">
+<Coords points="239,781 278,781 278,784 248,806 239,781"/>        </TextRegion>
+        <TextRegion id="_cb6463ed-ff6c-4afe-ac42-baf3d6b5fb12" custom="type {type:text;}">
+<Coords points="296,436 296,438 293,438 293,435 296,436"/>        </TextRegion>
+        <TextRegion id="_7277b141-3ec0-4f43-93d4-4dc013d22037" custom="type {type:text;}">
+<Coords points="296,795 296,798 293,798 293,794 296,795"/>        </TextRegion>
+        <TextRegion id="_ac0be30c-8275-46cf-9f15-fa2fed2a1861" custom="type {type:text;}">
+<Coords points="394,446 390,447 390,444 394,444 394,446"/>        </TextRegion>
+        <TextRegion id="_45220150-3dab-4263-a3a1-c035839b038a" custom="type {type:text;}">
+<Coords points="405,439 411,439 416,447 399,447 405,439"/>        </TextRegion>
+        <TextRegion id="_b9920216-f6af-4a4a-96f0-0724c55542a9" custom="type {type:text;}">
+<Coords points="1090,620 1115,634 1093,651 1076,638 1090,620"/>        </TextRegion>
+        <TextRegion id="_6120effd-52fa-4c6d-9fbb-bdf34dfb193e" custom="type {type:text;}">
+<Coords points="333,903 333,901 336,901 336,904 333,903"/>        </TextRegion>
+        <TextRegion id="_64812f5f-02c4-4c2c-8f44-5aa20411b01d" custom="type {type:text;}">
+<Coords points="771,439 805,439 814,447 758,447 771,439"/>        </TextRegion>
+        <TextRegion id="_6e0b78f7-cbcd-4a1d-9b32-3bc8432db1af" custom="type {type:text;}">
+<Coords points="1125,630 1146,630 1146,638 1121,638 1125,630"/>        </TextRegion>
+        <TextRegion id="_4847a62d-8bae-4b24-a377-2ec9ab1fdce5" custom="type {type:text;}">
+<Coords points="1159,632 1164,638 1152,638 1156,630 1159,632"/>        </TextRegion>
+        <TextRegion id="_bfd5457d-1ee6-4539-ab0e-97763fa8a78c" custom="type {type:text;}">
+<Coords points="1167,630 1168,633 1165,633 1165,630 1167,630"/>        </TextRegion>
+        <TextRegion id="_7aee16b2-e322-44b9-8ef5-2b5229774f6a" custom="type {type:text;}">
+<Coords points="1197,626 1199,638 1192,642 1192,626 1197,626"/>        </TextRegion>
+        <TextRegion id="_519b23ed-bbb4-4630-8c99-7a3fee00f472" custom="type {type:text;}">
+<Coords points="253,905 256,922 248,931 244,910 253,905"/>        </TextRegion>
+        <TextRegion id="_b30b0cf1-eb65-42dd-bd52-afacd2470922" custom="type {type:text;}">
+<Coords points="545,999 548,1002 540,1002 540,999 545,999"/>        </TextRegion>
+        <TextRegion id="_9f6a980e-b7c2-4ac0-8a75-048363b53e11" custom="type {type:text;}">
+<Coords points="637,1001 633,1002 633,999 637,999 637,1001"/>        </TextRegion>
+        <TextRegion id="_acfd8c10-d05f-4d67-8a9e-dd54aa9855ae" custom="type {type:text;}">
+<Coords points="874,888 876,891 869,891 869,888 874,888"/>        </TextRegion>
+        <TextRegion id="_6dde4cd0-e417-414b-84d3-b5497c55039e" custom="type {type:text;}">
+<Coords points="955,889 955,891 952,891 952,888 955,889"/>        </TextRegion>
+        <TextRegion id="_be06d4e4-9257-40b3-8659-1df0fb2e2499" custom="type {type:text;}">
+<Coords points="956,901 982,901 991,913 943,913 956,901"/>        </TextRegion>
+        <TextRegion id="_07141352-f51f-483b-86a1-22bccecd3bdf" custom="type {type:text;}">
+<Coords points="1000,911 1000,913 996,913 996,910 1000,911"/>        </TextRegion>
+        <TextRegion id="_68d2006e-cbba-4c63-bd1d-93f22fd1f01c" custom="type {type:text;}">
+<Coords points="1026,912 1023,913 1023,910 1026,910 1026,912"/>        </TextRegion>
+        <TextRegion id="_2ffa130e-d896-49f5-814b-fb841d3b6ef9" custom="type {type:text;}">
+<Coords points="1040,907 1044,913 1036,917 1032,910 1040,907"/>        </TextRegion>
+    </Page>
+</PcGts>

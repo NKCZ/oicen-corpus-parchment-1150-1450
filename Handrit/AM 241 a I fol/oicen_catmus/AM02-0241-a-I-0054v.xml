@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T01:40:56.640243+00:00</Created>
+        <LastChange>2026-11-06T01:40:56.640243+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM02-0241-a-I-0054v.jpg" imageWidth="8425" imageHeight="9170">
+        <TextRegion id="_f8f5c2f3-b269-4e86-aa49-07161adbb0da" custom="type {type:text;}">
+<Coords points="1580,8945 4067,8986 5066,9047 4908,9129 5917,9144 876,9164 774,9083 856,8966 1034,9027 1580,8945"/>
+<TextLine id="_586deb4a-7f69-4143-be9e-892f1af0b0a7" custom="type {type:default;}">
+                <Coords points="856,8966 851,8971 851,9078 851,9134 861,9144 876,9078 861,8966 856,8966"/>
+                <Baseline points="851,9078 876,9078"/>
+                
+            </TextLine>
+<TextLine id="_8a66143f-5e82-4a96-87ce-d2b7fa88dcb8" custom="type {type:default;}">
+                <Coords points="4485,9012 4434,9006 4383,9001 4332,9001 4281,8996 4230,8996 4179,8991 4128,8986 4077,8986 4026,8981 3975,8981 3924,8981 3873,8981 3822,8981 3771,8981 3720,8976 3669,8976 3618,8976 3567,8976 3516,8976 3465,8976 3414,8971 3363,8971 3312,8971 3261,8971 3231,8971 3210,8971 3160,8971 3109,8966 3058,8966 3007,8966 2956,8966 2905,8966 2854,8966 2803,8961 2752,8961 2711,8961 2686,8971 2120,8971 2064,8950 2038,8950 1987,8950 1936,8950 1885,8950 1834,8945 1783,8945 1732,8945 1681,8945 1630,8945 1580,8945 1529,8950 1478,8956 1427,8966 1376,8971 1325,8981 1274,8986 1223,8996 1223,9093 1223,9159 4719,9144 4719,9093 4495,9012 4485,9012"/>
+                <Baseline points="1223,9093 4719,9093"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_e01beb5b-86f0-438c-bb56-a74620466652" custom="type {type:text;}">
+<Coords points="10,3362 15,3520 0,3520 0,3362 10,3362"/>        </TextRegion>
+        <TextRegion id="_2c825b88-1263-4ef8-a1e5-0158aec111d1" custom="type {type:text;}">
+<Coords points="6564,9129 7956,9129 8098,9164 6656,9164 6564,9129"/>        </TextRegion>
+        <TextRegion id="_5cd27477-ea52-4ef0-9e5d-ad905db72e3b" custom="type {type:text;}">
+<Coords points="8216,9129 8282,9129 8282,9164 8185,9164 8216,9129"/>        </TextRegion>
+    </Page>
+</PcGts>

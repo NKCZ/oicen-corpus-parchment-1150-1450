@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-05T17:34:16.678583+00:00</Created>
+        <LastChange>2026-11-05T17:34:16.678583+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM04-0135-0025bisv.jpg" imageWidth="7776" imageHeight="10368">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,10368 7776,10368 7776,0"/>
+<TextLine id="_bd39a87b-2f90-4308-92d0-302d808b4399" custom="type {type:default;}">
+                <Coords points="5328,4746 5328,5218 7274,5235 7280,4746 7274,4227 5328,4233 5328,4746"/>
+                <Baseline points="5328,4746 7280,4746"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_7e6c5de0-3438-456c-811c-f96e590a94dd" custom="type {type:text;}">
+<Coords points="6336,4746 6347,4746 6347,4763 6330,4763 6336,4746"/>        </TextRegion>
+        <TextRegion id="_7f53db9c-1b97-4434-b5ef-ba6febcdcd40" custom="type {type:text;}">
+<Coords points="6382,4746 6393,4746 6393,4763 6376,4763 6382,4746"/>        </TextRegion>
+    </Page>
+</PcGts>

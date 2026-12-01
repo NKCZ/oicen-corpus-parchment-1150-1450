@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T18:08:07.520813+00:00</Created>
+        <LastChange>2026-11-06T18:08:07.520813+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM04-0748-Ib-0006v.jpg" imageWidth="3399" imageHeight="4410">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,4410 3399,4410 3399,0"/>
+<TextLine id="_82dad0f3-dded-4b26-9e5d-e8ffdccdbb02" custom="type {type:default;}">
+                <Coords points="3227,4282 3225,4343 3310,4343 3313,4285 3315,4150 3229,4130 3227,4282"/>
+                <Baseline points="3227,4282 3313,4285"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_dc273065-cc1c-421a-bde4-97997f085cab" custom="type {type:text;}">
+<Coords points="3036,3381 3036,3388 3028,3388 3028,3381 3036,3381"/>        </TextRegion>
+        <TextRegion id="_dfad4609-886e-41c4-8fef-e1beb0f5103d" custom="type {type:text;}">
+<Coords points="3046,3479 3055,3496 3028,3496 3028,3488 3046,3479"/>        </TextRegion>
+        <TextRegion id="_1aa2abce-6509-4cfb-b2f8-21e54fdb3292" custom="type {type:text;}">
+<Coords points="3046,3234 3046,3241 3055,3251 3038,3251 3046,3234"/>        </TextRegion>
+        <TextRegion id="_61c3865f-ffa0-43e2-8a6b-216815eb57f0" custom="type {type:text;}">
+<Coords points="3036,3596 3065,3596 3065,3603 3028,3613 3036,3596"/>        </TextRegion>
+        <TextRegion id="_7cc1d8f2-9e7b-4d77-a1c6-0095b04dbbe0" custom="type {type:text;}">
+<Coords points="3065,3616 3065,3623 3058,3623 3058,3616 3065,3616"/>        </TextRegion>
+        <TextRegion id="_437e35ed-56fb-42de-93fa-b873b1823f7a" custom="type {type:text;}">
+<Coords points="3055,1107 3085,1127 3075,1153 3038,1153 3055,1107"/>        </TextRegion>
+        <TextRegion id="_13862d1a-b4a8-43ed-8bcb-7287bf1e5f6e" custom="type {type:text;}">
+<Coords points="3075,1401 3085,1438 3028,1428 3028,1411 3075,1401"/>        </TextRegion>
+        <TextRegion id="_a0a346cf-c5b6-454f-a2ed-d2ec41f6123f" custom="type {type:text;}">
+<Coords points="3075,4272 3104,4272 3114,4289 3077,4289 3075,4272"/>        </TextRegion>
+        <TextRegion id="_6e232631-6fd1-4300-ab1c-02f18c716cd4" custom="type {type:text;}">
+<Coords points="3077,4400 3134,4400 3134,4407 3068,4407 3077,4400"/>        </TextRegion>
+        <TextRegion id="_35c62ba5-0bf8-476f-9446-865cdde2f568" custom="type {type:text;}">
+<Coords points="3153,41 3193,49 3193,115 3126,56 3153,41"/>        </TextRegion>
+        <TextRegion id="_de1eb133-61d5-4e31-8a87-bd958ae1dcf2" custom="type {type:text;}">
+<Coords points="98,4390 2124,4390 2320,4407 68,4407 98,4390"/>        </TextRegion>
+    </Page>
+</PcGts>

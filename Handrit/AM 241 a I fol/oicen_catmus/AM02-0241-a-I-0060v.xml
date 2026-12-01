@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T01:41:31.632232+00:00</Created>
+        <LastChange>2026-11-06T01:41:31.632232+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM02-0241-a-I-0060v.jpg" imageWidth="8320" imageHeight="9226">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,9226 8320,9226 8320,0"/>
+<TextLine id="_30e059be-263e-41e4-9f4b-9af7ea41df31" custom="type {type:default;}">
+                <Coords points="1707,9087 1707,9149 2194,9143 2194,9087 2194,8964 1707,8908 1707,9087"/>
+                <Baseline points="1707,9087 2194,9087"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_31259875-f848-4a4c-a7c4-2ec54a54ca06" custom="type {type:text;}">
+<Coords points="897,8979 917,9056 881,9077 840,9041 897,8979"/>        </TextRegion>
+        <TextRegion id="_144e7ce7-f320-49a2-9293-9edcea1fe554" custom="type {type:text;}">
+<Coords points="1163,9205 2229,9205 2229,9220 1148,9220 1163,9205"/>        </TextRegion>
+        <TextRegion id="_1ba66177-5bc6-4aaa-b970-6c69b2d0978b" custom="type {type:text;}">
+<Coords points="1922,9041 2106,9041 2106,9056 1906,9056 1922,9041"/>        </TextRegion>
+        <TextRegion id="_c9d04dc2-459e-4eba-a728-5b22a487e783" custom="type {type:text;}">
+<Coords points="2229,6007 2229,6022 2214,6022 2214,6007 2229,6007"/>        </TextRegion>
+        <TextRegion id="_c26086bf-67c3-4393-8c64-d44c8ff1ffd9" custom="type {type:text;}">
+<Coords points="2250,6683 2250,6699 2235,6699 2235,6683 2250,6683"/>        </TextRegion>
+        <TextRegion id="_4817579e-95b8-435b-936f-2c1ebdc23021" custom="type {type:text;}">
+<Coords points="2270,6253 2291,6253 2291,6350 2235,6330 2270,6253"/>        </TextRegion>
+        <TextRegion id="_8a5dfd5d-138b-43ec-9fec-610c9d4bfb93" custom="type {type:text;}">
+<Coords points="2270,6150 2291,6150 2291,6186 2255,6186 2270,6150"/>        </TextRegion>
+        <TextRegion id="_3718423e-3707-415b-87d7-0203b950433a" custom="type {type:text;}">
+<Coords points="2270,6601 2291,6601 2291,6617 2255,6617 2270,6601"/>        </TextRegion>
+    </Page>
+</PcGts>

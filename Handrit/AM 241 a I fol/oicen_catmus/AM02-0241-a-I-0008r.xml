@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T01:36:21.746322+00:00</Created>
+        <LastChange>2026-11-06T01:36:21.746322+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM02-0241-a-I-0008r.jpg" imageWidth="7997" imageHeight="9246">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,9246 7997,9246 7997,0"/>
+<TextLine id="_f37ad98c-88b7-4888-bfac-186374d97335" custom="type {type:default;}">
+                <Coords points="6712,9127 6712,9235 6737,9235 6737,9127 6737,8912 6712,8912 6712,9127"/>
+                <Baseline points="6712,9127 6737,9127"/>
+                <Word id="segment_0">
+                    <Coords points="6737,9127 6737,9235 6737,9235 6737,9127"/>
+                    <Glyph id="char_0">
+                        <Coords points="6737,9127 6737,9235 6737,9235 6737,9127"/>
+                        <TextEquiv conf="0.156"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.156"><Unicode>l</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.156"><Unicode>l</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_cc24cba7-f60a-424e-8534-2bdebca84094" custom="type {type:text;}">
+<Coords points="6460,349 6511,369 6532,446 6414,426 6460,349"/>        </TextRegion>
+        <TextRegion id="_233ec740-7574-47e2-bae0-920a015c9795" custom="type {type:text;}">
+<Coords points="6460,143 6573,143 6614,200 6434,220 6460,143"/>        </TextRegion>
+    </Page>
+</PcGts>

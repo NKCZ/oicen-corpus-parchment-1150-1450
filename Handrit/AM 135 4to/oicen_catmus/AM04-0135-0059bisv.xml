@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-05T17:41:16.992640+00:00</Created>
+        <LastChange>2026-11-05T17:41:16.992640+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM04-0135-0059bisv.jpg" imageWidth="7776" imageHeight="10368">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,10368 7776,10368 7776,0"/>
+<TextLine id="_c5668c2f-79d9-4fa4-b9e3-4e534198e1d2" custom="type {type:default;}">
+                <Coords points="5915,8087 5915,8553 6347,8536 6347,8087 6341,7050 5915,7061 5915,8087"/>
+                <Baseline points="5915,8087 6347,8087"/>
+                
+            </TextLine>        </TextRegion>
+    </Page>
+</PcGts>

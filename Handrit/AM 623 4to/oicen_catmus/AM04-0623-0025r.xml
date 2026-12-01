@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T14:08:53.971343+00:00</Created>
+        <LastChange>2026-11-06T14:08:53.971343+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM04-0623-0025r.jpg" imageWidth="3488" imageHeight="4932">
+        <TextRegion id="_2c95232e-dce2-4dcc-9a61-05a082e5eb29" custom="type {type:text;}">
+<Coords points="2125,3825 2388,3825 2388,3833 2105,3844 2125,3825"/>
+<TextLine id="_5928b88d-a960-4029-982d-99167456373d" custom="type {type:default;}">
+                <Coords points="2366,3827 2339,3827 2311,3830 2284,3830 2256,3830 2229,3833 2201,3833 2174,3825 2147,3825 2119,3825 2116,3792 2097,3786 2007,3699 2007,3696 2004,3696 2001,3696 1872,3696 1875,3827 1875,4189 2012,4189 2012,4186 2015,4186 2185,4104 2289,4123 2292,4123 2352,4118 2355,4118 2358,4118 2385,4093 2426,4107 2429,4107 2432,4107 2435,4107 2437,4107 2487,4079 2574,4079 2574,3822 2569,3770 2533,3764 2530,3764 2528,3764 2481,3789 2407,3756 2404,3756 2402,3756 2399,3756 2396,3756 2396,3759 2366,3783 2366,3827"/>
+                <Baseline points="1875,3827 2248,3836 2574,3822"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_d5126706-ac07-4d80-8e11-0c29e011865f" custom="type {type:text;}">
+<Coords points="1694,3627 1861,3649 1875,3682 2015,3638 2048,3690 1949,3734 1897,3690 1754,3745 1678,3690 1694,3627"/>        </TextRegion>
+        <TextRegion id="_e2914803-6bd3-4712-a6cd-232db7a9a9f0" custom="type {type:text;}">
+<Coords points="1694,3814 2081,3825 2081,3844 1656,3833 1694,3814"/>        </TextRegion>
+        <TextRegion id="_d5abddd2-b1f1-4970-b2bb-0f9ec4b06ba4" custom="type {type:text;}">
+<Coords points="2199,4866 2530,4929 1744,4929 1927,4921 2199,4866"/>        </TextRegion>
+        <TextRegion id="_64e2d66c-919b-4cdc-8047-6a347b790650" custom="type {type:text;}">
+<Coords points="2399,4526 2596,4745 2530,4830 2421,4863 2369,4841 2380,4789 2303,4688 2314,4559 2377,4570 2399,4526"/>        </TextRegion>
+    </Page>
+</PcGts>

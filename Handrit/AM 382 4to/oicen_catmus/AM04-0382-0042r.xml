@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T07:43:02.125152+00:00</Created>
+        <LastChange>2026-11-06T07:43:02.125152+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM04-0382-0042r.jpg" imageWidth="4104" imageHeight="5723">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,5723 4104,5723 4104,0"/>
+<TextLine id="_02957bb3-468a-48d2-bee6-87a83c761b41" custom="type {type:default;}">
+                <Coords points="241,1453 241,1532 286,1529 286,1453 283,1348 241,1348 241,1453"/>
+                <Baseline points="241,1453 286,1453"/>
+                
+            </TextLine>
+<TextLine id="_08b2a1d7-1a54-4f8a-8110-a863bd8c3d21" custom="type {type:default;}">
+                <Coords points="407,1907 404,1945 499,1939 588,1964 601,1926 601,1863 410,1856 407,1907"/>
+                <Baseline points="407,1907 601,1926"/>
+                <Word id="segment_0">
+                    <Coords points="455,1858 447,1942 447,1942 455,1858"/>
+                    <Glyph id="char_0">
+                        <Coords points="455,1858 447,1942 447,1942 455,1858"/>
+                        <TextEquiv conf="0.2631"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2631"><Unicode>ſ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.2631"><Unicode>ſ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_d1d829d1-f6fb-49bc-a9fb-ba8d9cfd2a99" custom="type {type:text;}">
+<Coords points="439,2085 556,2085 556,2095 419,2095 439,2085"/>
+<TextLine id="_59a95787-c451-490c-ab70-039dc0ab4aee" custom="type {type:default;}">
+                <Coords points="534,2085 502,2085 470,2085 439,2085 429,2041 378,2028 375,2028 372,2028 279,2031 283,2088 283,2114 349,2104 410,2130 413,2130 416,2130 419,2130 464,2114 489,2136 493,2136 496,2136 499,2139 607,2139 610,2085 601,2034 540,2041 534,2085"/>
+                <Baseline points="283,2088 610,2085"/>
+                <Word id="segment_1">
+                    <Coords points="359,2028 360,2109 575,2139 575,2037"/>
+                    <Glyph id="char_1">
+                        <Coords points="359,2028 360,2109 360,2109 359,2028"/>
+                        <TextEquiv conf="0.2301"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_2">
+                        <Coords points="575,2037 575,2139 575,2139 575,2037"/>
+                        <TextEquiv conf="0.45"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.34"><Unicode>kl</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.34"><Unicode>kl</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_a373adda-7416-42ff-96d5-b7c706ddc918" custom="type {type:text;}">
+<Coords points="324,2212 480,2212 518,2273 178,2260 324,2212"/>
+<TextLine id="_6e17b62f-9683-4207-bfa6-ed96015eaa5a" custom="type {type:default;}">
+                <Coords points="480,2222 448,2212 416,2212 384,2212 353,2212 321,2212 289,2222 257,2231 225,2235 222,2190 162,2168 165,2241 165,2273 327,2276 419,2343 423,2343 426,2343 429,2343 604,2340 607,2340 693,2298 693,2244 690,2193 496,2165 493,2165 480,2222"/>
+                <Baseline points="165,2241 534,2231 693,2244"/>
+                <Word id="segment_2">
+                    <Coords points="334,2212 336,2283 336,2283 334,2212"/>
+                    <Glyph id="char_3">
+                        <Coords points="334,2212 336,2283 336,2283 334,2212"/>
+                        <TextEquiv conf="0.2637"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2637"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_3">
+                    <Coords points="430,2212 434,2343 447,2343 443,2212"/>
+                    <Glyph id="char_4">
+                        <Coords points="430,2212 434,2343 447,2343 443,2212"/>
+                        <TextEquiv conf="0.8486"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8486"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_4">
+                    <Coords points="467,2218 471,2342 617,2335 629,2184"/>
+                    <Glyph id="char_5">
+                        <Coords points="467,2218 471,2342 471,2342 467,2218"/>
+                        <TextEquiv conf="0.5461"><Unicode>h</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_6">
+                        <Coords points="545,2172 531,2341 531,2341 545,2172"/>
+                        <TextEquiv conf="0.3725"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_7">
+                        <Coords points="629,2184 617,2335 617,2335 629,2184"/>
+                        <TextEquiv conf="0.5163"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4783"><Unicode>hll</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5094"><Unicode>a hll</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_62263e5f-2ac3-4522-8377-fce26c068cce" custom="type {type:text;}">
+<Coords points="375,2378 467,2378 467,2387 356,2387 375,2378"/>
+<TextLine id="_f6a79193-0ee5-41a7-ad9f-1e959bc54384" custom="type {type:default;}">
+                <Coords points="451,2378 419,2378 388,2378 356,2375 346,2336 229,2330 232,2381 232,2400 330,2400 375,2435 378,2435 381,2435 384,2435 496,2410 556,2435 559,2435 563,2435 617,2429 617,2378 610,2320 493,2320 489,2320 486,2320 461,2330 451,2378"/>
+                <Baseline points="232,2381 617,2378"/>
+                <Word id="segment_5">
+                    <Coords points="525,2320 525,2422 525,2422 525,2320"/>
+                    <Glyph id="char_8">
+                        <Coords points="525,2320 525,2422 525,2422 525,2320"/>
+                        <TextEquiv conf="0.1819"><Unicode>k</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1819"><Unicode>k</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.1819"><Unicode>k</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="textblock_6" custom="type {type:text;}">
+<Coords points="0,0 0,5723 4104,5723 4104,0"/>
+<TextLine id="_19c6054e-e43c-4691-839b-a4b6795f7d6f" custom="type {type:default;}">
+                <Coords points="235,2600 235,2635 388,2616 388,2600 384,2553 235,2556 235,2600"/>
+                <Baseline points="235,2600 388,2600"/>
+                
+            </TextLine>
+<TextLine id="_5e5ea937-b8af-4fe6-9e00-b5d283a3c629" custom="type {type:default;}">
+                <Coords points="276,2718 273,2731 604,2731 607,2724 607,2664 477,2632 474,2632 470,2632 467,2632 467,2635 461,2642 442,2626 442,2623 439,2623 435,2623 432,2623 276,2654 276,2718"/>
+                <Baseline points="276,2718 607,2724"/>
+                <Word id="segment_6">
+                    <Coords points="453,2635 451,2731 459,2731 460,2642"/>
+                    <Glyph id="char_9">
+                        <Coords points="453,2635 451,2731 459,2731 460,2642"/>
+                        <TextEquiv conf="0.5978"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5978"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_7">
+                    <Coords points="484,2634 482,2731 482,2731 484,2634"/>
+                    <Glyph id="char_10">
+                        <Coords points="484,2634 482,2731 482,2731 484,2634"/>
+                        <TextEquiv conf="0.6873"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6873"><Unicode>ſ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.6426"><Unicode> ſ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_7fc06715-8ee6-4098-b6f9-6c2e24b17ed9" custom="type {type:text;}">
+<Coords points="168,2836 480,2836 493,2858 152,2896 168,2836"/>
+<TextLine id="_c263460f-8ec9-447c-bede-ffe03ac676ce" custom="type {type:default;}">
+                <Coords points="216,2874 219,2960 575,2921 575,2858 566,2791 489,2794 486,2794 483,2794 483,2797 461,2820 419,2807 416,2807 413,2807 213,2826 216,2874"/>
+                <Baseline points="216,2874 575,2858"/>
+                <Word id="segment_8">
+                    <Coords points="307,2817 312,2950 312,2950 307,2817"/>
+                    <Glyph id="char_11">
+                        <Coords points="307,2817 312,2950 312,2950 307,2817"/>
+                        <TextEquiv conf="0.5934"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5934"><Unicode>ꝼ</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_9">
+                    <Coords points="347,2813 353,2945 374,2943 368,2811"/>
+                    <Glyph id="char_12">
+                        <Coords points="347,2813 353,2945 374,2943 368,2811"/>
+                        <TextEquiv conf="0.8108"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.8108"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_10">
+                    <Coords points="389,2809 395,2941 395,2941 389,2809"/>
+                    <Glyph id="char_13">
+                        <Coords points="389,2809 395,2941 395,2941 389,2809"/>
+                        <TextEquiv conf="0.1215"><Unicode></Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1215"><Unicode></Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_11">
+                    <Coords points="442,2814 447,2935 467,2933 462,2819"/>
+                    <Glyph id="char_14">
+                        <Coords points="442,2814 447,2935 467,2933 462,2819"/>
+                        <TextEquiv conf="0.773"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.773"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_12">
+                    <Coords points="482,2798 488,2931 540,2925 534,2792"/>
+                    <Glyph id="char_15">
+                        <Coords points="482,2798 488,2931 488,2931 482,2798"/>
+                        <TextEquiv conf="0.4076"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_16">
+                        <Coords points="534,2792 540,2925 540,2925 534,2792"/>
+                        <TextEquiv conf="0.349"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3783"><Unicode>lꞇ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5092"><Unicode>ꝼ  lꞇ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_d30d7554-7f3e-4286-a6ee-9f4b5228d735" custom="type {type:text;}">
+<Coords points="136,2969 165,3039 658,3026 696,3099 620,3138 152,3112 165,3179 620,3166 152,3230 620,3230 620,3265 165,3239 127,3303 101,3039 136,2969"/>
+<TextLine id="_53031883-ae8a-4c66-ae31-384b6e2ba8e8" custom="type {type:default;}">
+                <Coords points="559,3026 528,3030 496,3030 464,3030 432,3030 400,3033 369,3033 337,3033 305,3033 273,3036 241,3036 209,3036 178,3036 159,3017 114,3017 117,3058 120,3099 159,3084 260,3093 264,3093 267,3093 270,3093 302,3068 419,3087 423,3087 426,3087 470,3064 582,3064 585,3042 579,3026 559,3026"/>
+                <Baseline points="117,3058 229,3064 585,3042"/>
+                <Word id="segment_13">
+                    <Coords points="362,3033 365,3078 386,3082 383,3033"/>
+                    <Glyph id="char_17">
+                        <Coords points="362,3033 365,3078 365,3078 362,3033"/>
+                        <TextEquiv conf="0.4093"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_18">
+                        <Coords points="383,3033 386,3082 386,3082 383,3033"/>
+                        <TextEquiv conf="0.3516"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3805"><Unicode>ar</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_14">
+                    <Coords points="528,3030 530,3064 530,3064 528,3030"/>
+                    <Glyph id="char_19">
+                        <Coords points="528,3030 530,3064 530,3064 528,3030"/>
+                        <TextEquiv conf="0.7187"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7187"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4932"><Unicode>ar </Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_c9b0f239-533f-453f-b183-7a02f6e5f9a0" custom="type {type:text;}">
+<Coords points="311,3319 658,3319 684,3468 569,3494 684,3535 684,3659 569,3710 165,3697 139,3637 178,3599 139,3586 289,3586 318,3545 318,3484 229,3456 305,3430 254,3395 381,3379 318,3367 311,3319"/>
+<TextLine id="_be9be0f5-a32d-4fad-99e7-e4c0a6b9d2d9" custom="type {type:default;}">
+                <Coords points="423,3319 391,3319 359,3319 324,3319 324,3281 299,3278 295,3316 289,3376 391,3370 439,3392 454,3335 451,3319 423,3319"/>
+                <Baseline points="295,3316 454,3335"/>
+                
+            </TextLine>
+<TextLine id="_db1a60b1-2c80-49a8-ba8a-699f092f782d" custom="type {type:default;}">
+                <Coords points="295,3430 264,3443 260,3398 232,3398 232,3443 229,3471 381,3471 384,3452 381,3398 318,3398 295,3430"/>
+                <Baseline points="232,3443 384,3452"/>
+                <Word id="segment_15">
+                    <Coords points="262,3416 258,3471 337,3471 341,3398"/>
+                    <Glyph id="char_20">
+                        <Coords points="262,3416 258,3471 258,3471 262,3416"/>
+                        <TextEquiv conf="0.2867"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_21">
+                        <Coords points="341,3398 337,3471 337,3471 341,3398"/>
+                        <TextEquiv conf="0.3796"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3332"><Unicode>eg</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3332"><Unicode>eg</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_302198d7-3bbb-4333-88ad-f05b5a92b7cd" custom="type {type:default;}">
+                <Coords points="299,3557 299,3560 295,3586 359,3592 365,3564 362,3503 311,3510 299,3557"/>
+                <Baseline points="299,3560 365,3564"/>
+                
+            </TextLine>
+<TextLine id="_14b072c2-1682-46ba-a9ff-b60e5b12bf4d" custom="type {type:default;}">
+                <Coords points="292,3576 260,3586 229,3586 197,3586 165,3608 133,3583 133,3621 130,3659 505,3665 512,3643 512,3580 295,3573 292,3576"/>
+                <Baseline points="133,3621 264,3640 512,3643"/>
+                <Word id="segment_16">
+                    <Coords points="197,3586 186,3660 186,3660 197,3586"/>
+                    <Glyph id="char_22">
+                        <Coords points="197,3586 186,3660 186,3660 197,3586"/>
+                        <TextEquiv conf="0.3082"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3082"><Unicode>r</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_17">
+                    <Coords points="216,3586 205,3660 211,3660 222,3586"/>
+                    <Glyph id="char_23">
+                        <Coords points="216,3586 205,3660 211,3660 222,3586"/>
+                        <TextEquiv conf="0.7092"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7092"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_18">
+                    <Coords points="280,3580 279,3661 279,3661 280,3580"/>
+                    <Glyph id="char_24">
+                        <Coords points="280,3580 279,3661 279,3661 280,3580"/>
+                        <TextEquiv conf="0.2586"><Unicode>r</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2586"><Unicode>r</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_19">
+                    <Coords points="376,3576 375,3663 388,3663 389,3576"/>
+                    <Glyph id="char_25">
+                        <Coords points="376,3576 375,3663 388,3663 389,3576"/>
+                        <TextEquiv conf="0.633"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.633"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4772"><Unicode>r r </Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_eaa22660-4906-4375-9e5b-a0d7f793eafd" custom="type {type:text;}">
+<Coords points="384,3726 556,3726 671,3789 620,3853 671,3901 620,3939 684,3977 607,4018 658,4066 381,4041 365,3837 327,3840 340,3888 314,3837 216,3863 178,3926 127,3837 178,3751 216,3802 365,3828 384,3726"/>
+<TextLine id="_b3a45f1b-15ff-46db-ac0c-b7929e07a313" custom="type {type:default;}">
+                <Coords points="474,3983 474,4006 547,4002 547,3983 547,3923 474,3917 474,3983"/>
+                <Baseline points="474,3983 547,3983"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="textblock_12" custom="type {type:text;}">
+<Coords points="0,0 0,5723 4104,5723 4104,0"/>
+<TextLine id="_7d57a7e6-804f-4325-8ed3-e4bbf0993aef" custom="type {type:default;}">
+                <Coords points="143,3802 139,3850 232,3856 235,3856 238,3856 279,3837 308,3859 311,3859 314,3859 318,3859 321,3859 381,3837 537,3859 544,3818 540,3745 397,3767 349,3767 324,3742 324,3739 321,3739 318,3739 314,3739 311,3739 264,3754 222,3735 219,3735 216,3735 143,3739 143,3802"/>
+                <Baseline points="143,3802 544,3818"/>
+                <Word id="segment_20">
+                    <Coords points="163,3738 158,3851 158,3851 163,3738"/>
+                    <Glyph id="char_26">
+                        <Coords points="163,3738 158,3851 158,3851 163,3738"/>
+                        <TextEquiv conf="0.2584"><Unicode>g</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2584"><Unicode>g</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_21">
+                    <Coords points="381,3767 378,3838 387,3838 390,3767"/>
+                    <Glyph id="char_27">
+                        <Coords points="381,3767 378,3838 387,3838 390,3767"/>
+                        <TextEquiv conf="0.7322"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7322"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_22">
+                    <Coords points="407,3766 404,3840 404,3840 407,3766"/>
+                    <Glyph id="char_28">
+                        <Coords points="407,3766 404,3840 404,3840 407,3766"/>
+                        <TextEquiv conf="0.3651"><Unicode>þ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3651"><Unicode>þ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4519"><Unicode>g þ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_a25e115f-df68-43fe-9bf9-32ccca5af901" custom="type {type:text;}">
+<Coords points="146,3955 327,3967 327,4002 216,4002 174,4044 213,4066 152,4079 146,3955"/>
+<TextLine id="_e3f95922-8ca7-4397-9a59-edf6df176cb1" custom="type {type:default;}">
+                <Coords points="286,3964 254,3961 222,3958 190,3958 159,3955 159,3980 155,3999 308,3999 311,3987 308,3964 286,3964"/>
+                <Baseline points="159,3980 311,3987"/>
+                <Word id="segment_23">
+                    <Coords points="163,3955 161,3999 267,3999 269,3962"/>
+                    <Glyph id="char_29">
+                        <Coords points="163,3955 161,3999 161,3999 163,3955"/>
+                        <TextEquiv conf="0.3235"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_30">
+                        <Coords points="269,3962 267,3999 267,3999 269,3962"/>
+                        <TextEquiv conf="0.2519"><Unicode>⁊</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2877"><Unicode>l⁊</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.2877"><Unicode>l⁊</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_aa3dcf46-dec8-458a-a8d8-54815d57ce9f" custom="type {type:default;}">
+                <Coords points="200,4053 171,4044 139,4006 139,4053 136,4085 232,4091 238,4060 238,4009 232,4006 200,4053"/>
+                <Baseline points="139,4053 238,4060"/>
+                <Word id="segment_24">
+                    <Coords points="194,4051 192,4088 192,4088 194,4051"/>
+                    <Glyph id="char_31">
+                        <Coords points="194,4051 192,4088 192,4088 194,4051"/>
+                        <TextEquiv conf="0.1591"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.1591"><Unicode>ꞇ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.1591"><Unicode>ꞇ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_3a41c3c3-db80-49be-b3b0-bc3d7694b19f" custom="type {type:text;}">
+<Coords points="489,4107 684,4107 709,4155 559,4180 569,4231 279,4155 489,4107"/>
+<TextLine id="_2f92de59-50c7-4590-8cf5-3ef1bea478b9" custom="type {type:default;}">
+                <Coords points="579,4117 496,4107 480,4107 448,4114 416,4120 384,4130 353,4130 349,4085 162,4063 162,4123 159,4139 209,4161 213,4161 216,4161 305,4158 353,4184 356,4184 359,4184 458,4171 480,4193 480,4196 483,4196 486,4196 556,4203 559,4203 563,4203 591,4184 594,4168 591,4161 579,4117"/>
+                <Baseline points="162,4123 445,4142 594,4168"/>
+                <Word id="segment_25">
+                    <Coords points="363,4130 359,4184 359,4184 363,4130"/>
+                    <Glyph id="char_32">
+                        <Coords points="363,4130 359,4184 359,4184 363,4130"/>
+                        <TextEquiv conf="0.4499"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4499"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_26">
+                    <Coords points="385,4130 382,4181 432,4174 436,4116"/>
+                    <Glyph id="char_33">
+                        <Coords points="385,4130 382,4181 382,4181 385,4130"/>
+                        <TextEquiv conf="0.4799"><Unicode>ꝼ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_34">
+                        <Coords points="436,4116 432,4174 432,4174 436,4116"/>
+                        <TextEquiv conf="0.2563"><Unicode>e</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3681"><Unicode>ꝼe</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_27">
+                    <Coords points="461,4111 450,4172 450,4172 461,4111"/>
+                    <Glyph id="char_35">
+                        <Coords points="461,4111 450,4172 450,4172 461,4111"/>
+                        <TextEquiv conf="0.6152"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6152"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_28">
+                    <Coords points="484,4107 471,4184 490,4196 505,4108"/>
+                    <Glyph id="char_36">
+                        <Coords points="484,4107 471,4184 471,4184 484,4107"/>
+                        <TextEquiv conf="0.4139"><Unicode>ſ</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_37">
+                        <Coords points="505,4108 490,4196 490,4196 505,4108"/>
+                        <TextEquiv conf="0.643"><Unicode>.</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5284"><Unicode>ſ.</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_29">
+                    <Coords points="513,4109 498,4197 505,4198 520,4110"/>
+                    <Glyph id="char_38">
+                        <Coords points="513,4109 498,4197 505,4198 520,4110"/>
+                        <TextEquiv conf="0.6549"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.6549"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.5019"><Unicode> ꝼe ſ. </Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="textblock_15" custom="type {type:text;}">
+<Coords points="0,0 0,5723 4104,5723 4104,0"/>
+<TextLine id="_5ea5c0e6-8eaf-4ed4-93ff-2d9df0326446" custom="type {type:default;}">
+                <Coords points="159,4292 155,4336 225,4365 229,4365 416,4371 419,4371 598,4349 601,4301 601,4241 260,4212 257,4212 159,4228 159,4292"/>
+                <Baseline points="159,4292 308,4285 601,4301"/>
+                <Word id="segment_30">
+                    <Coords points="429,4226 421,4371 443,4368 450,4228"/>
+                    <Glyph id="char_39">
+                        <Coords points="429,4226 421,4371 443,4368 450,4228"/>
+                        <TextEquiv conf="0.7814"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.7814"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_31">
+                    <Coords points="471,4230 464,4366 560,4354 567,4238"/>
+                    <Glyph id="char_40">
+                        <Coords points="471,4230 464,4366 464,4366 471,4230"/>
+                        <TextEquiv conf="0.4666"><Unicode>J</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_41">
+                        <Coords points="525,4235 518,4359 518,4359 525,4235"/>
+                        <TextEquiv conf="0.4027"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_42">
+                        <Coords points="567,4238 560,4354 560,4354 567,4238"/>
+                        <TextEquiv conf="0.4295"><Unicode>u</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4329"><Unicode>Jlu</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.52"><Unicode> Jlu</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_5b28dca5-5401-40ad-8048-3591ba1ba282" custom="type {type:default;}">
+                <Coords points="244,4422 238,4460 553,4495 563,4454 566,4378 248,4374 244,4422"/>
+                <Baseline points="244,4422 563,4454"/>
+                <Word id="segment_32">
+                    <Coords points="330,4375 321,4469 321,4469 330,4375"/>
+                    <Glyph id="char_43">
+                        <Coords points="330,4375 321,4469 321,4469 330,4375"/>
+                        <TextEquiv conf="0.2993"><Unicode>ð</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.2993"><Unicode>ð</Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_33">
+                    <Coords points="453,4377 442,4483 442,4483 453,4377"/>
+                    <Glyph id="char_44">
+                        <Coords points="453,4377 442,4483 442,4483 453,4377"/>
+                        <TextEquiv conf="0.5072"><Unicode> </Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.5072"><Unicode> </Unicode></TextEquiv>
+                </Word>
+                <Word id="segment_34">
+                    <Coords points="477,4377 466,4485 466,4485 477,4377"/>
+                    <Glyph id="char_45">
+                        <Coords points="477,4377 466,4485 466,4485 477,4377"/>
+                        <TextEquiv conf="0.365"><Unicode>ꝥ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.365"><Unicode>ꝥ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3905"><Unicode>ð ꝥ</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_264e15d8-c091-4698-8376-e0474f8a3be8" custom="type {type:text;}">
+<Coords points="149,2066 139,2069 139,2060 149,2060 149,2066"/>        </TextRegion>
+        <TextRegion id="_1021379a-c958-4d8f-b8e6-775baf4a4424" custom="type {type:text;}">
+<Coords points="171,1589 174,1599 152,1599 152,1589 171,1589"/>        </TextRegion>
+        <TextRegion id="_78355332-ea9a-4b7a-8af3-c366da859009" custom="type {type:text;}">
+<Coords points="171,1615 174,1624 152,1624 152,1615 171,1615"/>        </TextRegion>
+        <TextRegion id="_012b8efd-64f4-4cc7-8e47-13da6160947e" custom="type {type:text;}">
+<Coords points="162,1650 152,1650 152,1640 162,1640 162,1650"/>        </TextRegion>
+        <TextRegion id="_cd133526-be89-4537-bd19-9f6db6612581" custom="type {type:text;}">
+<Coords points="184,1653 190,1640 213,1640 165,1662 184,1653"/>        </TextRegion>
+        <TextRegion id="_6fe66aad-716e-45c4-a3dd-446b6710dc1e" custom="type {type:text;}">
+<Coords points="149,1840 238,1904 152,1904 139,1968 149,1840"/>        </TextRegion>
+        <TextRegion id="_1ccab90b-7711-4125-ae8c-f63f2a0ef360" custom="type {type:text;}">
+<Coords points="197,330 200,352 178,352 178,330 197,330"/>        </TextRegion>
+        <TextRegion id="_d8125a42-a775-4211-aeba-7657326b418c" custom="type {type:text;}">
+<Coords points="174,2222 213,2225 213,2235 165,2235 174,2222"/>        </TextRegion>
+        <TextRegion id="_3ff75329-c186-47b3-97ba-f113e2cda761" custom="type {type:text;}">
+<Coords points="264,1659 264,1675 241,1675 254,1653 264,1659"/>        </TextRegion>
+        <TextRegion id="_1c373cad-52b3-4a4b-9d59-1491e8ab662c" custom="type {type:text;}">
+<Coords points="324,330 327,340 305,340 305,330 324,330"/>        </TextRegion>
+        <TextRegion id="_6ad543c0-50f0-48c4-a417-dd941614f31e" custom="type {type:text;}">
+<Coords points="197,216 467,216 467,225 216,263 197,216"/>        </TextRegion>
+        <TextRegion id="_37042c80-2b33-4a4e-b98a-24a2c604c6a6" custom="type {type:text;}">
+<Coords points="388,1729 572,1780 633,1742 645,1790 518,1805 633,1879 407,1904 305,1840 505,1831 493,1790 127,1802 139,1742 388,1729"/>        </TextRegion>
+        <TextRegion id="_885b7511-36e2-49f5-86cb-1dcf02e9ca4e" custom="type {type:text;}">
+<Coords points="413,1933 416,1955 394,1955 394,1933 413,1933"/>        </TextRegion>
+        <TextRegion id="_df4875e9-e952-4c49-a417-09083bf3cd39" custom="type {type:text;}">
+<Coords points="442,1929 544,1920 556,1942 432,1955 442,1929"/>        </TextRegion>
+        <TextRegion id="_506e1201-4673-406e-8697-2c48d851f78a" custom="type {type:text;}">
+<Coords points="486,1958 556,1958 556,1968 470,1968 486,1958"/>        </TextRegion>
+        <TextRegion id="_ca96f65f-278d-4628-a1cf-2b7e158f169d" custom="type {type:text;}">
+<Coords points="617,2225 620,2247 585,2247 598,2225 617,2225"/>        </TextRegion>
+        <TextRegion id="_ec4377a2-f051-48f3-b7b0-ebab3c440386" custom="type {type:text;}">
+<Coords points="620,1942 633,1955 610,1968 598,1945 620,1942"/>        </TextRegion>
+        <TextRegion id="_3bd40a65-6d2d-4f4c-a861-eb63e932c8c7" custom="type {type:text;}">
+<Coords points="658,2095 649,2095 649,2085 658,2085 658,2095"/>        </TextRegion>
+        <TextRegion id="_7edeec3b-59f3-4336-be82-c017ee12faa5" custom="type {type:text;}">
+<Coords points="693,2212 734,2212 734,2235 687,2235 693,2212"/>        </TextRegion>
+        <TextRegion id="_7e12c0ed-bf8d-4d35-8f17-179a62a7820e" custom="type {type:text;}">
+<Coords points="197,2734 200,2743 178,2743 178,2734 197,2734"/>        </TextRegion>
+        <TextRegion id="_ff33d29d-c441-444a-aad3-0b37ffd37285" custom="type {type:text;}">
+<Coords points="213,3456 203,3456 203,3446 213,3446 213,3456"/>        </TextRegion>
+        <TextRegion id="_e2edea7b-49cd-454d-af81-2d7e500d98ab" custom="type {type:text;}">
+<Coords points="327,2794 318,2794 318,2785 327,2785 327,2794"/>        </TextRegion>
+        <TextRegion id="_fede35cf-ea02-4d08-996e-24670aa306d6" custom="type {type:text;}">
+<Coords points="340,2807 330,2807 330,2797 340,2797 340,2807"/>        </TextRegion>
+        <TextRegion id="_a11e81a1-17c8-43b7-80a3-8b5128589ce7" custom="type {type:text;}">
+<Coords points="324,2708 404,2721 404,2756 279,2731 324,2708"/>        </TextRegion>
+        <TextRegion id="_696df170-6471-4430-9219-c30f97f126f0" custom="type {type:text;}">
+<Coords points="365,2782 356,2782 356,2772 365,2772 365,2782"/>        </TextRegion>
+        <TextRegion id="_8455935b-e461-4676-83a2-5b36050835c5" custom="type {type:text;}">
+<Coords points="391,2782 381,2782 381,2772 391,2772 391,2782"/>        </TextRegion>
+        <TextRegion id="_7645c9a0-f291-4c08-8075-7a982059e654" custom="type {type:text;}">
+<Coords points="299,2899 480,2899 505,2934 279,2909 299,2899"/>        </TextRegion>
+        <TextRegion id="_4b1c30d2-936f-4eb7-b88c-e3d9c3f5137f" custom="type {type:text;}">
+<Coords points="464,2352 467,2362 445,2362 445,2352 464,2352"/>        </TextRegion>
+        <TextRegion id="_3390347b-bb0d-4960-9603-8fb00805e493" custom="type {type:text;}">
+<Coords points="451,2747 480,2747 518,2807 432,2807 451,2747"/>        </TextRegion>
+        <TextRegion id="_6ace7e80-d1d4-41ab-94d5-d9f0800d5e91" custom="type {type:text;}">
+<Coords points="591,2759 607,2807 534,2807 572,2759 591,2759"/>        </TextRegion>
+        <TextRegion id="_6be11e8d-f4fb-405e-aab4-128947da40cf" custom="type {type:text;}">
+<Coords points="579,2263 594,2273 559,2273 559,2263 579,2263"/>        </TextRegion>
+        <TextRegion id="_3cb2461c-ee28-45ca-87a1-eeb043bf0402" custom="type {type:text;}">
+<Coords points="591,2836 620,2921 534,2934 585,2909 591,2836"/>        </TextRegion>
+        <TextRegion id="_342a0ff6-e7ed-4a62-96f7-b6034e0822f2" custom="type {type:text;}">
+<Coords points="658,2270 649,2273 649,2263 658,2263 658,2270"/>        </TextRegion>
+        <TextRegion id="_e286a47f-fade-49a2-b820-d5995496edbf" custom="type {type:text;}">
+<Coords points="668,2886 684,2886 684,2909 649,2896 668,2886"/>        </TextRegion>
+        <TextRegion id="_e28df7d2-5b9d-4e79-bd79-42a60ee4271c" custom="type {type:text;}">
+<Coords points="696,2273 687,2273 687,2263 696,2263 696,2273"/>        </TextRegion>
+        <TextRegion id="_a6a327f6-8fa4-4ea4-85e2-0b173b088f04" custom="type {type:text;}">
+<Coords points="146,3446 174,3446 174,3456 127,3468 146,3446"/>        </TextRegion>
+        <TextRegion id="_0bac09c4-5fa2-4c1e-9ebf-bbf6dd0b2dd3" custom="type {type:text;}">
+<Coords points="136,4282 187,4273 187,4308 114,4308 136,4282"/>        </TextRegion>
+        <TextRegion id="_35fbe95f-e4b4-458f-97db-ebc06fe08662" custom="type {type:text;}">
+<Coords points="162,3926 152,3926 152,3917 162,3917 162,3926"/>        </TextRegion>
+        <TextRegion id="_faa3cac3-54ae-4b45-85a3-0ca5845073c0" custom="type {type:text;}">
+<Coords points="146,3522 251,3522 251,3532 165,3557 146,3522"/>        </TextRegion>
+        <TextRegion id="_b69b0207-e724-498a-ab70-ed5b09ad1a87" custom="type {type:text;}">
+<Coords points="187,3570 178,3570 178,3560 187,3560 187,3570"/>        </TextRegion>
+        <TextRegion id="_e6dba7a3-4a00-43dd-b6c1-1d4762dc9e08" custom="type {type:text;}">
+<Coords points="149,4101 264,4133 213,4145 200,4231 127,4219 149,4101"/>        </TextRegion>
+        <TextRegion id="_4f3be4a4-9dae-421d-84d4-40b3c2280ac7" custom="type {type:text;}">
+<Coords points="238,4041 229,4041 229,4031 238,4031 238,4041"/>        </TextRegion>
+        <TextRegion id="_154f5659-dd95-476e-9c23-e5e9fa3139ba" custom="type {type:text;}">
+<Coords points="248,3917 251,3926 229,3926 229,3917 248,3917"/>        </TextRegion>
+        <TextRegion id="_19a7199e-7f65-4d02-a6e4-b61c82f30f92" custom="type {type:text;}">
+<Coords points="324,3764 327,3774 305,3774 305,3764 324,3764"/>        </TextRegion>
+        <TextRegion id="_b2848ced-4fc3-4615-83b3-a22a450b0855" custom="type {type:text;}">
+<Coords points="327,3926 318,3926 318,3917 327,3917 327,3926"/>        </TextRegion>
+        <TextRegion id="_a72c370b-5df2-43bf-8f14-94a8c6ea6839" custom="type {type:text;}">
+<Coords points="349,4298 404,4298 404,4308 330,4308 349,4298"/>        </TextRegion>
+        <TextRegion id="_eaf019bc-e76a-4c77-9889-1394bbd0fe03" custom="type {type:text;}">
+<Coords points="464,4285 594,4298 594,4308 419,4308 464,4285"/>        </TextRegion>
+        <TextRegion id="_ce569e47-4fb3-44c1-9269-0ddc9ccf8ddd" custom="type {type:text;}">
+<Coords points="620,4219 610,4219 610,4209 620,4209 620,4219"/>        </TextRegion>
+        <TextRegion id="_07d90ce8-e162-40a6-9589-f0716efddab5" custom="type {type:text;}">
+<Coords points="658,4219 649,4219 649,4209 658,4209 658,4219"/>        </TextRegion>
+        <TextRegion id="_aef5d854-4b25-4205-8995-8e2f2595b92a" custom="type {type:text;}">
+<Coords points="668,4285 671,4308 649,4308 649,4285 668,4285"/>        </TextRegion>
+    </Page>
+</PcGts>

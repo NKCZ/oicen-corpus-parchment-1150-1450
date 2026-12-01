@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T01:39:29.017920+00:00</Created>
+        <LastChange>2026-11-06T01:39:29.017920+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM02-0241-a-I-0037v.jpg" imageWidth="8206" imageHeight="9170">
+        <TextRegion id="_b68117ab-7161-4a8d-b2bf-3787af7466dc" custom="type {type:text;}">
+<Coords points="723,8945 815,9027 1162,8945 4108,9006 3725,9042 4495,9047 4092,9083 4638,9124 672,9124 611,9068 723,8945"/>
+<TextLine id="_03ac18f4-c385-495d-8b0d-7bc56c7b7f1c" custom="type {type:default;}">
+                <Coords points="708,9093 708,9144 718,9154 733,9093 723,9017 708,9022 708,9093"/>
+                <Baseline points="708,9093 733,9093"/>
+                
+            </TextLine>
+<TextLine id="_2707ab32-4564-46b4-bb12-631de9ba2860" custom="type {type:default;}">
+                <Coords points="4403,9113 4352,9113 4301,9113 4250,9113 4199,9113 4148,9083 4097,9083 4046,9042 3995,9042 3944,9042 3894,9042 3843,9042 3792,9042 3741,9042 3710,9012 3175,8986 3129,8986 3078,8981 2991,9017 2497,9022 2466,9113 2415,9113 2364,9113 2313,9113 2263,9113 2212,9113 2176,9017 2059,8961 2008,8961 1957,8961 1906,8961 1855,8956 1804,8956 1753,8956 1702,8956 1651,8956 1600,8950 1549,8950 1498,8950 1447,8950 1396,8945 1345,8945 1294,8945 1243,8945 1192,8945 1151,8945 1146,8945 1141,8945 1131,8945 1075,8991 1039,9113 988,9113 948,9119 942,9129 942,9164 4444,9144 4449,9119 4424,9113 4403,9113"/>
+                <Baseline points="942,9129 1187,9093 1564,9088 1967,9088 2247,9119 3323,9098 4449,9119"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_e5718853-1306-411b-a4f3-c974f10882d8" custom="type {type:text;}">
+<Coords points="7604,9108 8063,9164 7069,9164 7573,9149 7604,9108"/>
+<TextLine id="_f3964fa0-d9cf-487f-a111-3618362c4468" custom="type {type:default;}">
+                <Coords points="7706,9108 7655,9103 7604,9108 7599,9042 7589,9047 7502,9022 7507,9119 7507,9154 7767,9144 7772,9113 7757,9032 7701,9032 7706,9108"/>
+                <Baseline points="7507,9119 7772,9113"/>
+                <Word id="segment_0">
+                    <Coords points="7514,9025 7517,9154 7517,9154 7514,9025"/>
+                    <Glyph id="char_0">
+                        <Coords points="7514,9025 7517,9154 7517,9154 7514,9025"/>
+                        <TextEquiv conf="0.4568"><Unicode>l</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4568"><Unicode>l</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4568"><Unicode>l</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="textblock_3" custom="type {type:text;}">
+<Coords points="0,0 0,9170 8206,9170 8206,0"/>
+<TextLine id="_f9d9a682-4486-47c0-8aa7-524680828945" custom="type {type:default;}">
+                <Coords points="7344,9119 7344,9164 7395,9164 7431,9164 7431,9119 7431,8859 7344,8859 7344,9119"/>
+                <Baseline points="7344,9119 7431,9119"/>
+                <Word id="segment_1">
+                    <Coords points="7388,8859 7388,9164 7388,9164 7388,8859"/>
+                    <Glyph id="char_1">
+                        <Coords points="7388,8859 7388,9164 7388,9164 7388,8859"/>
+                        <TextEquiv conf="0.374"><Unicode>S</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.374"><Unicode>S</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.374"><Unicode>S</Unicode></TextEquiv>
+            </TextLine>        </TextRegion>
+        <TextRegion id="_20f0daf2-ec75-4a1f-bdc0-6f82f0070e40" custom="type {type:text;}">
+<Coords points="4714,9108 4780,9108 4780,9124 4704,9124 4714,9108"/>        </TextRegion>
+        <TextRegion id="_2b01e370-4316-49a9-b837-064d15b66da1" custom="type {type:text;}">
+<Coords points="4898,9108 4964,9108 4964,9124 4887,9124 4898,9108"/>        </TextRegion>
+        <TextRegion id="_8c583ec2-7d41-4739-96ec-1ee7115b581e" custom="type {type:text;}">
+<Coords points="7222,9027 7308,9027 7308,9042 7212,9042 7222,9027"/>        </TextRegion>
+        <TextRegion id="_1b0edce4-b0cb-4250-a156-e2d6662c15ec" custom="type {type:text;}">
+<Coords points="448,9129 6228,9129 6228,9144 448,9164 448,9129"/>        </TextRegion>
+        <TextRegion id="_491a5805-d3d2-40d1-97ba-83e49d481106" custom="type {type:text;}">
+<Coords points="8195,9129 8200,9129 8200,9164 8190,9164 8195,9129"/>        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T22:48:13.463292+00:00</Created>
+        <LastChange>2026-11-06T22:48:13.463292+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="GKS04-3269a-0011v.jpg" imageWidth="6986" imageHeight="9315">
+        <TextRegion id="textblock_1" custom="type {type:text;}">
+<Coords points="0,0 0,9315 6986,9315 6986,0"/>
+<TextLine id="_7c24a156-d21c-4550-ba7c-0268c130a103" custom="type {type:default;}">
+                <Coords points="507,3974 517,4026 564,4026 554,3964 341,3110 315,3130 507,3974"/>
+                <Baseline points="507,3974 554,3964"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_4299c217-4918-4ee4-bd9d-f5e4e269d428" custom="type {type:text;}">
+<Coords points="486,7721 512,7721 512,7778 476,7757 486,7721"/>        </TextRegion>
+        <TextRegion id="_1923f2c9-9bf1-430c-b9e5-9e5a897635b2" custom="type {type:text;}">
+<Coords points="491,3995 533,3995 533,4031 476,4010 491,3995"/>        </TextRegion>
+        <TextRegion id="_7c9e0ade-a8d8-4248-93f0-074a4ad12d0c" custom="type {type:text;}">
+<Coords points="512,5092 533,5092 533,5107 497,5107 512,5092"/>        </TextRegion>
+        <TextRegion id="_0d36da76-79f2-4355-99ea-34d91d1767c4" custom="type {type:text;}">
+<Coords points="507,3622 657,3622 657,3679 497,3679 507,3622"/>        </TextRegion>
+        <TextRegion id="_ebc2757c-ba6d-495b-94dc-48e2c2d630a4" custom="type {type:text;}">
+<Coords points="574,3436 699,3498 719,3575 476,3513 574,3436"/>        </TextRegion>
+        <TextRegion id="_c2cdb629-caf1-4a31-8626-ad1ac3efa633" custom="type {type:text;}">
+<Coords points="595,3995 600,4015 636,4031 580,4031 595,3995"/>        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>kraken 7.1</Creator>
+        <Created>2026-11-06T01:41:50.780449+00:00</Created>
+        <LastChange>2026-11-06T01:41:50.780449+00:00</LastChange>
+    </Metadata>
+    <Page imageFilename="AM02-0241-a-I-0065r.jpg" imageWidth="7984" imageHeight="9160">
+        <TextRegion id="_532c255c-761f-4482-951c-b4d95882ff5a" custom="type {type:text;}">
+<Coords points="2484,0 7123,0 7164,178 7067,178 7082,279 6777,463 6374,483 6349,564 6308,483 6166,544 5478,524 5621,427 5356,402 5453,340 1425,361 1115,279 977,279 972,340 794,340 957,284 753,259 753,142 875,117 773,61 875,20 2484,0"/>
+<TextLine id="_12392318-5864-46c5-9c3d-48c8708239ab" custom="type {type:default;}">
+                <Coords points="911,198 911,493 1120,493 1120,488 1125,488 1191,458 1476,488 1481,488 1486,488 1563,452 1980,427 1980,198 1980,35 911,35 911,198"/>
+                <Baseline points="911,198 1980,198"/>
+                <Word id="segment_0">
+                    <Coords points="975,35 975,493 975,493 975,35"/>
+                    <Glyph id="char_0">
+                        <Coords points="975,35 975,493 975,493 975,35"/>
+                        <TextEquiv conf="0.4205"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4205"><Unicode>a</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4205"><Unicode>a</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_5cce5a2a-c526-4caf-a428-964d0b4d9f95" custom="type {type:default;}">
+                <Coords points="5351,127 5356,208 5478,167 5641,167 5646,127 5646,15 5351,15 5351,127"/>
+                <Baseline points="5351,127 5646,127"/>
+                <Word id="segment_1">
+                    <Coords points="5365,15 5365,205 5405,192 5405,15"/>
+                    <Glyph id="char_1">
+                        <Coords points="5365,15 5365,205 5365,205 5365,15"/>
+                        <TextEquiv conf="0.5844"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_2">
+                        <Coords points="5405,15 5405,192 5405,192 5405,15"/>
+                        <TextEquiv conf="0.2799"><Unicode>ꞇ</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.4321"><Unicode>aꞇ</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.4321"><Unicode>aꞇ</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_5616f1cf-525f-4c89-bfb1-d63081797f24" custom="type {type:default;}">
+                <Coords points="2357,178 2352,381 2505,371 2637,412 2642,412 2647,412 2652,412 2657,412 2703,371 2917,442 2922,442 3747,458 3752,458 3895,452 3900,452 4032,391 4221,417 4226,417 4231,417 4312,376 4450,412 4455,412 4460,412 4465,412 4531,381 4715,422 4720,422 4725,422 4730,422 4750,402 4796,432 4801,432 4806,432 4811,432 4816,432 4918,386 5478,402 5489,223 5483,25 2357,15 2357,178"/>
+                <Baseline points="2357,178 5489,223"/>
+                <Word id="segment_2">
+                    <Coords points="2574,16 2569,391 2968,443 2974,17"/>
+                    <Glyph id="char_3">
+                        <Coords points="2574,16 2569,391 2569,391 2574,16"/>
+                        <TextEquiv conf="0.3904"><Unicode>a</Unicode></TextEquiv>
+                    </Glyph>
+                    <Glyph id="char_4">
+                        <Coords points="2974,17 2968,443 2968,443 2974,17"/>
+                        <TextEquiv conf="0.3054"><Unicode>m</Unicode></TextEquiv>
+                    </Glyph>
+                    <TextEquiv conf="0.3479"><Unicode>am</Unicode></TextEquiv>
+                </Word>
+                <TextEquiv conf="0.3479"><Unicode>am</Unicode></TextEquiv>
+            </TextLine>
+<TextLine id="_9b5e4c02-7f51-495d-a3f9-c281b8df4d7a" custom="type {type:default;}">
+                <Coords points="5560,223 5560,427 5870,407 5998,488 6003,488 6008,488 6013,493 6166,493 6166,223 6161,5 5560,10 5560,223"/>
+                <Baseline points="5560,223 6166,223"/>
+                
+            </TextLine>
+<TextLine id="_80a73e53-3338-4ad4-90a2-a2b4839b64f9" custom="type {type:default;}">
+                <Coords points="6512,5 6461,5 6410,5 6359,5 6308,5 6262,5 6262,229 6257,346 6395,391 6400,391 6405,391 6527,376 6532,234 6532,5 6512,5"/>
+                <Baseline points="6262,229 6532,234"/>
+                
+            </TextLine>
+<TextLine id="_87267456-5706-479c-9a50-40ab617c1a1c" custom="type {type:default;}">
+                <Coords points="6828,5 6777,5 6726,5 6675,5 6624,5 6619,5 6522,5 6543,249 6543,305 6858,325 6858,229 6833,5 6828,5"/>
+                <Baseline points="6543,249 6858,229"/>
+                
+            </TextLine>        </TextRegion>
+        <TextRegion id="_ccad1976-21dd-41bb-bb28-253c63c27b5d" custom="type {type:text;}">
+<Coords points="7026,183 7184,183 7184,198 7026,198 7026,183"/>        </TextRegion>
+    </Page>
+</PcGts>
