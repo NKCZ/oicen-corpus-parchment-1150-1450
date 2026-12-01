@@ -1,7 +1,7 @@
 # Store corpus and dataset files in Git LFS.
-Handrit/**/*.xml filter=lfs diff=lfs merge=lfs -text
-Holm/**/*.xml filter=lfs diff=lfs merge=lfs -text
-Sprogsamlinger/**/*.xml filter=lfs diff=lfs merge=lfs -text
+#Handrit/**/*.xml filter=lfs diff=lfs merge=lfs -text
+#Holm/**/*.xml filter=lfs diff=lfs merge=lfs -text
+#Sprogsamlinger/**/*.xml filter=lfs diff=lfs merge=lfs -text
 TextLinesData/** filter=lfs diff=lfs merge=lfs -text
 GlyphsData/** filter=lfs diff=lfs merge=lfs -text
 
