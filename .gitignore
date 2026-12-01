@@ -1,0 +1,33 @@
+# Downloaded manuscript images
+*.jpg
+*.jpeg
+*.png
+
+# Local and generated working directories
+/handrit_selection/
+/OICEN_HTR_GT/
+/seg_ft_tests/
+/sef_ft_tests/
+**/segmentations/
+
+# temporary
+#/Handrit
+/Holm
+/Sprogsamlinger
+
+# Failed HTR list
+/htr_failed.txt
+
+#python files
+/replace_structure_types.py
+/4r_selection.py
+
+/__pycache__/
+
+#model
+/oicen_seg.safetensors
+/oicen-htr-all-catmus.safetensors
+/oicen-htr-all-ppocrv6-medium.safetensors
+
+#temporary excel files
+~$*.xlsx

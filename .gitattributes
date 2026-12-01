@@ -1,0 +1,16 @@
+# Store corpus and dataset files in Git LFS.
+Handrit/**/*.xml filter=lfs diff=lfs merge=lfs -text
+Holm/**/*.xml filter=lfs diff=lfs merge=lfs -text
+Sprogsamlinger/**/*.xml filter=lfs diff=lfs merge=lfs -text
+TextLinesData/** filter=lfs diff=lfs merge=lfs -text
+GlyphsData/** filter=lfs diff=lfs merge=lfs -text
+
+# Images remain outside Git LFS.
+*.[jJ][pP][gG] -filter -diff -merge -text
+*.[jJ][pP][eE][gG] -filter -diff -merge -text
+*.[pP][nN][gG] -filter -diff -merge -text
+*.[gG][iI][fF] -filter -diff -merge -text
+*.[bB][mM][pP] -filter -diff -merge -text
+*.[tT][iI][fF] -filter -diff -merge -text
+*.[tT][iI][fF][fF] -filter -diff -merge -text
+*.[wW][eE][bB][pP] -filter -diff -merge -text
