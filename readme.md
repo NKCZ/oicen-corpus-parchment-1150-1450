@@ -10,7 +10,7 @@ The repository contains parchment manuscripts from AM, GKS, and Holm.
 
 Images for AM and GKS are from Handrit and Sprogsamlinger.dk. If the mss. were available in both image providers, preference was given to Handrit.
 
-Images are for Holm are from manuscripta.se.
+Images for Holm are from manuscripta.se.
 
 | Source | Manuscript folders | Images |
 |---|---:|---:|
