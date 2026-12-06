@@ -1,6 +1,10 @@
 # oicen-corpus-parchment-1150-1450
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891727.svg)](https://doi.org/10.5281/zenodo.24891727)
+
 This repository contains Old Icelandic/Norse manuscripts and fragments (AM, GKS, Holm; 1150-1450) automatically transcribed with [OICEN-HTR](https://doi.org/10.5281/zenodo.23018274) (v1.0).
+
+The easiest way to use the corpus is to download the Excel sheet containing the text lines extracted from the PAGEXMLs: [textlines.xslx](https://github.com/NKCZ/oicen-corpus-parchment-1150-1450/raw/refs/heads/main/TextLinesData/textlines.xlsx?download=).
 
 ## Corpus
 
@@ -231,7 +235,7 @@ Github repository snapshot:
 }
 ```
 
-Official release:
+For the official releases, check the versions under the <a href="https://github.com/NKCZ/oicen-corpus-parchment-1150-1450/releases">Releases tab</a> and the citation suggestion in the <a href="https://zenodo.org/record/24891727">Zenodo record</a> (preferred citation).
 
 ```bibtex
 @dataset{czindrity2026oicenCorpus,
@@ -239,6 +243,7 @@ Official release:
   title   = {oicen-corpus-parchment-1150-1450: Corpus of HTR-Transcribed Old Icelandic/Norse Manuscripts and Fragments from 1150 up to 1450},
   year    = {2026},
   version = {0.1},
-  note    = {Zenodo release; URL to be added when published}
+  url     = {https://doi.org/10.5281/zenodo.24891727},
+  note    = {Zenodo release}
 }
 ```
