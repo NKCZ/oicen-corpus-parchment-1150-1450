@@ -3,7 +3,7 @@
 #Holm/**/*.xml filter=lfs diff=lfs merge=lfs -text
 #Sprogsamlinger/**/*.xml filter=lfs diff=lfs merge=lfs -text
 TextLinesData/** filter=lfs diff=lfs merge=lfs -text
-GlyphsData/** filter=lfs diff=lfs merge=lfs -text
+#GlyphsData/** filter=lfs diff=lfs merge=lfs -text
 
 # Images remain outside Git LFS.
 *.[jJ][pP][gG] -filter -diff -merge -text

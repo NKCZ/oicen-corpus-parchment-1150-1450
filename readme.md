@@ -42,28 +42,19 @@ Collection/
 └── Manuscript A/
     ├── oicen_catmus/  # HTR results
        └── image_filename.xml  # PAGEXML
-
 TextLinesData/
-├── *.xlsx, *.csv, and *.parquet  # Dataset files
-GlyphData/
-└── *.csv, and *.parquet  # Glyph dataset files
+└── *.xlsx, *.csv, and *.parquet  # Dataset files
 ```
-
-`oicen_catmus/` contains HTR results in PAGE XML format, while `segmentations/` contains the corresponding segmentation in PAGE XML format.
 
 ### Handrit example
 
 ```text
 Handrit/
 └── AM 1 e beta I fol/
-    ├── oicen_catmus/
-    │   ├── AM02-0001-e-beta-I-0001r.xml
-    │   ├── ...
-    │   └── AM02-0001-e-beta-I-0006v.xml
-    └── segmentations/
-        ├── AM02-0001-e-beta-I-0001r.xml
-        ├── ...
-        └── AM02-0001-e-beta-I-0006v.xml
+    └── oicen_catmus/
+       ├── AM02-0001-e-beta-I-0001r.xml
+       ├── ...
+       └── AM02-0001-e-beta-I-0006v.xml
 ```
 
 ## Collection names
@@ -210,7 +201,7 @@ Manuscripts by average confidence:
 | >=0.80 | 288 |
 | <0.80 | 86 |
 
-### 3. GlyphData
+<!--### 3. GlyphData
 
 The GlyphData contains glyphs information extracted from the PAGE XML files.
 
