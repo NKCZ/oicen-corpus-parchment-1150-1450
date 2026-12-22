@@ -2,9 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891727.svg)](https://doi.org/10.5281/zenodo.24891727)
 
-This repository contains Old Icelandic/Norse manuscripts and fragments (AM, GKS, Holm; 1150-1450) automatically transcribed with [OICEN-HTR](https://doi.org/10.5281/zenodo.23018274) (v1.0).
+This repository contains Old Icelandic/Norse manuscripts and fragments (AM, GKS, Holm; 1150-1450) automatically transcribed with [OICEN-HTR](https://doi.org/10.5281/zenodo.23018274) (v1.0). Transcription quality varies considerably.
 
 The easiest way to use the corpus is to download the Excel sheet containing the text lines extracted from the PAGEXMLs: [textlines.xslx](https://github.com/NKCZ/oicen-corpus-parchment-1150-1450/raw/refs/heads/main/TextLinesData/textlines.xlsx?download=).
+
+The results can also be viewed in a dedicated image and transcription viewer: [OICEN Corpus Viewer](https://nkcz.github.io/oicen-corpus-viewer/).
 
 ## Corpus
 
